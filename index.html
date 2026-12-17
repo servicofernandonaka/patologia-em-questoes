@@ -243,6 +243,62 @@ table.cmp{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
 .card h3 a:hover{color:var(--eosin)}
 .loading{padding:60px 0;text-align:center;color:var(--muted)}
 @media(prefers-reduced-motion:no-preference){.opt,.chip,.btn{transition:background .15s,border-color .15s}}
+/* mapa mental */
+.mtools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0}
+.mtools .btn{padding:10px 14px;min-height:44px}
+.mtools .btn[aria-pressed=true]{background:var(--hema);color:var(--bg);border-color:var(--hema)}
+.mtools .hint{font-size:14px;color:var(--muted);flex-basis:100%}
+.mm{--gap:30px;display:grid;grid-template-columns:minmax(0,1fr) 190px minmax(0,1fr);align-items:center;margin-top:6px}
+.mcol{display:grid;gap:14px;position:relative;align-content:center}
+.mcol.l{padding-right:var(--gap)}.mcol.r{padding-left:var(--gap)}
+.mcol.l::after,.mcol.r::before{content:"";position:absolute;top:var(--t,24px);bottom:var(--bt,24px);width:2px;background:var(--line)}
+.mcol.l::after{right:0}.mcol.r::before{left:0}
+.mroot{position:relative;align-self:center;display:grid;place-items:center;text-align:center;gap:4px;background:var(--hema-bg);color:#fff;border-radius:50%;width:190px;aspect-ratio:1;padding:22px;box-shadow:0 0 0 6px var(--eosin-soft)}
+.mroot small{color:#e2cbe9;font-size:13px}.mroot b{font:700 21px/1.15 Sora,sans-serif}
+.mroot::before,.mroot::after{content:"";position:absolute;top:50%;width:var(--gap);height:2px;background:var(--line)}
+.mroot::before{right:100%}.mroot::after{left:100%}
+.br{position:relative;background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--b);border-radius:14px}
+.mcol.r .br{border-left-width:1px;border-right:5px solid var(--b)}
+.br::before{content:"";position:absolute;top:26px;width:var(--gap);height:2px;background:var(--line)}
+.mcol.l .br::before{left:calc(100% + 5px)}.mcol.r .br::before{right:calc(100% + 5px)}
+.br>summary{list-style:none;display:flex;align-items:center;gap:10px;padding:12px 14px;min-height:52px;cursor:pointer}
+.br>summary::-webkit-details-marker{display:none}
+.br>summary .bn{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--b);color:#fff;font:700 13px Sora,sans-serif}
+.br>summary h3{font-size:17px;flex:1}
+.br>summary .ct{font-size:13px;color:var(--muted)}
+.br[open]>summary .chev{transform:rotate(180deg)}
+.bb{padding:0 14px 14px}
+.nos{list-style:none;margin:0;padding:0 0 0 12px;border-left:2px dashed var(--line);display:grid;gap:8px}
+.no{position:relative}
+.no::before{content:"";position:absolute;left:-12px;top:14px;width:10px;height:2px;background:var(--line)}
+.no .rot{font-weight:600}
+.no .nt{color:var(--muted);font-size:15px}
+.no .nt::before{content:" · "}
+.no details>summary{list-style:none;cursor:pointer;display:flex;gap:6px;align-items:flex-start}
+.no details>summary::-webkit-details-marker{display:none}
+.no details>summary .mais{flex:none;margin-left:auto;font-size:12px;font-weight:600;color:var(--b);border:1px solid var(--b);border-radius:999px;padding:1px 8px;margin-top:2px}
+.no details[open]>summary .mais{background:var(--b);color:#fff}
+.no .sub{list-style:none;margin:6px 0 0;padding:0 0 0 12px;border-left:2px solid var(--b);display:grid;gap:4px;font-size:15px}
+.mteste .nt{filter:blur(5px);cursor:pointer;user-select:none}
+.mteste .nt.ver{filter:none}
+@media(prefers-reduced-motion:no-preference){.nt{transition:filter .2s}}
+.bf{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.bf .btn{padding:8px 12px;min-height:40px;font-size:14px}
+.b0{--b:light-dark(#c8365f,#ff7aa2)}.b1{--b:light-dark(#6b3fa0,#b08be6)}.b2{--b:light-dark(#0b7a7a,#45c4c4)}.b3{--b:light-dark(#b0600f,#f0a24a)}.b4{--b:light-dark(#2f6fb8,#6fa8ee)}.b5{--b:light-dark(#8f3482,#d77fcb)}.b6{--b:light-dark(#367a32,#7ccc75)}
+@media(max-width:900px){
+ .mm{grid-template-columns:1fr;--gap:18px}
+ .mroot{order:-1;width:auto;aspect-ratio:auto;border-radius:var(--r);padding:16px;margin-bottom:14px;justify-self:stretch;box-shadow:none}
+ .mroot::before,.mroot::after{display:none}
+ .mcol.l,.mcol.r{padding:0 0 0 var(--gap)}
+ .mcol.l::after,.mcol.r::before{left:0;right:auto;top:0;bottom:0}
+ .mcol.l::after{bottom:-14px}
+ .mcol.r{margin-top:14px}
+ .mcol.r .br{border-right-width:1px;border-left-width:5px}
+ .mcol .br::before{left:auto;right:calc(100% + 5px)!important}
+}
+.lhead .hl{display:flex;gap:8px;flex-wrap:wrap}
+.lhead .hl a{color:#fff;background:rgba(255,255,255,.12);border-radius:999px;padding:8px 14px;text-decoration:none;font-weight:600;font-size:14px;min-height:40px;display:inline-flex;align-items:center}
+
 </style>
 </head>
 <body>
@@ -259,7 +315,7 @@ table.cmp{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
   <div class="hero" id="hero">
    <div>
     <h1>Treino de patologia, capítulo a capítulo</h1>
-    <p>Uma aula interativa por capítulo, questões de caso clínico com explicação, simulados com cronómetro e um caderno que traz de volta o que errou até ficar firme.</p>
+    <p>Uma aula interativa e um mapa mental por capítulo, questões de caso clínico com explicação, simulados com cronómetro e um caderno que traz de volta o que errou até ficar firme.</p>
     <div class="stats">
      <div class="stat"><b id="sResp">0</b><span>questões respondidas</span></div>
      <div class="stat"><b id="sAcc">–</b><span>de acerto</span></div>
@@ -368,6 +424,9 @@ table.cmp{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
  <!-- Aula -->
  <section id="v-aula" hidden><div id="aulaBox"></div></section>
 
+ <!-- Mapa mental -->
+ <section id="v-mapa" hidden><div id="mapaBox"></div></section>
+
  <!-- Caderno de erros -->
  <section id="v-revisao" hidden>
   <div class="panel" id="revBox"></div>
@@ -376,7 +435,7 @@ table.cmp{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
 
 <footer>
  <div class="wrap">
-  <span>Aulas, questões e explicações originais, escritas para estudo. Próximas etapas: mapas mentais e painel de desempenho.</span>
+  <span>Aulas, questões e explicações originais, escritas para estudo. Próxima etapa: painel de desempenho.</span>
   <span><button class="btn ghost" id="expBtn">Copiar progresso</button><button class="btn ghost" id="impBtn">Colar progresso</button></span>
  </div>
 </footer>
@@ -400,7 +459,7 @@ const LETRAS='ABCDE';
 const INTERVALOS=[0,DAY,3*DAY];
 const META=3;
 
-let CAPS=[],QS=[],QBY={},AULAS=null;
+let CAPS=[],QS=[],QBY={},AULAS=null,MAPAS=null,pendSec=null;
 const KEY='patoquiz.v1';
 let S={resp:{},srs:{},hist:[],aula:{}};
 let memOnly=false;
@@ -453,7 +512,8 @@ function renderGrid(){
   if(!q)return true;
   const temas=QS.filter(x=>x.cap===c.id).map(x=>x.tema+' '+x.enunciado).join(' ');
   const au=AULAS&&AULAS[c.id]?AULAS[c.id].secoes.map(s=>s.t).join(' ')+' '+AULAS[c.id].cartoes.map(x=>x[0]).join(' '):'';
-  return norm(c.nome+' '+c.resumo+' '+c.sistema+' '+temas+' '+au).includes(q);
+  const mp=MAPAS&&MAPAS[c.id]?MAPAS[c.id].ramos.map(r=>r.t+' '+r.nos.map(n=>n.r+' '+(n.f||[]).map(x=>x.r).join(' ')).join(' ')).join(' '):'';
+  return norm(c.nome+' '+c.resumo+' '+c.sistema+' '+temas+' '+au+' '+mp).includes(q);
  });
  $('grid').innerHTML=lista.length?lista.map(c=>{
   const st=capStats(c.id),pc=Math.round(st.certas/st.total*100);
@@ -463,7 +523,7 @@ function renderGrid(){
    <div class="prog" title="${pc}% das questões já acertadas"><i style="width:${pc}%"></i></div>
    <div class="meta"><span>${st.certas} de ${st.total} acertadas</span><span>${st.acc===null?'sem respostas':st.acc+'% de acerto'}</span></div>
    ${AULAS&&AULAS[c.id]?`<div class="meta"><span>Aula: ${lidas(c.id).size} de ${AULAS[c.id].secoes.length} secções lidas</span></div>`:''}
-   <div class="act"><a class="btn" href="#aula-${c.id}" style="text-decoration:none;text-align:center">Aula</a><button class="btn sec" data-estudar="${c.id}">Questões</button>
+   <div class="act"><a class="btn" href="#aula-${c.id}" style="text-decoration:none;text-align:center">Aula</a>${MAPAS&&MAPAS[c.id]?`<a class="btn sec" href="#mapa-${c.id}" style="text-decoration:none;text-align:center">Mapa</a>`:''}<button class="btn sec" data-estudar="${c.id}">Questões</button>
    <label class="tick"><input type="checkbox" data-sel="${c.id}" ${sel.has(c.id)?'checked':''}> Simulado</label></div>
   </article>`}).join(''):'<p class="empty">Nenhum capítulo corresponde à procura.</p>';
  renderSelBar();
@@ -699,6 +759,7 @@ function renderAula(c){
  $('aulaBox').innerHTML=`<a class="lback" href="#inicio">← Todos os capítulos</a>
  <header class="lhead"><span class="eyebrow">Capítulo ${c} · ${esc(cap.sistema)} · cerca de ${A.tempo} min</span><h2>${esc(cap.nome)}</h2><p>${inl(A.intro)}</p>
  <ul class="lobj">${A.obj.map(o=>`<li>${inl(o)}</li>`).join('')}</ul>
+ ${MAPAS&&MAPAS[c]?`<div class="hl"><a href="#mapa-${c}">Ver o mapa mental deste capítulo</a></div>`:''}
  <div class="lprog"><span id="lpTxt">${L.size} de ${n} secções lidas</span><div class="prog"><i id="lpBar" style="width:${Math.round(L.size/n*100)}%"></i></div></div></header>
  <div class="lgrid"><nav class="toc" aria-label="Secções da aula"><b>Nesta aula</b>${toc}<a href="#aula-${c}" data-ir="fc"><span class="d">★</span>Cartões rápidos</a></nav>
  <div><div class="lsecs">${secs}</div>
@@ -706,6 +767,7 @@ function renderAula(c){
  <section class="lend"><h3>Pronto para testar?</h3><p class="sub" style="margin:0">As questões deste capítulo usam casos clínicos sobre os mesmos temas. As que errar vão para o caderno de erros.</p>
  <div class="acts"><button class="btn" data-aq="${c}">Responder às ${nq} questões</button><button class="btn sec" data-as="${c}">Montar simulado com este capítulo</button></div>
  <div class="lpn">${prev}${next}</div></section></div></div>`;
+ if(pendSec!==null){const k=pendSec;pendSec=null;document.querySelectorAll('#aulaBox details.ls').forEach(d=>d.open=false);requestAnimationFrame(()=>irPara($('sec-'+k)))}
 }
 function atualizaProgAula(c){
  const L=lidas(c),n=AULAS[c].secoes.length;
@@ -740,16 +802,72 @@ function contaFc(){const all=document.querySelectorAll('#fcGrid .fc');$('fcN').t
 async function carregarAulas(){
  try{const r=await fetch('aulas.json');if(!r.ok)throw new Error(r.status);const d=await r.json();AULAS={};d.aulas.forEach(a=>AULAS[a.id]=a)}
  catch(e){AULAS=false}
- const h=location.hash;if(!h||h==='#inicio'||/^#aula-/.test(h))route();
+ const h=location.hash;if(!h||h==='#inicio'||/^#(aula|mapa)-/.test(h))route();
+}
+
+
+// ---------- mapa mental ----------
+let mapaAtual=0;
+function renderMapa(c){
+ mapaAtual=c;
+ const cap=CAPS[c-1];
+ if(!MAPAS){$('mapaBox').innerHTML=MAPAS===false?'<p class="empty">Não foi possível carregar os mapas.</p>':'<p class="loading">A carregar o mapa…</p>';return}
+ const M=MAPAS[c],R=M.ramos,meio=Math.ceil(R.length/2);
+ const nq=r=>QS.filter(q=>q.cap===c&&r.temas.includes(q.tema)).length;
+ const no=n=>n.f?`<li class="no"><details><summary><span><span class="rot">${esc(n.r)}</span><span class="nt">${esc(n.n)}</span></span><span class="mais">+${n.f.length}</span></summary><ul class="sub">${n.f.map(x=>`<li><span class="rot">${esc(x.r)}</span><span class="nt">${esc(x.n)}</span></li>`).join('')}</ul></details></li>`
+   :`<li class="no"><span class="rot">${esc(n.r)}</span><span class="nt">${esc(n.n)}</span></li>`;
+ const br=(r,k)=>{const n=nq(r);return `<details class="br b${k%7}" open data-k="${k}"><summary><span class="bn">${k+1}</span><h3>${esc(r.t)}</h3><span class="ct">${r.nos.length}</span>${CHEV}</summary>
+  <div class="bb"><ul class="nos">${r.nos.map(no).join('')}</ul>
+  <div class="bf"><button class="btn sec" data-mlr="${r.sec}">Ler na aula</button>${n?`<button class="btn sec" data-mpq="${k}">Praticar ${n} ${n===1?'questão':'questões'}</button>`:''}</div></div></details>`};
+ const prev=c>1?`<a href="#mapa-${c-1}">← ${c-1}. ${esc(CAPS[c-2].nome)}</a>`:'<span></span>';
+ const next=c<CAPS.length?`<a href="#mapa-${c+1}">${c+1}. ${esc(CAPS[c].nome)} →</a>`:'<span></span>';
+ $('mapaBox').innerHTML=`<a class="lback" href="#inicio">← Todos os capítulos</a>
+ <header class="lhead"><span class="eyebrow">Mapa mental · Capítulo ${c} · ${esc(cap.sistema)}</span><h2>${esc(cap.nome)}</h2>
+ <p>Cada ramo é uma parte da aula. Toque num ramo para o abrir ou fechar, e no sinal + para ver mais detalhes.</p>
+ <div class="hl"><a href="#aula-${c}">Abrir a aula</a></div></header>
+ <div class="mtools"><button class="btn sec" id="mAbrir">Abrir tudo</button><button class="btn sec" id="mFechar">Fechar tudo</button><button class="btn sec" id="mTeste" aria-pressed="false">Modo teste</button><button class="btn" data-maq="${c}">Questões do capítulo</button>
+ <span class="hint" id="mHint" hidden>Os detalhes ficam escondidos. Tente lembrar-se e toque para conferir.</span></div>
+ <div class="mm" id="mm"><div class="mcol l">${R.slice(0,meio).map((r,k)=>br(r,k)).join('')}</div>
+ <div class="mroot"><small>Capítulo ${c}</small><b>${esc(cap.nome)}</b><small>${R.length} ramos</small></div>
+ <div class="mcol r">${R.slice(meio).map((r,k)=>br(r,k+meio)).join('')}</div></div>
+ <div class="lend"><div class="lpn">${prev}${next}</div></div>`;
+ requestAnimationFrame(ajustaMapa);
+}
+function ajustaMapa(){
+ document.querySelectorAll('#mm .mcol').forEach(col=>{
+  const bs=col.querySelectorAll(':scope>.br');if(!bs.length)return;
+  const h=col.clientHeight,a=bs[0].offsetTop+26,b=bs[bs.length-1].offsetTop+26;
+  col.style.setProperty('--t',a+'px');col.style.setProperty('--bt',Math.max(0,h-b-2)+'px');
+ });
+}
+addEventListener('resize',()=>{if(!$('v-mapa').hidden)ajustaMapa()});
+$('mapaBox').addEventListener('toggle',()=>requestAnimationFrame(ajustaMapa),true);
+$('mapaBox').addEventListener('click',e=>{
+ const c=mapaAtual;
+ if(e.target.id==='mAbrir'){document.querySelectorAll('#mm details').forEach(d=>d.open=true);ajustaMapa();return}
+ if(e.target.id==='mFechar'){document.querySelectorAll('#mm details').forEach(d=>d.open=false);ajustaMapa();return}
+ if(e.target.id==='mTeste'){const on=e.target.getAttribute('aria-pressed')!=='true';e.target.setAttribute('aria-pressed',on);$('mm').classList.toggle('mteste',on);$('mHint').hidden=!on;document.querySelectorAll('#mm .nt.ver').forEach(x=>x.classList.remove('ver'));return}
+ const nt=e.target.closest('.mteste .nt');
+ if(nt){e.preventDefault();nt.classList.toggle('ver');return}
+ const lr=e.target.closest('[data-mlr]');
+ if(lr){pendSec=+lr.dataset.mlr;const h='#aula-'+c;if(location.hash===h)mostrar();else location.hash=h;return}
+ const pq=e.target.closest('[data-mpq]');
+ if(pq){const r=MAPAS[c].ramos[+pq.dataset.mpq];iniciar(QS.filter(q=>q.cap===c&&r.temas.includes(q.tema)).map(q=>q.id),'estudo','Capítulo '+c+' · '+r.t);return}
+ if(e.target.closest('[data-maq]')){iniciar(QS.filter(q=>q.cap===c).map(q=>q.id),'estudo','Capítulo '+c+': '+CAPS[c-1].nome)}
+});
+async function carregarMapas(){
+ try{const r=await fetch('mapas.json');if(!r.ok)throw new Error(r.status);const d=await r.json();MAPAS={};d.mapas.forEach(m=>MAPAS[m.id]=m)}
+ catch(e){MAPAS=false}
+ const h=location.hash;if(!h||h==='#inicio'||/^#(aula|mapa)-/.test(h))route();
 }
 
 // ---------- rotas ----------
-const VIEWS=['inicio','simulado','quiz','resultado','revisao','aula'];
+const VIEWS=['inicio','simulado','quiz','resultado','revisao','aula','mapa'];
 function mostrar(){
- const h=location.hash.slice(1),ma=/^aula-(\d+)$/.exec(h);
- const v=ma&&+ma[1]>=1&&+ma[1]<=CAPS.length?'aula':VIEWS.includes(h)&&h!=='aula'?h:'inicio';
+ const h=location.hash.slice(1),ma=/^(aula|mapa)-(\d+)$/.exec(h),ok=ma&&+ma[2]>=1&&+ma[2]<=CAPS.length;
+ const v=ok?ma[1]:VIEWS.includes(h)&&h!=='aula'&&h!=='mapa'?h:'inicio';
  VIEWS.forEach(x=>$('v-'+x).hidden=x!==v);
-const vn=v==='aula'?'inicio':v;
+const vn=v==='aula'||v==='mapa'?'inicio':v;
  document.querySelectorAll('.nav a').forEach(a=>{if(a.dataset.v===vn)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  $('hero').hidden=v!=='inicio';
  $('qQuit').removeAttribute('data-conf');$('qQuit').textContent='Sair';
@@ -758,7 +876,8 @@ const vn=v==='aula'?'inicio':v;
  if(v==='quiz'){renderQ();relogio()}else{clearInterval(tick)}
  if(v==='resultado')renderRes();
  if(v==='revisao')renderRev();
- if(v==='aula')renderAula(+ma[1]);
+ if(v==='aula')renderAula(+ma[2]);
+ if(v==='mapa')renderMapa(+ma[2]);
  topo();
 }
 function route(){if(QS.length)mostrar()}
@@ -774,7 +893,7 @@ async function carregar(){
   CAPS=d.capitulos;QS=d.questoes;QS.forEach(x=>QBY[x.id]=x);
  }catch(e){$('loading').textContent='Não foi possível carregar as questões. Abra o site a partir de um endereço web (não como ficheiro local).';return}
  $('loading').hidden=true;
- load();renderChips();carregarAulas();
+ load();renderChips();carregarAulas();carregarMapas();
  const h=window.claude?.hot;
  const start=d=>{if(d&&d.Z&&d.Z.ids&&d.Z.ids.every(id=>QBY[id]))Z=d.Z;if(!location.hash)history.replaceState(null,'','#inicio');route()};
  h&&h.ready?h.ready(start):start(h?.data);
