@@ -39,6 +39,7 @@ button{cursor:pointer}
 .nav{display:flex;gap:6px;flex-wrap:wrap}
 .nav a{color:#f3dcea;text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:500;min-height:44px;display:inline-flex;align-items:center;gap:6px}
 .nav a[aria-current=page]{background:#fff;color:#3b1f63}
+@media(max-width:600px){.nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}.nav a{padding:10px 11px;white-space:nowrap;flex:none}}
 .nav .pill{background:var(--eosin);color:#fff;border-radius:999px;font-size:12px;padding:1px 7px;font-weight:600}
 .hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0 34px}
 .hero h1{font-size:clamp(32px,5vw,50px);color:#fff}
