@@ -6,6 +6,7 @@
 <title>Patologia em questões</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>window.addEventListener('error',function(){var l=document.getElementById('loading');if(l&&!l.hidden)l.textContent='Este navegador não conseguiu abrir o site. Atualize o sistema do aparelho ou experimente outro navegador.'});</script>
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#fff6f8,#170d22);
@@ -24,7 +25,7 @@
 --r:16px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:hidden;overflow-x:clip}
 h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;margin:0}
 button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
@@ -314,9 +315,9 @@ table.cmp{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
 .dia .dbar{width:min(70%,26px);background:var(--hema);border-radius:4px 4px 0 0;min-height:0}
 .dia.zero .dbar{height:2px!important;background:var(--line);border-radius:2px}
 .dia .pc{font-size:11px;color:var(--muted);margin-bottom:3px;font-variant-numeric:tabular-nums}
-.dia:hover .dbar,.dia:focus-visible .dbar{background:var(--eosin)}
+.dia:hover .dbar{background:var(--eosin)}.dia:focus-visible .dbar{background:var(--eosin)}
 .dia .tip{display:none;position:absolute;bottom:calc(100% + 4px);left:50%;transform:translateX(-50%);background:var(--ink);color:var(--panel);font-size:12px;padding:6px 8px;border-radius:8px;white-space:nowrap;z-index:3;pointer-events:none}
-.dia:hover .tip,.dia:focus-visible .tip{display:block}
+.dia:hover .tip{display:block}.dia:focus-visible .tip{display:block}
 .dia:first-child .tip{left:0;transform:none}.dia:last-child .tip{left:auto;right:0;transform:none}
 .dlab{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;font-size:11px;color:var(--muted);text-align:center;margin-top:4px;font-variant-numeric:tabular-nums}
 .leg{font-size:13px;color:var(--muted);margin-top:10px}
@@ -339,6 +340,11 @@ table.cmp{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
 .sims .witem b{font-variant-numeric:tabular-nums}
 .pvazio{text-align:center;padding:24px 8px}
 .pvazio p{color:var(--muted);margin:0 auto 14px;max-width:46ch}
+
+/* iPhone e iPad com iOS anterior ao 17.5 e outros navegadores antigos: cores sem light-dark() */
+@supports not (color:light-dark(#000,#fff)){:root{--bg:#fff6f8;--panel:#ffffff;--ink:#1f1230;--muted:#6b5a78;--line:#ecd8e2;--hema:#3b1f63;--hema-bg:#3b1f63;--eosin:#d9406f;--eosin-soft:#fde3ec;--ok:#137a4a;--ok-soft:#e2f6ec;--bad:#b4232f;--bad-soft:#fde5e7}.opt.sel{background:#f1ebfb}.expl{background:#f6f0fb}.callout.dica{background:#efe9fb}.cmp tbody th{background:#fbf3f7}.b0{--b:#c8365f}.b1{--b:#6b3fa0}.b2{--b:#0b7a7a}.b3{--b:#b0600f}.b4{--b:#2f6fb8}.b5{--b:#8f3482}.b6{--b:#367a32}@media (prefers-color-scheme:dark){:root{--bg:#170d22;--panel:#22142f;--ink:#f4e9f7;--muted:#b8a6c6;--line:#3a2650;--hema:#c9b3f2;--hema-bg:#2b1846;--eosin:#ff7aa2;--eosin-soft:#3d1a2e;--ok:#5fd39a;--ok-soft:#143424;--bad:#ff8a8f;--bad-soft:#3e1a1f}.opt.sel{background:#2e1d45}.expl{background:#251838}.callout.dica{background:#2a1c40}.cmp tbody th{background:#281a38}.b0{--b:#ff7aa2}.b1{--b:#b08be6}.b2{--b:#45c4c4}.b3{--b:#f0a24a}.b4{--b:#6fa8ee}.b5{--b:#d77fcb}.b6{--b:#7ccc75}}}
+dialog:not([open]){display:none}
+dialog.fb{display:block;position:fixed;top:8vh;left:0;right:0;margin:0 auto;z-index:60;box-shadow:0 0 0 100vmax rgba(20,5,30,.55)}
 </style>
 </head>
 <body>
@@ -767,15 +773,15 @@ function abrirDlg(modo){
  dlgModo=modo;$('dlgMsg').textContent='';
  if(modo==='exp'){$('dlgT').textContent='Copiar progresso';$('dlgP').textContent='Guarde este texto ou cole-o noutro aparelho para continuar de onde parou.';$('dlgTx').value=JSON.stringify(S);$('dlgOk').textContent='Copiar'}
  else{$('dlgT').textContent='Colar progresso';$('dlgP').textContent='Cole aqui o texto copiado noutro aparelho. Substitui o progresso atual.';$('dlgTx').value='';$('dlgOk').textContent='Importar'}
- $('dlg').showModal();
+ const dl=$('dlg');if(dl.showModal)dl.showModal();else{dl.setAttribute('open','');dl.classList.add('fb')}
 }
 $('expBtn').onclick=()=>abrirDlg('exp');
 $('impBtn').onclick=()=>abrirDlg('imp');
-$('dlgClose').onclick=()=>$('dlg').close();
+$('dlgClose').onclick=()=>{const dl=$('dlg');if(dl.close)dl.close();else dl.removeAttribute('open')};
 $('dlgOk').onclick=()=>{
  if(dlgModo==='exp'){
   const tx=$('dlgTx');tx.select();
-  navigator.clipboard.writeText(tx.value).then(()=>$('dlgMsg').textContent='Copiado.').catch(()=>$('dlgMsg').textContent='Não foi possível copiar automaticamente. Selecione o texto e copie.');
+  (navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(tx.value):new Promise((ok,no)=>{try{document.execCommand('copy')?ok():no()}catch(e){no()}})).then(()=>$('dlgMsg').textContent='Copiado.').catch(()=>$('dlgMsg').textContent='Não foi possível copiar automaticamente. Selecione o texto e copie.');
  }else{
   try{const d=JSON.parse($('dlgTx').value);if(!d||typeof d.resp!=='object')throw 0;S=estado(d);save();topo();route();$('dlgMsg').textContent='Progresso importado.'}
   catch(e){$('dlgMsg').textContent='O texto não parece ser um progresso válido.'}
@@ -928,8 +934,8 @@ function sisStats(sis){
 }
 function sequencia(){
  let k=0,t=new Date();t.setHours(12,0,0,0);
- if(!(S.dia[diaDe(t)]?.n))t=new Date(t.getTime()-DAY);
- while(S.dia[diaDe(t)]?.n){k++;t=new Date(t.getTime()-DAY)}
+ if(!((S.dia[diaDe(t)]||{}).n))t=new Date(t.getTime()-DAY);
+ while((S.dia[diaDe(t)]||{}).n){k++;t=new Date(t.getTime()-DAY)}
  return k;
 }
 function fracos(){
@@ -1023,7 +1029,7 @@ function route(){if(QS.length)mostrar()}
 addEventListener('hashchange',()=>{route();window.scrollTo({top:0})});
 
 // Mantém o simulado em curso quando a página é atualizada.
-function snap(){window.claude?.hot?.snapshot?.(()=>({Z}))}
+function snap(){const h=window.claude&&window.claude.hot;if(h&&h.snapshot)h.snapshot(()=>({Z}))}
 
 async function carregar(){
  try{
@@ -1033,9 +1039,9 @@ async function carregar(){
  }catch(e){$('loading').textContent='Não foi possível carregar as questões. Abra o site a partir de um endereço web (não como ficheiro local).';return}
  $('loading').hidden=true;
  load();renderChips();carregarAulas();carregarMapas();
- const h=window.claude?.hot;
+ const h=window.claude&&window.claude.hot;
  const start=d=>{if(d&&d.Z&&d.Z.ids&&d.Z.ids.every(id=>QBY[id]))Z=d.Z;if(!location.hash)history.replaceState(null,'','#inicio');route()};
- h&&h.ready?h.ready(start):start(h?.data);
+ h&&h.ready?h.ready(start):start(h&&h.data);
 }
 carregar();
 }
