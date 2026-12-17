@@ -1,0 +1,3455 @@
+{
+ "versao": 1,
+ "capitulos": [
+  {
+   "id": 1,
+   "nome": "Lesão celular",
+   "sistema": "Base",
+   "resumo": "Adaptações, lesão e morte celular, acumulações",
+   "mapa": null
+  },
+  {
+   "id": 2,
+   "nome": "Inflamação e reparo",
+   "sistema": "Base",
+   "resumo": "Inflamação aguda e crónica, granulomas, cicatrização",
+   "mapa": null
+  },
+  {
+   "id": 3,
+   "nome": "Neoplasia",
+   "sistema": "Base",
+   "resumo": "Oncogenes, supressores, carcinogénese, marcadores",
+   "mapa": null
+  },
+  {
+   "id": 4,
+   "nome": "Hemostasia",
+   "sistema": "Sangue",
+   "resumo": "Plaquetas, coagulação, trombose, embolia",
+   "mapa": null
+  },
+  {
+   "id": 5,
+   "nome": "Hemácias",
+   "sistema": "Sangue",
+   "resumo": "Anemias, hemólise, hemoglobinopatias",
+   "mapa": null
+  },
+  {
+   "id": 6,
+   "nome": "Leucócitos",
+   "sistema": "Sangue",
+   "resumo": "Leucemias, linfomas, mieloma, mieloproliferativas",
+   "mapa": null
+  },
+  {
+   "id": 7,
+   "nome": "Vascular",
+   "sistema": "Cardiovascular",
+   "resumo": "Vasculites, aterosclerose, aneurismas, tumores vasculares",
+   "mapa": null
+  },
+  {
+   "id": 8,
+   "nome": "Cardíaco",
+   "sistema": "Cardiovascular",
+   "resumo": "Isquemia, valvulopatias, endocardite, cardiomiopatias",
+   "mapa": null
+  },
+  {
+   "id": 9,
+   "nome": "Respiratório",
+   "sistema": "Respiratório",
+   "resumo": "Pneumonias, DPOC, doenças intersticiais, tumores",
+   "mapa": null
+  },
+  {
+   "id": 10,
+   "nome": "Gastrointestinal",
+   "sistema": "Digestivo",
+   "resumo": "Esófago, estômago, intestino, cólon",
+   "mapa": null
+  },
+  {
+   "id": 11,
+   "nome": "Pâncreas, vesícula e fígado",
+   "sistema": "Digestivo",
+   "resumo": "Pancreatite, litíase, hepatopatias, tumores",
+   "mapa": null
+  },
+  {
+   "id": 12,
+   "nome": "Rim e vias urinárias",
+   "sistema": "Renal",
+   "resumo": "Lesão renal aguda, glomerulopatias, litíase, tumores",
+   "mapa": null
+  },
+  {
+   "id": 13,
+   "nome": "Genital feminino e gestação",
+   "sistema": "Reprodutor",
+   "resumo": "Colo, útero, ovário, gravidez",
+   "mapa": null
+  },
+  {
+   "id": 14,
+   "nome": "Genital masculino",
+   "sistema": "Reprodutor",
+   "resumo": "Testículo, próstata, pénis",
+   "mapa": null
+  },
+  {
+   "id": 15,
+   "nome": "Endócrino",
+   "sistema": "Endócrino",
+   "resumo": "Hipófise, tiroide, paratiroide, suprarrenal",
+   "mapa": null
+  },
+  {
+   "id": 16,
+   "nome": "Mama",
+   "sistema": "Reprodutor",
+   "resumo": "Lesões benignas e carcinoma da mama",
+   "mapa": null
+  },
+  {
+   "id": 17,
+   "nome": "Sistema nervoso central",
+   "sistema": "Neuro e locomotor",
+   "resumo": "Hemorragias, degenerativas, tumores, infeções",
+   "mapa": null
+  },
+  {
+   "id": 18,
+   "nome": "Musculoesquelético",
+   "sistema": "Neuro e locomotor",
+   "resumo": "Osso, articulações, músculo",
+   "mapa": null
+  },
+  {
+   "id": 19,
+   "nome": "Pele",
+   "sistema": "Pele",
+   "resumo": "Dermatoses, doenças bolhosas, tumores cutâneos",
+   "mapa": null
+  }
+ ],
+ "questoes": [
+  {
+   "id": "c01-q01",
+   "cap": 1,
+   "tema": "Adaptações celulares",
+   "enunciado": "Homem de 58 anos com hipertensão arterial mal controlada há 15 anos. O ecocardiograma mostra espessamento concêntrico da parede do ventrículo esquerdo. Qual é o mecanismo celular predominante deste aumento de massa?",
+   "alternativas": [
+    "Hipertrofia dos cardiomiócitos, com mais proteínas e miofilamentos por célula",
+    "Hiperplasia dos cardiomiócitos por reentrada no ciclo celular",
+    "Metaplasia do miocárdio para tecido fibroso",
+    "Edema intersticial por aumento da pressão capilar",
+    "Infiltração gordurosa do miocárdio"
+   ],
+   "correta": 0,
+   "explicacao": "Os cardiomiócitos são células permanentes e praticamente não se dividem. Perante sobrecarga de pressão, aumentam de tamanho (hipertrofia) à custa de síntese de proteínas e organelos. A hiperplasia exige células capazes de entrar no ciclo celular, o que não é o caso do músculo cardíaco adulto."
+  },
+  {
+   "id": "c01-q02",
+   "cap": 1,
+   "tema": "Metaplasia",
+   "enunciado": "Mulher de 52 anos com pirose há muitos anos faz endoscopia. A biópsia do esófago distal mostra epitélio colunar com células caliciformes. Qual é a interpretação correta?",
+   "alternativas": [
+    "Displasia de alto grau do epitélio escamoso",
+    "Metaplasia intestinal (esófago de Barrett), lesão que aumenta o risco de adenocarcinoma",
+    "Hiperplasia reativa do epitélio escamoso por refluxo",
+    "Heterotopia de mucosa gástrica sem significado clínico",
+    "Carcinoma epidermoide in situ"
+   ],
+   "correta": 1,
+   "explicacao": "A exposição crónica ao ácido leva à substituição do epitélio escamoso por epitélio colunar com células caliciformes, um tipo de metaplasia intestinal. É uma adaptação reversível, mas pode progredir para displasia e adenocarcinoma do esófago distal."
+  },
+  {
+   "id": "c01-q03",
+   "cap": 1,
+   "tema": "Necrose",
+   "enunciado": "Doente morre 3 dias após enfarte agudo do miocárdio. Na autópsia, a área afetada mantém o contorno das células, mas sem núcleos, com citoplasma intensamente eosinofílico e infiltrado de neutrófilos. Que tipo de necrose é esta?",
+   "alternativas": [
+    "Necrose liquefativa",
+    "Necrose caseosa",
+    "Necrose de coagulação",
+    "Necrose gordurosa",
+    "Necrose fibrinoide"
+   ],
+   "correta": 2,
+   "explicacao": "A isquemia na maioria dos órgãos sólidos (coração, rim, baço) produz necrose de coagulação: as proteínas desnaturam, a arquitetura do tecido mantém-se e os núcleos desaparecem. Neutrófilos chegam entre o 1.º e o 3.º dia."
+  },
+  {
+   "id": "c01-q04",
+   "cap": 1,
+   "tema": "Necrose",
+   "enunciado": "Homem de 70 anos teve um AVC isquémico há 4 semanas. Na neuroimagem, a área do enfarte corresponde agora a uma cavidade com conteúdo líquido. Que processo explica este achado?",
+   "alternativas": [
+    "Necrose de coagulação com fibrose",
+    "Necrose liquefativa, pela digestão enzimática do tecido cerebral pela microglia",
+    "Necrose caseosa por infeção secundária",
+    "Apoptose em massa dos neurónios",
+    "Calcificação distrófica"
+   ],
+   "correta": 1,
+   "explicacao": "O enfarte cerebral é a exceção à regra da necrose de coagulação: o tecido é rico em lípidos e pobre em estroma, e as enzimas libertadas por neutrófilos e microglia liquefazem-no, deixando um quisto. A necrose liquefativa também ocorre em abcessos bacterianos."
+  },
+  {
+   "id": "c01-q05",
+   "cap": 1,
+   "tema": "Necrose",
+   "enunciado": "Mulher de 45 anos com pancreatite aguda grave. Na TC, há áreas de necrose peripancreática com depósitos de cálcio. Qual é o mecanismo destes depósitos?",
+   "alternativas": [
+    "Calcificação metastática por hipercalcemia",
+    "Saponificação: ácidos gordos libertados pela lipase ligam-se ao cálcio",
+    "Necrose caseosa por tuberculose pancreática",
+    "Precipitação de cristais de oxalato",
+    "Deposição de amiloide calcificado"
+   ],
+   "correta": 1,
+   "explicacao": "Na necrose gordurosa enzimática, a lipase pancreática liberta ácidos gordos dos adipócitos, que se combinam com o cálcio formando sabões (saponificação). Visualmente surgem manchas brancas de aspeto calcário. O consumo de cálcio pode contribuir para a hipocalcemia da pancreatite."
+  },
+  {
+   "id": "c01-q06",
+   "cap": 1,
+   "tema": "Apoptose",
+   "enunciado": "Um linfoma de células B tem sobre-expressão da proteína BCL2. Qual é a consequência direta desta alteração sobre a apoptose?",
+   "alternativas": [
+    "Ativação da via extrínseca pelo recetor Fas",
+    "Aumento da permeabilidade da membrana mitocondrial e libertação de citocromo c",
+    "Estabilização da membrana mitocondrial, impedindo a libertação de citocromo c e a ativação das caspases",
+    "Ativação direta da caspase 8",
+    "Lise celular com inflamação acentuada"
+   ],
+   "correta": 2,
+   "explicacao": "BCL2 é uma proteína anti-apoptótica que mantém a integridade da membrana mitocondrial. Sem libertação de citocromo c, a via intrínseca não ativa as caspases executoras e as células sobrevivem para além do normal, como no linfoma folicular com t(14;18)."
+  },
+  {
+   "id": "c01-q07",
+   "cap": 1,
+   "tema": "Lesão celular",
+   "enunciado": "Na lesão celular por hipóxia, qual dos seguintes achados indica que a lesão passou a ser irreversível?",
+   "alternativas": [
+    "Tumefação celular por falha da bomba Na+/K+ ATPase",
+    "Perda de microvilosidades",
+    "Formação de bolhas na membrana plasmática",
+    "Lesão da membrana mitocondrial e lisossómica, com libertação de enzimas",
+    "Desagregação dos ribossomas do retículo endoplasmático"
+   ],
+   "correta": 3,
+   "explicacao": "Tumefação, perda de microvilosidades, bolhas e desagregação ribossómica são alterações reversíveis. O ponto de não retorno é o dano das membranas: mitocôndria (perda da produção de ATP e saída de citocromo c), lisossomas (autodigestão) e membrana plasmática (saída de enzimas como a troponina)."
+  },
+  {
+   "id": "c01-q08",
+   "cap": 1,
+   "tema": "Calcificação",
+   "enunciado": "Homem de 80 anos com estenose aórtica. A válvula excisada mostra calcificação extensa. O cálcio e o fosfato séricos são normais. Como se classifica esta calcificação?",
+   "alternativas": [
+    "Calcificação metastática",
+    "Calcificação distrófica, em tecido lesado, com cálcio sérico normal",
+    "Calcinose idiopática",
+    "Calcificação por hiperparatiroidismo",
+    "Ossificação heterotópica"
+   ],
+   "correta": 1,
+   "explicacao": "A calcificação distrófica ocorre em tecidos lesados ou degenerados com cálcio e fosfato séricos normais (válvulas, ateromas, áreas de necrose). A metastática surge em tecido normal quando há hipercalcemia ou hiperfosfatemia, como na doença renal crónica."
+  },
+  {
+   "id": "c01-q09",
+   "cap": 1,
+   "tema": "Amiloidose",
+   "enunciado": "Homem de 65 anos com mieloma múltiplo desenvolve síndrome nefrótica e macroglossia. A biópsia renal mostra material amorfo que, corado com vermelho do Congo, tem birrefringência verde-maçã sob luz polarizada. Qual é a proteína depositada?",
+   "alternativas": [
+    "Proteína amiloide sérica A (AA)",
+    "Transtirretina",
+    "Cadeias leves de imunoglobulina (AL)",
+    "Beta-2 microglobulina",
+    "Peptídeo beta-amiloide"
+   ],
+   "correta": 2,
+   "explicacao": "Na amiloidose primária (AL), associada a discrasias de plasmócitos como o mieloma, depositam-se cadeias leves de imunoglobulina, sobretudo lambda. A AA surge em inflamação crónica; a beta-2 microglobulina em diálise de longa duração; a transtirretina na forma senil cardíaca."
+  },
+  {
+   "id": "c01-q10",
+   "cap": 1,
+   "tema": "Radicais livres",
+   "enunciado": "Jovem de 19 anos ingeriu grande quantidade de paracetamol há 8 horas. Qual é o mecanismo da lesão hepática e o antídoto indicado?",
+   "alternativas": [
+    "Produção de NAPQI, metabolito que se acumula quando a glutationa se esgota; N-acetilcisteína",
+    "Inibição da ciclo-oxigenase hepática; flumazenil",
+    "Formação de radicais hidroxilo pela reação de Fenton; deferoxamina",
+    "Bloqueio da cadeia respiratória mitocondrial; azul de metileno",
+    "Lesão autoimune; corticosteroides"
+   ],
+   "correta": 0,
+   "explicacao": "O paracetamol é metabolizado pelo citocromo P450 em NAPQI, um intermediário reativo normalmente neutralizado pela glutationa. Em sobredose, a glutationa esgota-se e surge necrose centrolobular. A N-acetilcisteína repõe a glutationa e é mais eficaz nas primeiras 8 a 10 horas."
+  },
+  {
+   "id": "c01-q11",
+   "cap": 1,
+   "tema": "Atrofia e autofagia",
+   "enunciado": "Mulher de 82 anos, acamada há meses, tem redução do volume muscular. Na biópsia, as fibras musculares estão pequenas e contêm grânulos castanho-amarelados perinucleares. O que são estes grânulos?",
+   "alternativas": [
+    "Hemossiderina por hemorragia antiga",
+    "Lipofuscina, resíduo de membranas oxidadas não digeridas pelos lisossomas",
+    "Melanina",
+    "Bilirrubina",
+    "Depósitos de glicogénio"
+   ],
+   "correta": 1,
+   "explicacao": "Na atrofia, a célula reduz organelos por autofagia. Os restos não digeridos, sobretudo lípidos peroxidados, acumulam-se como lipofuscina, o pigmento de desgaste típico do envelhecimento e das células atróficas."
+  },
+  {
+   "id": "c02-q01",
+   "cap": 2,
+   "tema": "Mediadores da inflamação",
+   "enunciado": "Segundos após uma picada de abelha, surge edema e eritema no local. Que célula e mediador são os principais responsáveis por esta fase imediata?",
+   "alternativas": [
+    "Neutrófilos e elastase",
+    "Mastócitos e histamina",
+    "Macrófagos e TNF",
+    "Linfócitos T e interferão gama",
+    "Plaquetas e tromboxano A2"
+   ],
+   "correta": 1,
+   "explicacao": "Na fase imediata da inflamação aguda, a desgranulação dos mastócitos liberta histamina já pré-formada, que dilata arteríolas e aumenta a permeabilidade das vénulas pós-capilares. Os mediadores sintetizados de novo (prostaglandinas, leucotrienos) prolongam a resposta."
+  },
+  {
+   "id": "c02-q02",
+   "cap": 2,
+   "tema": "Defeitos dos leucócitos",
+   "enunciado": "Recém-nascido com queda do coto umbilical aos 30 dias, infeções bacterianas de repetição sem formação de pus e leucocitose neutrofílica marcada. Qual é o defeito mais provável?",
+   "alternativas": [
+    "Deficiência de NADPH oxidase",
+    "Mutação no gene LYST",
+    "Deficiência de integrinas CD18 (adesão leucocitária tipo 1)",
+    "Deficiência de mieloperoxidase",
+    "Deficiência do inibidor de C1"
+   ],
+   "correta": 2,
+   "explicacao": "Na deficiência de adesão leucocitária tipo 1, a falta de CD18 impede a adesão firme dos neutrófilos ao endotélio. Eles ficam no sangue (leucocitose) e não chegam aos tecidos, por isso não há pus. A queda tardia do coto umbilical é um sinal clássico."
+  },
+  {
+   "id": "c02-q03",
+   "cap": 2,
+   "tema": "Defeitos dos leucócitos",
+   "enunciado": "Rapaz de 6 anos com abcessos hepáticos por Staphylococcus aureus e pneumonia por Aspergillus. O teste da di-hidrorrodamina por citometria não mostra produção de espécies reativas de oxigénio. Qual é o diagnóstico?",
+   "alternativas": [
+    "Doença granulomatosa crónica",
+    "Síndrome de Chédiak-Higashi",
+    "Deficiência de mieloperoxidase",
+    "Agamaglobulinemia ligada ao X",
+    "Síndrome de DiGeorge"
+   ],
+   "correta": 0,
+   "explicacao": "Na doença granulomatosa crónica há defeito da NADPH oxidase e falha da explosão respiratória. Os microrganismos catalase-positivos (S. aureus, Aspergillus, Serratia, Burkholderia) destroem o próprio peróxido de hidrogénio e sobrevivem dentro dos fagócitos."
+  },
+  {
+   "id": "c02-q04",
+   "cap": 2,
+   "tema": "Defeitos dos leucócitos",
+   "enunciado": "Criança com infeções piogénicas recorrentes, albinismo parcial e neuropatia periférica. O esfregaço mostra neutrófilos com grânulos citoplasmáticos gigantes. Qual é o mecanismo?",
+   "alternativas": [
+    "Ausência de integrinas",
+    "Defeito no tráfego de vesículas e na fusão de fagossomas com lisossomas",
+    "Falta de mieloperoxidase",
+    "Deficiência de complemento C3",
+    "Défice de imunidade humoral"
+   ],
+   "correta": 1,
+   "explicacao": "A síndrome de Chédiak-Higashi resulta de mutação no gene LYST, que regula o tráfego intracelular. Os lisossomas fundem-se de forma anómala (grânulos gigantes) e não se juntam aos fagossomas. O mesmo defeito afeta melanossomas (albinismo) e neurónios."
+  },
+  {
+   "id": "c02-q05",
+   "cap": 2,
+   "tema": "Mediadores da inflamação",
+   "enunciado": "Mulher de 25 anos com episódios recorrentes de edema da face e laringe, sem urticária nem prurido, e que pioraram após iniciar um inibidor da ECA. Qual é o mediador principal?",
+   "alternativas": [
+    "Histamina",
+    "Leucotrieno B4",
+    "Bradicinina",
+    "Prostaglandina E2",
+    "Interleucina 8"
+   ],
+   "correta": 2,
+   "explicacao": "No angioedema hereditário, a deficiência do inibidor de C1 deixa a calicreína ativa e aumenta a bradicinina, que causa edema sem prurido. A ECA degrada bradicinina; por isso os inibidores da ECA estão contraindicados e podem causar angioedema mesmo sem a doença hereditária."
+  },
+  {
+   "id": "c02-q06",
+   "cap": 2,
+   "tema": "Inflamação granulomatosa",
+   "enunciado": "Na tuberculose, o granuloma depende da ativação dos macrófagos por linfócitos Th1. Que citocina dos linfócitos Th1 faz esta ativação?",
+   "alternativas": [
+    "Interleucina 4",
+    "Interferão gama",
+    "Interleucina 10",
+    "Interleucina 5",
+    "TGF-beta"
+   ],
+   "correta": 1,
+   "explicacao": "O macrófago apresenta antigénio e liberta IL-12, que induz a diferenciação Th1. O linfócito Th1 produz interferão gama, que ativa o macrófago, transformando-o em célula epitelioide e célula gigante multinucleada. Bloquear o TNF (outro pilar do granuloma) pode reativar tuberculose latente."
+  },
+  {
+   "id": "c02-q07",
+   "cap": 2,
+   "tema": "Inflamação granulomatosa",
+   "enunciado": "Mulher afrodescendente de 35 anos com tosse seca, adenopatias hilares bilaterais na radiografia e cálcio sérico elevado. A biópsia mostra granulomas sem necrose. Qual é a causa da hipercalcemia?",
+   "alternativas": [
+    "Produção de PTHrP pelos granulomas",
+    "Destruição óssea por metástases",
+    "Atividade da 1-alfa-hidroxilase nos macrófagos dos granulomas, aumentando a vitamina D ativa",
+    "Hiperparatiroidismo primário concomitante",
+    "Imobilização prolongada"
+   ],
+   "correta": 2,
+   "explicacao": "Na sarcoidose, os macrófagos ativados convertem 25-hidroxivitamina D em calcitriol, que aumenta a absorção intestinal de cálcio. Os granulomas não caseosos, as adenopatias hilares bilaterais e o predomínio em mulheres afrodescendentes são característicos."
+  },
+  {
+   "id": "c02-q08",
+   "cap": 2,
+   "tema": "Resposta sistémica",
+   "enunciado": "Na inflamação sistémica, que citocina é a principal indutora da síntese hepática de proteína C-reativa e de hepcidina?",
+   "alternativas": [
+    "Interleucina 2",
+    "Interleucina 6",
+    "Interleucina 4",
+    "Interferão alfa",
+    "Interleucina 10"
+   ],
+   "correta": 1,
+   "explicacao": "A IL-6, junto com IL-1 e TNF, comanda a resposta de fase aguda. No fígado induz PCR, fibrinogénio, amiloide sérico A e hepcidina. A hepcidina bloqueia a ferroportina e retém o ferro nos macrófagos, o mecanismo da anemia da doença crónica."
+  },
+  {
+   "id": "c02-q09",
+   "cap": 2,
+   "tema": "Cicatrização",
+   "enunciado": "Um marinheiro com dieta pobre em fruta fresca apresenta gengivas que sangram e feridas que não cicatrizam. Que passo da síntese de colagénio está afetado?",
+   "alternativas": [
+    "Clivagem dos propeptídeos terminais",
+    "Ligação cruzada pela lisil oxidase dependente de cobre",
+    "Hidroxilação de prolina e lisina, dependente de vitamina C",
+    "Transcrição dos genes de pró-colagénio",
+    "Glicosilação no aparelho de Golgi"
+   ],
+   "correta": 2,
+   "explicacao": "A vitamina C é cofator das hidroxilases de prolina e lisina. Sem hidroxilação, a tripla hélice fica instável e o colagénio é frágil, o que explica o escorbuto. A deficiência de cobre afeta a lisil oxidase, um passo posterior."
+  },
+  {
+   "id": "c02-q10",
+   "cap": 2,
+   "tema": "Cicatrização",
+   "enunciado": "Mulher de 22 anos desenvolve, semanas após a perfuração do lóbulo da orelha, uma massa firme que ultrapassa os limites da ferida original. Qual é a interpretação?",
+   "alternativas": [
+    "Cicatriz hipertrófica, confinada à ferida",
+    "Queloide, com excesso de colagénio desorganizado para além da ferida",
+    "Granuloma de corpo estranho",
+    "Carcinoma espinocelular",
+    "Quisto epidérmico"
+   ],
+   "correta": 1,
+   "explicacao": "O queloide é uma cicatrização excessiva que ultrapassa os limites da lesão original e tende a recidivar após excisão. É mais frequente em pessoas de pele negra e em locais como o lóbulo da orelha. A cicatriz hipertrófica fica dentro da ferida e pode regredir."
+  },
+  {
+   "id": "c02-q11",
+   "cap": 2,
+   "tema": "Mediadores da inflamação",
+   "enunciado": "Qual destes mediadores é um potente fator quimiotático para neutrófilos?",
+   "alternativas": [
+    "Leucotrieno C4",
+    "Histamina",
+    "Leucotrieno B4",
+    "Prostaciclina",
+    "Bradicinina"
+   ],
+   "correta": 2,
+   "explicacao": "LTB4, C5a, IL-8 e produtos bacterianos atraem neutrófilos. Os leucotrienos C4, D4 e E4 causam broncoconstrição e aumento de permeabilidade, papel importante na asma. A prostaciclina é vasodilatadora e inibe a agregação plaquetária."
+  },
+  {
+   "id": "c03-q01",
+   "cap": 3,
+   "tema": "Oncogenes",
+   "enunciado": "Um adenocarcinoma do pâncreas tem uma mutação pontual que bloqueia a atividade GTPase de uma proteína de sinalização. Que gene está provavelmente mutado?",
+   "alternativas": [
+    "TP53",
+    "KRAS",
+    "APC",
+    "RB1",
+    "BRCA2"
+   ],
+   "correta": 1,
+   "explicacao": "RAS é uma proteína G que passa um sinal de crescimento enquanto está ligada a GTP. A mutação que impede a hidrólise do GTP mantém-na ativa de forma permanente. KRAS está mutado na grande maioria dos adenocarcinomas do pâncreas e em muitos do cólon e pulmão."
+  },
+  {
+   "id": "c03-q02",
+   "cap": 3,
+   "tema": "Genes supressores tumorais",
+   "enunciado": "Família com vários membros jovens com sarcomas, carcinoma da mama, tumores cerebrais e leucemia. Qual é a alteração germinativa mais provável?",
+   "alternativas": [
+    "Mutação de APC",
+    "Mutação de TP53 (síndrome de Li-Fraumeni)",
+    "Mutação de genes de reparação de erros de emparelhamento",
+    "Mutação de RET",
+    "Mutação de VHL"
+   ],
+   "correta": 1,
+   "explicacao": "Na síndrome de Li-Fraumeni, herda-se um alelo de TP53 inativo. Basta uma segunda alteração somática para perder o guardião do genoma, que normalmente para o ciclo celular em G1 perante dano do ADN e induz apoptose. Daí múltiplos tumores em idade jovem."
+  },
+  {
+   "id": "c03-q03",
+   "cap": 3,
+   "tema": "Genes supressores tumorais",
+   "enunciado": "Criança de 2 anos com retinoblastoma bilateral. Na adolescência tem risco aumentado de que outro tumor?",
+   "alternativas": [
+    "Osteossarcoma",
+    "Hepatoblastoma",
+    "Tumor de Wilms",
+    "Neuroblastoma",
+    "Meduloblastoma"
+   ],
+   "correta": 0,
+   "explicacao": "O retinoblastoma bilateral indica mutação germinativa de RB1. RB normalmente retém a célula em G1 ao ligar E2F. Com um alelo já perdido em todas as células, basta um segundo acontecimento para surgir tumor, sobretudo retinoblastoma e, mais tarde, osteossarcoma."
+  },
+  {
+   "id": "c03-q04",
+   "cap": 3,
+   "tema": "Disseminação",
+   "enunciado": "Qual destes carcinomas tem disseminação hematogénica precoce característica, com invasão da veia do órgão de origem?",
+   "alternativas": [
+    "Carcinoma ductal da mama",
+    "Carcinoma papilar da tiroide",
+    "Carcinoma de células renais",
+    "Carcinoma epidermoide do colo do útero",
+    "Carcinoma basocelular"
+   ],
+   "correta": 2,
+   "explicacao": "Os carcinomas disseminam-se em regra por via linfática e os sarcomas por via hematogénica. Exceções conhecidas de carcinomas com via hematogénica: carcinoma de células renais (veia renal), hepatocelular (veias hepáticas), folicular da tiroide e coriocarcinoma."
+  },
+  {
+   "id": "c03-q05",
+   "cap": 3,
+   "tema": "Diagnóstico",
+   "enunciado": "Tumor de células fusiformes na pele é positivo, na imuno-histoquímica, para S-100 e HMB-45. Qual é o diagnóstico mais provável?",
+   "alternativas": [
+    "Leiomiossarcoma",
+    "Melanoma",
+    "Carcinoma epidermoide",
+    "Linfoma",
+    "Rabdomiossarcoma"
+   ],
+   "correta": 1,
+   "explicacao": "S-100 marca células derivadas da crista neural (melanócitos, células de Schwann) e HMB-45 é mais específico de melanócitos. Desmina indica músculo, queratina indica epitélio, CD45 indica linfócitos e GFAP indica astrócitos."
+  },
+  {
+   "id": "c03-q06",
+   "cap": 3,
+   "tema": "Prognóstico",
+   "enunciado": "Qual dos seguintes fatores tem maior peso no prognóstico da maioria dos tumores malignos?",
+   "alternativas": [
+    "Grau histológico",
+    "Estádio (tamanho, envolvimento ganglionar e metástases)",
+    "Idade do doente",
+    "Índice mitótico",
+    "Presença de necrose"
+   ],
+   "correta": 1,
+   "explicacao": "O grau descreve o quanto o tumor se parece com o tecido normal, enquanto o estádio (TNM) mede a extensão da doença. O estádio é o fator prognóstico mais importante e, dentro dele, as metástases à distância pesam mais."
+  },
+  {
+   "id": "c03-q07",
+   "cap": 3,
+   "tema": "Carcinogéneos",
+   "enunciado": "Trabalhador de uma fábrica de plásticos (PVC) desenvolve um tumor vascular maligno do fígado. Qual é o tumor e o agente?",
+   "alternativas": [
+    "Carcinoma hepatocelular e aflatoxina",
+    "Angiossarcoma hepático e cloreto de vinilo",
+    "Colangiocarcinoma e Clonorchis",
+    "Hemangioma e estrogénios",
+    "Hepatoblastoma e arsénio"
+   ],
+   "correta": 1,
+   "explicacao": "O cloreto de vinilo, usado no fabrico de PVC, associa-se ao angiossarcoma do fígado (o arsénio e o Thorotrast também). A aflatoxina (Aspergillus) causa mutação de TP53 e carcinoma hepatocelular; Clonorchis associa-se a colangiocarcinoma."
+  },
+  {
+   "id": "c03-q08",
+   "cap": 3,
+   "tema": "Vírus oncogénicos",
+   "enunciado": "No carcinoma do colo do útero associado a HPV de alto risco, qual é o mecanismo das proteínas virais E6 e E7?",
+   "alternativas": [
+    "E6 ativa RAS e E7 ativa MYC",
+    "E6 promove a degradação de p53 e E7 liga-se a RB, inativando-a",
+    "E6 e E7 integram-se no gene de BCL2",
+    "E6 inibe a telomerase e E7 ativa BCL2",
+    "E6 e E7 causam translocação t(8;14)"
+   ],
+   "correta": 1,
+   "explicacao": "As proteínas virais neutralizam os dois principais supressores tumorais: E6 leva p53 à degradação e E7 liga-se a RB, libertando E2F e o ciclo celular. Os tipos 16 e 18 são os de maior risco oncogénico."
+  },
+  {
+   "id": "c03-q09",
+   "cap": 3,
+   "tema": "Síndromes paraneoplásicas",
+   "enunciado": "Fumador de 66 anos com massa pulmonar central e cálcio sérico de 13,5 mg/dL, com PTH baixa. Qual é o tipo histológico mais provável e o mecanismo?",
+   "alternativas": [
+    "Carcinoma de pequenas células, secreção de ACTH",
+    "Carcinoma epidermoide, secreção de peptídeo relacionado com a PTH (PTHrP)",
+    "Adenocarcinoma, secreção de calcitriol",
+    "Tumor carcinoide, secreção de serotonina",
+    "Mesotelioma, metástases ósseas"
+   ],
+   "correta": 1,
+   "explicacao": "A hipercalcemia humoral maligna é causada por PTHrP, que atua no recetor da PTH; a PTH endógena fica suprimida. O carcinoma epidermoide do pulmão é um exemplo clássico. O carcinoma de pequenas células associa-se mais a ACTH e ADH."
+  },
+  {
+   "id": "c03-q10",
+   "cap": 3,
+   "tema": "Marcadores tumorais",
+   "enunciado": "Homem de 55 anos com cirrose por hepatite C apresenta nódulo hepático novo. Qual marcador sérico é mais útil para apoiar a suspeita de carcinoma hepatocelular?",
+   "alternativas": [
+    "CEA",
+    "CA-125",
+    "Alfa-fetoproteína",
+    "CA 19-9",
+    "Fosfatase ácida prostática"
+   ],
+   "correta": 2,
+   "explicacao": "A alfa-fetoproteína eleva-se no carcinoma hepatocelular e nos tumores do saco vitelino. Os marcadores tumorais servem sobretudo para seguimento e apoio diagnóstico, não para rastreio isolado, porque não são específicos."
+  },
+  {
+   "id": "c03-q11",
+   "cap": 3,
+   "tema": "Biologia tumoral",
+   "enunciado": "Qual enzima permite às células tumorais evitar o encurtamento dos telómeros e manter divisões ilimitadas?",
+   "alternativas": [
+    "Topoisomerase II",
+    "Telomerase",
+    "ADN polimerase delta",
+    "Ciclina D1",
+    "Metaloproteinase 9"
+   ],
+   "correta": 1,
+   "explicacao": "A cada divisão os telómeros encurtam, até a célula entrar em senescência. A maioria dos cancros reativa a telomerase, que acrescenta repetições teloméricas e dá potencial replicativo ilimitado."
+  },
+  {
+   "id": "c04-q01",
+   "cap": 4,
+   "tema": "Hemostasia primária",
+   "enunciado": "Mulher de 24 anos com menorragia desde a menarca e hemorragia prolongada após extração dentária. Plaquetas normais, tempo de tromboplastina parcial ativada ligeiramente prolongado, tempo de protrombina normal. Qual é o diagnóstico mais provável?",
+   "alternativas": [
+    "Hemofilia A",
+    "Doença de von Willebrand",
+    "Púrpura trombocitopénica imune",
+    "Deficiência de vitamina K",
+    "Síndrome de Bernard-Soulier"
+   ],
+   "correta": 1,
+   "explicacao": "A doença de von Willebrand é a doença hemorrágica hereditária mais comum. Causa hemorragia mucocutânea (defeito na adesão plaquetária) e pode prolongar o TTPa porque o fator de von Willebrand estabiliza o fator VIII. A desmopressina aumenta a libertação de FvW endotelial."
+  },
+  {
+   "id": "c04-q02",
+   "cap": 4,
+   "tema": "Hemostasia primária",
+   "enunciado": "Criança de 5 anos, 2 semanas após uma virose, apresenta petéquias e equimoses. Plaquetas 12.000/µL, restante hemograma normal, sem hepatoesplenomegalia. A medula mostraria provavelmente:",
+   "alternativas": [
+    "Megacariócitos aumentados",
+    "Aplasia medular",
+    "Infiltração por blastos",
+    "Fibrose",
+    "Megaloblastos"
+   ],
+   "correta": 0,
+   "explicacao": "Na púrpura trombocitopénica imune, autoanticorpos IgG contra glicoproteínas plaquetárias (como GPIIb/IIIa) levam à destruição das plaquetas no baço. A medula compensa aumentando os megacariócitos. Na criança, costuma ser autolimitada após infeção viral."
+  },
+  {
+   "id": "c04-q03",
+   "cap": 4,
+   "tema": "Microangiopatias trombóticas",
+   "enunciado": "Mulher de 35 anos com febre, confusão, plaquetas de 15.000/µL, anemia com esquizócitos, LDH elevada e creatinina ligeiramente aumentada. TP e TTPa normais. Qual é o mecanismo e o tratamento urgente?",
+   "alternativas": [
+    "Consumo de fatores da coagulação; plasma fresco e heparina",
+    "Deficiência adquirida de ADAMTS13 com multímeros gigantes de FvW; plasmaférese",
+    "Anticorpos contra GPIIb/IIIa; corticoides e esplenectomia imediata",
+    "Toxina Shiga; antibiótico",
+    "Anticorpos anti-PF4; suspender heparina"
+   ],
+   "correta": 1,
+   "explicacao": "Na púrpura trombocitopénica trombótica, autoanticorpos contra ADAMTS13 impedem a clivagem dos multímeros de FvW, formando microtrombos de plaquetas. TP e TTPa normais distinguem-na da CID. A plaquetaférese/plasmaférese remove os anticorpos e repõe a enzima."
+  },
+  {
+   "id": "c04-q04",
+   "cap": 4,
+   "tema": "Microangiopatias trombóticas",
+   "enunciado": "Criança de 4 anos, uma semana depois de diarreia com sangue, apresenta oligúria, palidez e petéquias. Hemograma com esquizócitos e trombocitopenia. Qual é o agente mais provável?",
+   "alternativas": [
+    "Salmonella typhi",
+    "E. coli produtora de toxina Shiga (O157:H7)",
+    "Rotavírus",
+    "Clostridioides difficile",
+    "Giardia lamblia"
+   ],
+   "correta": 1,
+   "explicacao": "A síndrome hemolítica urémica típica segue-se a diarreia por E. coli produtora de toxina Shiga, que lesa o endotélio sobretudo renal. Resulta em anemia hemolítica microangiopática, trombocitopenia e lesão renal aguda."
+  },
+  {
+   "id": "c04-q05",
+   "cap": 4,
+   "tema": "Hemostasia secundária",
+   "enunciado": "Rapaz de 8 anos com hemartroses do joelho de repetição. TTPa prolongado que corrige quando misturado com plasma normal; TP e plaquetas normais. Qual é o diagnóstico mais provável?",
+   "alternativas": [
+    "Doença de von Willebrand tipo 1",
+    "Hemofilia A (deficiência de fator VIII)",
+    "Anticoagulante lúpico",
+    "Deficiência de fator VII",
+    "Deficiência de vitamina K"
+   ],
+   "correta": 1,
+   "explicacao": "Hemorragias profundas (articulações, músculos) apontam para defeito da coagulação. A hemofilia A é ligada ao X e afeta a via intrínseca, prolongando só o TTPa. A correção no teste de mistura indica deficiência de fator e não inibidor."
+  },
+  {
+   "id": "c04-q06",
+   "cap": 4,
+   "tema": "Hemostasia secundária",
+   "enunciado": "Recém-nascido sem profilaxia ao nascer tem hemorragia gastrointestinal ao 3.º dia de vida. Que fatores estão diminuídos?",
+   "alternativas": [
+    "Fatores VIII e IX",
+    "Fatores II, VII, IX e X, e proteínas C e S",
+    "Apenas o fibrinogénio",
+    "Fator de von Willebrand",
+    "Fatores XI e XII"
+   ],
+   "correta": 1,
+   "explicacao": "Os recém-nascidos têm pouca vitamina K: o intestino ainda não tem flora e o leite materno é pobre nela. A vitamina K é necessária para a gama-carboxilação dos fatores II, VII, IX e X e das proteínas C e S. A profilaxia com vitamina K ao nascer previne a doença hemorrágica do recém-nascido."
+  },
+  {
+   "id": "c04-q07",
+   "cap": 4,
+   "tema": "Coagulação intravascular disseminada",
+   "enunciado": "Doente com sépsis por gram-negativos apresenta hemorragia em locais de punção, plaquetas baixas, TP e TTPa prolongados, fibrinogénio baixo. Que exame confirma melhor a ativação da coagulação e fibrinólise?",
+   "alternativas": [
+    "Tempo de hemorragia",
+    "Dímeros-D elevados",
+    "Teste de Coombs",
+    "Contagem de reticulócitos",
+    "Agregação plaquetária com ristocetina"
+   ],
+   "correta": 1,
+   "explicacao": "Na CID, a ativação difusa da coagulação consome plaquetas e fatores, enquanto a fibrinólise do fibrina formada gera dímeros-D. As causas mais comuns incluem sépsis, complicações obstétricas, trauma e leucemia promielocítica aguda."
+  },
+  {
+   "id": "c04-q08",
+   "cap": 4,
+   "tema": "Trombofilias",
+   "enunciado": "Mulher de 28 anos com trombose venosa profunda pouco depois de iniciar contracetivo oral combinado; a mãe teve embolia pulmonar. Qual é a trombofilia hereditária mais comum em pessoas de ascendência europeia?",
+   "alternativas": [
+    "Deficiência de antitrombina",
+    "Fator V de Leiden",
+    "Deficiência de proteína S",
+    "Mutação do gene da protrombina",
+    "Hiper-homocisteinemia"
+   ],
+   "correta": 1,
+   "explicacao": "No fator V de Leiden, uma mutação torna o fator V resistente à inativação pela proteína C ativada. É a trombofilia hereditária mais comum em populações europeias. Os estrogénios aumentam o risco trombótico, que se soma."
+  },
+  {
+   "id": "c04-q09",
+   "cap": 4,
+   "tema": "Fármacos e hemostasia",
+   "enunciado": "Doente internado a fazer heparina não fracionada há 7 dias tem queda de 60% das plaquetas e trombose venosa nova. Qual é a conduta correta?",
+   "alternativas": [
+    "Manter heparina e transfundir plaquetas",
+    "Suspender a heparina e iniciar anticoagulante não heparínico, como argatroban",
+    "Trocar por heparina de baixo peso molecular",
+    "Iniciar varfarina isolada imediatamente",
+    "Suspender toda a anticoagulação"
+   ],
+   "correta": 1,
+   "explicacao": "Na trombocitopenia induzida por heparina, anticorpos IgG contra o complexo heparina-fator plaquetário 4 ativam plaquetas e causam trombose. Suspende-se toda a heparina (incluindo HBPM) e usa-se um anticoagulante alternativo. A varfarina isolada no início pode causar necrose cutânea por queda rápida da proteína C."
+  },
+  {
+   "id": "c04-q10",
+   "cap": 4,
+   "tema": "Doenças plaquetárias qualitativas",
+   "enunciado": "Criança com hemorragia mucosa. Plaquetas normais em número e tamanho. A agregação plaquetária não ocorre com ADP, colagénio nem epinefrina, mas ocorre com ristocetina. Qual é o defeito?",
+   "alternativas": [
+    "Deficiência de GPIb (Bernard-Soulier)",
+    "Deficiência de GPIIb/IIIa (trombastenia de Glanzmann)",
+    "Doença de von Willebrand",
+    "Uso de ácido acetilsalicílico",
+    "Uremia"
+   ],
+   "correta": 1,
+   "explicacao": "Na trombastenia de Glanzmann falta o recetor GPIIb/IIIa, que liga fibrinogénio e une as plaquetas entre si, por isso não há agregação com os agonistas habituais. A adesão via GPIb-FvW está preservada e a ristocetina continua a aglutinar. No Bernard-Soulier é o contrário, com plaquetas gigantes."
+  },
+  {
+   "id": "c04-q11",
+   "cap": 4,
+   "tema": "Embolia",
+   "enunciado": "Homem de 22 anos, 2 dias após fratura do fémur, desenvolve dispneia súbita, confusão e petéquias no tórax. Qual é o diagnóstico mais provável?",
+   "alternativas": [
+    "Embolia gorda",
+    "Tromboembolismo pulmonar a partir de veias da perna",
+    "Embolia gasosa",
+    "Pneumonia de aspiração",
+    "Hemorragia subaracnoídea"
+   ],
+   "correta": 0,
+   "explicacao": "Após fratura de ossos longos, glóbulos de gordura da medula entram na circulação, obstruem capilares pulmonares e sistémicos e provocam lesão por ácidos gordos. A tríade dispneia, alterações neurológicas e petéquias surge tipicamente 1 a 3 dias depois."
+  },
+  {
+   "id": "c05-q01",
+   "cap": 5,
+   "tema": "Anemias microcíticas",
+   "enunciado": "Mulher de 32 anos com menorragia e cansaço. Hb 9,1 g/dL, VCM 72 fL, RDW aumentado. Qual perfil de ferro é esperado?",
+   "alternativas": [
+    "Ferritina baixa, capacidade total de fixação do ferro (TIBC) aumentada, saturação da transferrina baixa",
+    "Ferritina alta, TIBC baixa, saturação baixa",
+    "Ferritina normal, TIBC normal, saturação normal",
+    "Ferritina alta, TIBC alta, saturação alta",
+    "Ferritina baixa, TIBC baixa, saturação alta"
+   ],
+   "correta": 0,
+   "explicacao": "Na ferropenia, as reservas caem primeiro (ferritina baixa) e o fígado produz mais transferrina (TIBC alta), mas com pouco ferro ligado (saturação baixa). O RDW aumenta porque coexistem glóbulos novos pequenos e antigos normais."
+  },
+  {
+   "id": "c05-q02",
+   "cap": 5,
+   "tema": "Anemias microcíticas",
+   "enunciado": "Homem de 60 anos com artrite reumatoide ativa tem anemia ligeira. Ferritina elevada, TIBC baixa, ferro sérico baixo. Qual é o mecanismo principal?",
+   "alternativas": [
+    "Perda crónica de sangue pelo tubo digestivo",
+    "Aumento da hepcidina, que retém o ferro nos macrófagos e reduz a absorção intestinal",
+    "Defeito na síntese de cadeias de globina",
+    "Deficiência de piridoxina",
+    "Hemólise extravascular"
+   ],
+   "correta": 1,
+   "explicacao": "Na anemia da doença crónica, a IL-6 induz hepcidina, que degrada a ferroportina. O ferro fica preso nos macrófagos (ferritina alta) e não chega à medula. É uma defesa contra bactérias que precisam de ferro."
+  },
+  {
+   "id": "c05-q03",
+   "cap": 5,
+   "tema": "Talassemias",
+   "enunciado": "Homem de origem mediterrânica, assintomático, com Hb 12,5 g/dL, VCM 63 fL, glóbulos vermelhos 6,1 milhões/µL e ferritina normal. A eletroforese mostra HbA2 aumentada. Qual é o diagnóstico?",
+   "alternativas": [
+    "Anemia ferropénica",
+    "Beta-talassemia minor",
+    "Alfa-talassemia com doença da HbH",
+    "Anemia sideroblástica",
+    "Drepanocitose heterozigótica"
+   ],
+   "correta": 1,
+   "explicacao": "Na beta-talassemia minor, a menor produção de cadeias beta leva a microcitose marcada com número de glóbulos normal ou aumentado e ferritina normal. Aumentam as hemoglobinas sem cadeia beta, como a HbA2 (alfa2 delta2)."
+  },
+  {
+   "id": "c05-q04",
+   "cap": 5,
+   "tema": "Talassemias",
+   "enunciado": "Feto com hidropsia fetal grave e morte intrauterina. A hemoglobina predominante é formada por quatro cadeias gama. Qual é o genótipo?",
+   "alternativas": [
+    "Deleção de 1 gene alfa",
+    "Deleção de 2 genes alfa",
+    "Deleção de 3 genes alfa",
+    "Deleção dos 4 genes alfa",
+    "Mutação pontual da cadeia beta"
+   ],
+   "correta": 3,
+   "explicacao": "Sem nenhum gene alfa funcional, formam-se tetrâmeros gama (Hb de Bart), com afinidade muito alta para o oxigénio, que não o libertam aos tecidos. Com 3 genes deletados forma-se HbH (tetrâmero beta), compatível com a vida."
+  },
+  {
+   "id": "c05-q05",
+   "cap": 5,
+   "tema": "Anemias microcíticas",
+   "enunciado": "Homem de 40 anos a fazer isoniazida para tuberculose latente desenvolve anemia microcítica. O mielograma mostra precursores eritroides com grânulos de ferro em anel à volta do núcleo. Qual é o mecanismo?",
+   "alternativas": [
+    "Défice de vitamina B12",
+    "Défice de piridoxina (B6), cofator da ALA sintase",
+    "Inibição da ferroquelatase pelo chumbo",
+    "Hemólise intravascular",
+    "Défice de folato"
+   ],
+   "correta": 1,
+   "explicacao": "A isoniazida interfere com a vitamina B6, cofator da ALA sintase, o primeiro passo da síntese do heme. O ferro entra nas mitocôndrias mas não é incorporado e acumula-se à volta do núcleo (sideroblastos em anel). O tratamento é suplementar B6."
+  },
+  {
+   "id": "c05-q06",
+   "cap": 5,
+   "tema": "Anemias macrocíticas",
+   "enunciado": "Mulher de 68 anos com anemia macrocítica, parestesias nos pés e perda da sensibilidade vibratória e da propriocepção. Que achado laboratorial distingue a causa mais provável?",
+   "alternativas": [
+    "Homocisteína elevada com ácido metilmalónico normal",
+    "Ácido metilmalónico e homocisteína elevados",
+    "Reticulócitos aumentados",
+    "Ferritina baixa",
+    "Bilirrubina direta elevada"
+   ],
+   "correta": 1,
+   "explicacao": "Na deficiência de vitamina B12, sobem homocisteína e ácido metilmalónico. Na de folato sobe só a homocisteína. O ácido metilmalónico acumulado interfere com a mielina e causa degeneração combinada subaguda da medula (cordões posteriores e laterais)."
+  },
+  {
+   "id": "c05-q07",
+   "cap": 5,
+   "tema": "Anemias hemolíticas",
+   "enunciado": "Criança com icterícia intermitente e esplenomegalia; o pai fez colecistectomia aos 20 anos. O esfregaço mostra esferócitos e a CHCM está aumentada. Teste de Coombs direto negativo. Qual é o defeito?",
+   "alternativas": [
+    "Deficiência de G6PD",
+    "Defeito das proteínas do citoesqueleto (espectrina, anquirina)",
+    "Anticorpos IgG contra a membrana do glóbulo vermelho",
+    "Perda de CD55 e CD59",
+    "Mutação da cadeia beta da globina"
+   ],
+   "correta": 1,
+   "explicacao": "Na esferocitose hereditária (geralmente autossómica dominante), a perda de membrana gera esferócitos rígidos, destruídos no baço. Complicações: cálculos de bilirrubina e crise aplásica por parvovírus B19. O Coombs negativo exclui a causa autoimune."
+  },
+  {
+   "id": "c05-q08",
+   "cap": 5,
+   "tema": "Anemias hemolíticas",
+   "enunciado": "Homem de origem africana inicia primaquina para malária e, dias depois, tem urina escura e anemia. O esfregaço mostra células com aspeto mordido e inclusões vistas com corante supravital. Qual é o diagnóstico?",
+   "alternativas": [
+    "Esferocitose hereditária",
+    "Deficiência de glicose-6-fosfato desidrogenase",
+    "Hemoglobinúria paroxística noturna",
+    "Anemia hemolítica autoimune por anticorpos frios",
+    "Drepanocitose"
+   ],
+   "correta": 1,
+   "explicacao": "Sem G6PD, o glóbulo vermelho não regenera NADPH nem glutationa reduzida e fica vulnerável ao stresse oxidativo. A hemoglobina oxidada precipita (corpos de Heinz) e os macrófagos retiram esses fragmentos (bite cells). Desencadeantes: infeções, favas, primaquina, sulfonamidas. É ligada ao X."
+  },
+  {
+   "id": "c05-q09",
+   "cap": 5,
+   "tema": "Hemoglobinopatias",
+   "enunciado": "Adulto com drepanocitose tem baço pequeno e fibrótico. A que infeção está particularmente suscetível?",
+   "alternativas": [
+    "Infeções por bactérias encapsuladas, como Streptococcus pneumoniae",
+    "Candidíase mucocutânea crónica",
+    "Infeções por Pneumocystis",
+    "Infeções virais por herpes",
+    "Infeções por micobactérias atípicas"
+   ],
+   "correta": 0,
+   "explicacao": "Os enfartes esplénicos repetidos levam a autoesplenectomia. Sem baço há maior risco de sépsis por bactérias encapsuladas (pneumococo, Haemophilus, meningococo). Também há maior risco de osteomielite por Salmonella. A doença resulta da troca de ácido glutâmico por valina na posição 6 da cadeia beta."
+  },
+  {
+   "id": "c05-q10",
+   "cap": 5,
+   "tema": "Anemias hemolíticas",
+   "enunciado": "Homem de 35 anos com urina escura pela manhã, anemia hemolítica com Coombs negativo, pancitopenia ligeira e trombose das veias hepáticas. A citometria mostra perda de CD55 e CD59. Qual é o diagnóstico?",
+   "alternativas": [
+    "Hemoglobinúria paroxística noturna",
+    "Púrpura trombocitopénica trombótica",
+    "Anemia hemolítica autoimune quente",
+    "Esferocitose hereditária",
+    "Síndrome mielodisplásica"
+   ],
+   "correta": 0,
+   "explicacao": "Uma mutação adquirida de PIGA impede a âncora GPI que prende CD55 e CD59 à membrana. Sem estas proteínas, o complemento destrói os glóbulos (hemólise intravascular). Trombose venosa em locais pouco habituais é a principal causa de morte. O eculizumab bloqueia C5."
+  },
+  {
+   "id": "c05-q11",
+   "cap": 5,
+   "tema": "Anemias hemolíticas",
+   "enunciado": "Mulher de 30 anos com lúpus eritematoso sistémico desenvolve anemia com esferócitos e reticulocitose. O teste de Coombs direto é positivo para IgG. Qual é o tipo de anemia?",
+   "alternativas": [
+    "Anemia hemolítica autoimune por anticorpos quentes",
+    "Anemia hemolítica por anticorpos frios (IgM)",
+    "Esferocitose hereditária",
+    "Anemia aplásica",
+    "Anemia microangiopática"
+   ],
+   "correta": 0,
+   "explicacao": "Na forma quente, anticorpos IgG ligam-se aos glóbulos vermelhos e os macrófagos do baço removem parte da membrana, formando esferócitos (hemólise extravascular). Associa-se a LES, leucemia linfocítica crónica e alguns fármacos. A forma fria (IgM) associa-se a Mycoplasma e mononucleose."
+  },
+  {
+   "id": "c06-q01",
+   "cap": 6,
+   "tema": "Leucemias agudas",
+   "enunciado": "Criança de 4 anos com síndrome de Down apresenta febre, palidez, petéquias e dor óssea. O sangue periférico mostra blastos que são TdT positivos e CD10 positivos. Qual é o diagnóstico?",
+   "alternativas": [
+    "Leucemia mieloide aguda",
+    "Leucemia linfoblástica aguda de precursores B",
+    "Leucemia mieloide crónica",
+    "Linfoma de Burkitt",
+    "Leucemia linfocítica crónica"
+   ],
+   "correta": 1,
+   "explicacao": "A leucemia linfoblástica aguda é o cancro mais comum na infância e tem risco aumentado na síndrome de Down. A TdT marca linfoblastos imaturos e CD10 marca a linhagem B precoce. Na trissomia 21, antes dos 5 anos, também é típica a leucemia megacarioblástica."
+  },
+  {
+   "id": "c06-q02",
+   "cap": 6,
+   "tema": "Leucemias agudas",
+   "enunciado": "Homem de 38 anos com hemorragias difusas, fibrinogénio baixo e dímeros-D elevados. O sangue tem células mieloides imaturas com numerosos bastonetes de Auer. Qual é a alteração genética e o tratamento específico?",
+   "alternativas": [
+    "t(9;22); imatinib",
+    "t(15;17) com PML-RARA; ácido all-trans-retinoico",
+    "t(8;14); quimioterapia R-CHOP",
+    "JAK2 V617F; hidroxiureia",
+    "t(11;14); bortezomib"
+   ],
+   "correta": 1,
+   "explicacao": "Na leucemia promielocítica aguda, a fusão PML-RARA bloqueia a maturação no estádio de promielócito. Os grânulos libertam fatores pró-coagulantes e causam CID. O ácido all-trans-retinoico (e o trióxido de arsénio) induz a diferenciação dos blastos."
+  },
+  {
+   "id": "c06-q03",
+   "cap": 6,
+   "tema": "Neoplasias mieloproliferativas",
+   "enunciado": "Homem de 50 anos com esplenomegalia e leucocitose de 120.000/µL com todas as fases de maturação granulocítica e basofilia. Qual é a alteração molecular e o tratamento dirigido?",
+   "alternativas": [
+    "BCR-ABL, tirosina cinase constitutivamente ativa; imatinib",
+    "JAK2 V617F; ruxolitinib",
+    "PML-RARA; tretinoína",
+    "BRAF V600E; vemurafenib",
+    "CALR; interferão"
+   ],
+   "correta": 0,
+   "explicacao": "Na leucemia mieloide crónica, o cromossoma Philadelphia t(9;22) cria BCR-ABL, uma tirosina cinase sempre ativa. A basofilia e a esplenomegalia são típicas. Os inibidores de tirosina cinase como o imatinib mudaram o prognóstico."
+  },
+  {
+   "id": "c06-q04",
+   "cap": 6,
+   "tema": "Neoplasias linfoides",
+   "enunciado": "Homem de 72 anos assintomático com linfocitose de 40.000/µL. O esfregaço mostra linfócitos pequenos maduros e muitas células esmagadas. A citometria mostra CD5 e CD23 positivos. Qual é o diagnóstico?",
+   "alternativas": [
+    "Linfoma do manto",
+    "Leucemia linfocítica crónica",
+    "Tricoleucemia",
+    "Leucemia linfoblástica aguda",
+    "Linfoma folicular"
+   ],
+   "correta": 1,
+   "explicacao": "A leucemia linfocítica crónica é a leucemia mais comum em idosos. Os linfócitos B neoplásicos são frágeis e esmagam-se no esfregaço. CD5 e CD23 positivos a distinguem do linfoma do manto (CD5+, CD23−). Pode complicar com hipogamaglobulinemia e anemia hemolítica autoimune."
+  },
+  {
+   "id": "c06-q05",
+   "cap": 6,
+   "tema": "Neoplasias linfoides",
+   "enunciado": "Homem de 55 anos com esplenomegalia volumosa, pancitopenia e aspirado medular seco. As células B têm projeções citoplasmáticas e são positivas para fosfatase ácida resistente ao tartarato. Qual é o diagnóstico?",
+   "alternativas": [
+    "Mielofibrose primária",
+    "Tricoleucemia",
+    "Linfoma da zona marginal esplénica",
+    "Leucemia linfocítica crónica",
+    "Leucemia mieloide crónica"
+   ],
+   "correta": 1,
+   "explicacao": "Na tricoleucemia, as células com projeções finas infiltram a medula e o baço e causam fibrose medular (aspirado seco). Não costuma haver adenopatias. Associa-se a BRAF V600E e responde bem a análogos de purina como a cladribina."
+  },
+  {
+   "id": "c06-q06",
+   "cap": 6,
+   "tema": "Linfomas",
+   "enunciado": "Linfoma nodal de células B pequenas, com padrão folicular, sobre-expressão de BCL2 e curso indolente com adenopatias que aumentam e diminuem. Qual é a translocação característica?",
+   "alternativas": [
+    "t(8;14)",
+    "t(14;18)",
+    "t(11;14)",
+    "t(9;22)",
+    "t(15;17)"
+   ],
+   "correta": 1,
+   "explicacao": "No linfoma folicular, t(14;18) coloca BCL2 junto ao gene da cadeia pesada das imunoglobulinas. As células resistem à apoptose. É indolente, mas pode transformar-se em linfoma difuso de grandes células B."
+  },
+  {
+   "id": "c06-q07",
+   "cap": 6,
+   "tema": "Linfomas",
+   "enunciado": "Rapaz de 10 anos com massa abdominal de crescimento muito rápido. A biópsia mostra células B de tamanho médio com padrão em céu estrelado e índice proliferativo próximo de 100%. Qual gene está envolvido na translocação?",
+   "alternativas": [
+    "BCL2",
+    "MYC",
+    "Ciclina D1",
+    "BCL6",
+    "ALK"
+   ],
+   "correta": 1,
+   "explicacao": "No linfoma de Burkitt, t(8;14) coloca MYC sob o promotor da cadeia pesada. Os macrófagos com restos celulares no meio das células tumorais dão o céu estrelado. Na forma endémica africana associa-se ao EBV e atinge a mandíbula; na esporádica, o abdómen."
+  },
+  {
+   "id": "c06-q08",
+   "cap": 6,
+   "tema": "Linfomas",
+   "enunciado": "Mulher de 22 anos com massa mediastínica anterior e adenopatia cervical. A biópsia mostra bandas de colagénio, células lacunares e células grandes binucleadas CD15 e CD30 positivas. Qual é o diagnóstico?",
+   "alternativas": [
+    "Linfoma de Hodgkin, subtipo esclerose nodular",
+    "Linfoma linfoblástico T",
+    "Timoma",
+    "Linfoma difuso de grandes células B",
+    "Linfoma de Hodgkin com predomínio linfocitário nodular"
+   ],
+   "correta": 0,
+   "explicacao": "As células de Reed-Sternberg (CD15+, CD30+) definem o linfoma de Hodgkin clássico. A esclerose nodular é o subtipo mais comum, típico de mulheres jovens e mediastino. O predomínio linfocitário nodular tem células CD20+ e não expressa CD15/CD30."
+  },
+  {
+   "id": "c06-q09",
+   "cap": 6,
+   "tema": "Discrasias de plasmócitos",
+   "enunciado": "Homem de 70 anos com dor lombar, hipercalcemia, creatinina elevada e anemia. Radiografias mostram lesões líticas bem delimitadas no crânio. O esfregaço mostra glóbulos vermelhos empilhados. Qual é o achado esperado na eletroforese?",
+   "alternativas": [
+    "Pico monoclonal (geralmente IgG)",
+    "Hipergamaglobulinemia policlonal",
+    "Hipogamaglobulinemia isolada",
+    "Aumento da fração alfa-1",
+    "Eletroforese normal"
+   ],
+   "correta": 0,
+   "explicacao": "No mieloma múltiplo, um clone de plasmócitos produz imunoglobulina monoclonal (pico M), mais frequentemente IgG. A ativação de osteoclastos (RANKL, IL-6) causa lesões líticas e hipercalcemia. As cadeias leves livres lesam o rim e o excesso de proteína causa o empilhamento dos glóbulos."
+  },
+  {
+   "id": "c06-q10",
+   "cap": 6,
+   "tema": "Neoplasias mieloproliferativas",
+   "enunciado": "Homem de 58 anos com hematócrito de 60%, prurido após o banho quente, eritromelalgia e esplenomegalia. Eritropoietina sérica baixa. Qual mutação é mais provável?",
+   "alternativas": [
+    "BCR-ABL",
+    "JAK2 V617F",
+    "PML-RARA",
+    "KIT D816V",
+    "FLT3"
+   ],
+   "correta": 1,
+   "explicacao": "A policitemia vera resulta quase sempre de JAK2 V617F, que mantém ativa a sinalização a jusante do recetor da eritropoietina. A EPO baixa diferencia-a das policitemias secundárias (hipoxia, tumores produtores de EPO). O prurido resulta da libertação de histamina pelos basófilos."
+  },
+  {
+   "id": "c06-q11",
+   "cap": 6,
+   "tema": "Linfomas",
+   "enunciado": "Linfoma B de idade avançada, mais comum em homens, com células CD5 positivas e CD23 negativas que sobre-expressam ciclina D1. Qual é a translocação?",
+   "alternativas": [
+    "t(14;18)",
+    "t(11;14)",
+    "t(8;14)",
+    "t(11;18)",
+    "t(2;5)"
+   ],
+   "correta": 1,
+   "explicacao": "O linfoma do manto tem t(11;14), que coloca o gene da ciclina D1 junto ao locus da cadeia pesada, acelerando a passagem G1/S. É agressivo e costuma apresentar-se em estádio avançado."
+  },
+  {
+   "id": "c06-q12",
+   "cap": 6,
+   "tema": "Histiocitoses",
+   "enunciado": "Criança com lesões líticas no crânio e infiltrado de células com núcleo em grão de café, CD1a e S-100 positivas, com grânulos em forma de raquete na microscopia eletrónica. Qual é o diagnóstico?",
+   "alternativas": [
+    "Histiocitose de células de Langerhans",
+    "Sarcoma de Ewing",
+    "Mieloma solitário",
+    "Doença de Gaucher",
+    "Osteomielite crónica"
+   ],
+   "correta": 0,
+   "explicacao": "As células de Langerhans são células dendríticas imaturas. Os grânulos de Birbeck (em raquete de ténis) e a expressão de CD1a e S-100 (ou langerina, CD207) são característicos. Muitas destas lesões têm mutação BRAF V600E."
+  },
+  {
+   "id": "c07-q01",
+   "cap": 7,
+   "tema": "Vasculites de grandes vasos",
+   "enunciado": "Mulher de 74 anos com cefaleia temporal nova, dor ao mastigar e rigidez dos ombros. VS de 95 mm/h. Qual é o risco imediato e a conduta?",
+   "alternativas": [
+    "Rotura de aneurisma cerebral; angio-TC urgente",
+    "Cegueira por oclusão da artéria oftálmica; corticoide de imediato, antes da biópsia",
+    "AVC hemorrágico; controlo tensional",
+    "Glaucoma agudo; pilocarpina",
+    "Meningite; punção lombar"
+   ],
+   "correta": 1,
+   "explicacao": "A arterite de células gigantes atinge ramos da carótida em pessoas com mais de 50 anos e associa-se à polimialgia reumática. A inflamação granulomatosa é segmentar, por isso a biópsia pode ser negativa. Inicia-se corticoide de imediato para evitar cegueira."
+  },
+  {
+   "id": "c07-q02",
+   "cap": 7,
+   "tema": "Vasculites de grandes vasos",
+   "enunciado": "Mulher de 25 anos, de origem asiática, com claudicação dos braços, pulsos radiais muito fracos e diferença de pressão entre os braços. Qual é o diagnóstico mais provável?",
+   "alternativas": [
+    "Arterite de células gigantes",
+    "Arterite de Takayasu",
+    "Doença de Buerger",
+    "Poliarterite nodosa",
+    "Coarctação da aorta"
+   ],
+   "correta": 1,
+   "explicacao": "A arterite de Takayasu é uma vasculite granulomatosa do arco aórtico e seus ramos, em mulheres jovens (doença sem pulso). Distingue-se da arterite de células gigantes sobretudo pela idade."
+  },
+  {
+   "id": "c07-q03",
+   "cap": 7,
+   "tema": "Vasculites de médios vasos",
+   "enunciado": "Homem com hepatite B crónica apresenta hipertensão, dor abdominal, mononeurite múltipla e lesões cutâneas. A angiografia mostra microaneurismas renais e mesentéricos. Os pulmões estão poupados. Qual é o diagnóstico?",
+   "alternativas": [
+    "Granulomatose com poliangeíte",
+    "Poliarterite nodosa",
+    "Poliangeíte microscópica",
+    "Doença de Kawasaki",
+    "Vasculite por IgA"
+   ],
+   "correta": 1,
+   "explicacao": "A poliarterite nodosa é uma vasculite necrosante de artérias de médio calibre que poupa os pulmões e se associa à hepatite B. Lesões em diferentes fases e aneurismas em colar de contas são típicos. ANCA geralmente negativos."
+  },
+  {
+   "id": "c07-q04",
+   "cap": 7,
+   "tema": "Vasculites de médios vasos",
+   "enunciado": "Criança de 3 anos com febre há 6 dias, conjuntivite sem exsudado, lábios fissurados, língua em framboesa, adenopatia cervical e descamação das mãos. Qual é a complicação a prevenir e o tratamento?",
+   "alternativas": [
+    "Glomerulonefrite; corticoides",
+    "Aneurismas das coronárias; imunoglobulina intravenosa e ácido acetilsalicílico",
+    "Hemorragia intracraniana; plaquetas",
+    "Miocardite viral; antivirais",
+    "Febre reumática; penicilina"
+   ],
+   "correta": 1,
+   "explicacao": "A doença de Kawasaki atinge crianças pequenas, sobretudo de origem asiática. O risco principal é o aneurisma ou trombose das artérias coronárias. A imunoglobulina intravenosa reduz esse risco e o ácido acetilsalicílico é uma das raras indicações em criança."
+  },
+  {
+   "id": "c07-q05",
+   "cap": 7,
+   "tema": "Vasculites de pequenos vasos",
+   "enunciado": "Homem de 45 anos com sinusite crónica, epistáxis, nódulos pulmonares cavitados e hematúria. Os anticorpos c-ANCA (anti-PR3) são positivos. Qual é o diagnóstico?",
+   "alternativas": [
+    "Granulomatose com poliangeíte",
+    "Granulomatose eosinofílica com poliangeíte",
+    "Poliangeíte microscópica",
+    "Síndrome de Goodpasture",
+    "Sarcoidose"
+   ],
+   "correta": 0,
+   "explicacao": "A granulomatose com poliangeíte combina inflamação granulomatosa necrosante das vias aéreas superiores e inferiores com glomerulonefrite. Os c-ANCA dirigidos contra a proteinase 3 são típicos. A poliangeíte microscópica não tem granulomas e é p-ANCA (MPO)."
+  },
+  {
+   "id": "c07-q06",
+   "cap": 7,
+   "tema": "Vasculites de pequenos vasos",
+   "enunciado": "Rapaz de 7 anos, após infeção respiratória, apresenta púrpura palpável nas nádegas e pernas, dor abdominal, artralgias e hematúria. Plaquetas normais. Qual é o mecanismo?",
+   "alternativas": [
+    "Destruição de plaquetas por autoanticorpos",
+    "Vasculite por depósito de imunocomplexos IgA",
+    "Anticorpos contra a membrana basal glomerular",
+    "Deficiência de ADAMTS13",
+    "Défice de vitamina C"
+   ],
+   "correta": 1,
+   "explicacao": "A vasculite por IgA (púrpura de Henoch-Schönlein) é a vasculite mais comum em crianças. A púrpura é palpável por inflamação dos vasos, não por falta de plaquetas. O envolvimento renal é igual ao da nefropatia por IgA."
+  },
+  {
+   "id": "c07-q07",
+   "cap": 7,
+   "tema": "Aterosclerose",
+   "enunciado": "Qual é a lesão mais precoce da aterosclerose, que pode surgir já na infância?",
+   "alternativas": [
+    "Placa fibroadiposa com capa fibrosa",
+    "Estria gordurosa formada por macrófagos e células musculares lisas carregadas de lípidos",
+    "Calcificação da média",
+    "Trombose sobre placa ulcerada",
+    "Aneurisma"
+   ],
+   "correta": 1,
+   "explicacao": "A aterosclerose começa com lesão endotelial e entrada de LDL na íntima, onde é oxidada e captada por macrófagos (células espumosas). A estria gordurosa é plana e não obstrutiva. Mais tarde, as células musculares lisas migram, produzem matriz e formam a capa fibrosa."
+  },
+  {
+   "id": "c07-q08",
+   "cap": 7,
+   "tema": "Arteriolosclerose",
+   "enunciado": "Homem com pressão arterial de 240/140 mmHg, papiledema e lesão renal aguda. A biópsia renal mostra arteríolas com espessamento concêntrico em camadas de cebola e necrose fibrinoide. Qual é o diagnóstico?",
+   "alternativas": [
+    "Arteriolosclerose hialina por diabetes",
+    "Arteriolosclerose hiperplásica por hipertensão maligna",
+    "Aterosclerose da artéria renal",
+    "Displasia fibromuscular",
+    "Poliarterite nodosa"
+   ],
+   "correta": 1,
+   "explicacao": "Na hipertensão maligna, as células musculares lisas proliferam em camadas concêntricas e pode haver necrose fibrinoide. A arteriolosclerose hialina, com espessamento rosado homogéneo da parede, é típica da hipertensão benigna crónica e da diabetes."
+  },
+  {
+   "id": "c07-q09",
+   "cap": 7,
+   "tema": "Aneurismas",
+   "enunciado": "Homem de 60 anos com antecedentes de sífilis não tratada apresenta dilatação da raiz da aorta e insuficiência aórtica. A íntima tem aspeto rugoso de casca de árvore. Qual é o mecanismo?",
+   "alternativas": [
+    "Necrose quística da média por defeito da fibrilina",
+    "Endarterite obliterante dos vasa vasorum com destruição da média",
+    "Aterosclerose da aorta abdominal",
+    "Vasculite granulomatosa de células gigantes",
+    "Traumatismo de desaceleração"
+   ],
+   "correta": 1,
+   "explicacao": "Na sífilis terciária, a inflamação dos vasa vasorum da aorta torácica causa isquemia e perda da média. A raiz dilata e pode causar insuficiência aórtica. Os aneurismas da aorta abdominal, pelo contrário, são sobretudo ateroscleróticos."
+  },
+  {
+   "id": "c07-q10",
+   "cap": 7,
+   "tema": "Dissecção aórtica",
+   "enunciado": "Homem alto, com dedos longos e subluxação do cristalino, tem dor torácica súbita intensa irradiada para o dorso e mediastino alargado. Qual é a base estrutural?",
+   "alternativas": [
+    "Endarterite dos vasa vasorum",
+    "Necrose quística da média por defeito da fibrilina 1",
+    "Placa aterosclerótica ulcerada",
+    "Vasculite por imunocomplexos",
+    "Calcificação de Mönckeberg"
+   ],
+   "correta": 1,
+   "explicacao": "Na síndrome de Marfan, o defeito da fibrilina 1 enfraquece as fibras elásticas da média. O sangue entra por uma fenda da íntima e separa as camadas. A hipertensão arterial é a causa mais comum de dissecção em geral."
+  },
+  {
+   "id": "c07-q11",
+   "cap": 7,
+   "tema": "Tumores vasculares",
+   "enunciado": "Homem com infeção VIH avançada apresenta máculas e nódulos violáceos na pele e na mucosa oral. A biópsia mostra proliferação de células fusiformes com fendas vasculares. Que agente está envolvido?",
+   "alternativas": [
+    "Vírus de Epstein-Barr",
+    "Herpesvírus humano 8",
+    "Bartonella henselae",
+    "Citomegalovírus",
+    "Papilomavírus humano"
+   ],
+   "correta": 1,
+   "explicacao": "O sarcoma de Kaposi é causado pelo HHV-8 e é mais agressivo na imunossupressão. A angiomatose bacilar por Bartonella pode parecer semelhante, mas tem infiltrado de neutrófilos e responde a antibiótico."
+  },
+  {
+   "id": "c08-q01",
+   "cap": 8,
+   "tema": "Cardiopatia isquémica",
+   "enunciado": "Doente com enfarte agudo do miocárdio há 4 dias apresenta nova dor torácica. Qual marcador é mais útil para diagnosticar reenfarte nesta fase?",
+   "alternativas": [
+    "Troponina I",
+    "CK-MB",
+    "Mioglobina",
+    "LDH",
+    "AST"
+   ],
+   "correta": 1,
+   "explicacao": "A troponina mantém-se elevada até 7 a 10 dias, o que dificulta detetar um novo evento. A CK-MB normaliza em cerca de 72 horas, por isso uma nova subida indica reenfarte. A troponina é o marcador mais sensível e específico no diagnóstico inicial."
+  },
+  {
+   "id": "c08-q02",
+   "cap": 8,
+   "tema": "Cardiopatia isquémica",
+   "enunciado": "Homem, 5 dias após enfarte transmural da parede anterior, tem hipotensão súbita, turgescência jugular e sons cardíacos abafados. Qual é a causa mais provável?",
+   "alternativas": [
+    "Pericardite fibrinosa",
+    "Rotura da parede livre do ventrículo com tamponamento",
+    "Aneurisma ventricular",
+    "Síndrome de Dressler",
+    "Arritmia por reperfusão"
+   ],
+   "correta": 1,
+   "explicacao": "Entre o 4.º e o 7.º dia, os macrófagos removem o tecido necrótico e a parede fica no ponto mais frágil antes da formação de tecido de granulação. Podem romper a parede livre (tamponamento), o septo ou o músculo papilar. A tríade de Beck aponta para tamponamento."
+  },
+  {
+   "id": "c08-q03",
+   "cap": 8,
+   "tema": "Cardiopatia isquémica",
+   "enunciado": "Seis semanas após enfarte, um doente apresenta dor pleurítica, febre e atrito pericárdico. Qual é o mecanismo?",
+   "alternativas": [
+    "Extensão direta da necrose ao pericárdio",
+    "Pericardite autoimune contra antigénios do miocárdio expostos",
+    "Infeção bacteriana secundária",
+    "Rotura do músculo papilar",
+    "Hemopericárdio"
+   ],
+   "correta": 1,
+   "explicacao": "A síndrome de Dressler surge semanas após o enfarte por reação imunológica a antigénios libertados pelo miocárdio necrosado. A pericardite fibrinosa precoce, nos primeiros dias, deve-se à inflamação local sobre um enfarte transmural."
+  },
+  {
+   "id": "c08-q04",
+   "cap": 8,
+   "tema": "Doença valvular",
+   "enunciado": "Criança de 9 anos, 3 semanas após faringite, tem febre, poliartrite migratória e sopro novo. Qual é o mecanismo e a lesão histológica característica?",
+   "alternativas": [
+    "Infeção direta do endocárdio; vegetações bacterianas",
+    "Mimetismo molecular contra a proteína M estreptocócica; nódulos de Aschoff",
+    "Deposição de imunocomplexos com IgA; depósitos mesangiais",
+    "Toxina estreptocócica; necrose miocárdica difusa",
+    "Vasculite de médios vasos; aneurismas coronários"
+   ],
+   "correta": 1,
+   "explicacao": "Na febre reumática, anticorpos contra a proteína M do estreptococo do grupo A reagem com proteínas cardíacas. Formam-se nódulos de Aschoff com macrófagos característicos (células de Anitschkow). A válvula mitral é a mais atingida e a lesão crónica é a estenose mitral."
+  },
+  {
+   "id": "c08-q05",
+   "cap": 8,
+   "tema": "Doença valvular",
+   "enunciado": "Homem de 45 anos com estenose aórtica sintomática. Qual é a causa mais provável nesta idade?",
+   "alternativas": [
+    "Calcificação degenerativa de válvula tricúspide normal",
+    "Válvula aórtica bicúspide congénita calcificada",
+    "Febre reumática isolada da válvula aórtica",
+    "Endocardite de Libman-Sacks",
+    "Sífilis terciária"
+   ],
+   "correta": 1,
+   "explicacao": "A estenose aórtica calcificada de válvula tricúspide aparece geralmente depois dos 70 anos. Com válvula bicúspide, o desgaste é mais precoce, por volta dos 50 anos ou antes. Sintomas típicos: síncope de esforço, angina e insuficiência cardíaca."
+  },
+  {
+   "id": "c08-q06",
+   "cap": 8,
+   "tema": "Endocardite",
+   "enunciado": "Homem que injeta drogas por via intravenosa tem febre, sopro novo e êmbolos pulmonares sépticos. Qual é a válvula e o agente mais prováveis?",
+   "alternativas": [
+    "Mitral; Streptococcus do grupo viridans",
+    "Tricúspide; Staphylococcus aureus",
+    "Aórtica; Enterococcus",
+    "Pulmonar; Candida",
+    "Mitral; Coxiella"
+   ],
+   "correta": 1,
+   "explicacao": "Nas pessoas que injetam drogas, as bactérias da pele chegam primeiro ao coração direito, e a tricúspide é a mais atingida. S. aureus causa endocardite aguda mesmo em válvulas normais, com grandes vegetações destrutivas."
+  },
+  {
+   "id": "c08-q07",
+   "cap": 8,
+   "tema": "Endocardite",
+   "enunciado": "Mulher de 30 anos com lúpus eritematoso sistémico tem, no ecocardiograma, pequenas vegetações estéreis em ambas as faces da válvula mitral. Como se chamam?",
+   "alternativas": [
+    "Endocardite marântica",
+    "Endocardite de Libman-Sacks",
+    "Endocardite bacteriana subaguda",
+    "Vegetações reumáticas em verruga",
+    "Fibroelastoma papilar"
+   ],
+   "correta": 1,
+   "explicacao": "A endocardite de Libman-Sacks é uma lesão estéril do lúpus, com vegetações em ambas as faces da válvula. A endocardite marântica (trombótica não bacteriana) associa-se a carcinomas produtores de mucina e a estados de hipercoagulabilidade."
+  },
+  {
+   "id": "c08-q08",
+   "cap": 8,
+   "tema": "Cardiomiopatias",
+   "enunciado": "Atleta de 18 anos tem morte súbita durante um jogo. A autópsia mostra hipertrofia septal assimétrica e cardiomiócitos desorganizados. Qual é a base genética mais comum?",
+   "alternativas": [
+    "Mutação de proteínas do sarcómero, como a cadeia pesada da beta-miosina",
+    "Mutação da distrofina",
+    "Expansão de tripletos no gene da frataxina",
+    "Mutação da desmoplaquina",
+    "Deleção do cromossoma 22q11"
+   ],
+   "correta": 0,
+   "explicacao": "A cardiomiopatia hipertrófica é geralmente autossómica dominante por mutação de proteínas do sarcómero. A hipertrofia septal pode obstruir a saída do ventrículo esquerdo e a desorganização das fibras favorece arritmias ventriculares, principal causa de morte súbita em atletas jovens."
+  },
+  {
+   "id": "c08-q09",
+   "cap": 8,
+   "tema": "Cardiomiopatias",
+   "enunciado": "Mulher tratada por linfoma com um fármaco da classe das antraciclinas desenvolve, meses depois, insuficiência cardíaca com ventrículo esquerdo dilatado e fração de ejeção baixa. Qual é o fármaco mais provável?",
+   "alternativas": [
+    "Doxorrubicina",
+    "Bleomicina",
+    "Vincristina",
+    "Ciclofosfamida",
+    "Metotrexato"
+   ],
+   "correta": 0,
+   "explicacao": "A doxorrubicina causa cardiotoxicidade dependente da dose cumulativa, por radicais livres, levando a cardiomiopatia dilatada. Outras causas de cardiomiopatia dilatada: álcool, miocardite por Coxsackie B, causas genéticas e periparto."
+  },
+  {
+   "id": "c08-q10",
+   "cap": 8,
+   "tema": "Tumores cardíacos",
+   "enunciado": "Mulher de 45 anos com síncopes posturais, sopro diastólico que varia com a posição e febre. O ecocardiograma mostra massa pedunculada na aurícula esquerda presa ao septo. Qual é o diagnóstico?",
+   "alternativas": [
+    "Rabdomioma",
+    "Mixoma",
+    "Trombo mural",
+    "Metástase",
+    "Fibroelastoma papilar"
+   ],
+   "correta": 1,
+   "explicacao": "O mixoma é o tumor cardíaco primário mais comum nos adultos e surge sobretudo na aurícula esquerda. Pode obstruir a válvula mitral de forma intermitente e libertar citocinas que causam febre. Nas crianças, o mais comum é o rabdomioma, associado à esclerose tuberosa."
+  },
+  {
+   "id": "c08-q11",
+   "cap": 8,
+   "tema": "Cardiopatias congénitas",
+   "enunciado": "Criança de 2 anos com cianose que se agacha depois de brincar para aliviar a falta de ar. A radiografia mostra coração em forma de bota. Porque é que o agachamento ajuda?",
+   "alternativas": [
+    "Diminui o retorno venoso",
+    "Aumenta a resistência vascular sistémica e reduz o shunt da direita para a esquerda",
+    "Diminui a pressão pulmonar",
+    "Abre o canal arterial",
+    "Aumenta a frequência cardíaca"
+   ],
+   "correta": 1,
+   "explicacao": "Na tetralogia de Fallot (estenose pulmonar, hipertrofia do ventrículo direito, aorta cavalgante e comunicação interventricular), o grau de cianose depende da obstrução pulmonar. Agachar comprime as artérias das pernas, aumenta a resistência sistémica e desvia mais sangue para os pulmões."
+  },
+  {
+   "id": "c09-q01",
+   "cap": 9,
+   "tema": "Pneumonias",
+   "enunciado": "Homem de 65 anos com febre alta de início súbito, arrepios, tosse com expetoração cor de ferrugem e consolidação de todo um lobo na radiografia. Qual é o agente mais provável?",
+   "alternativas": [
+    "Mycoplasma pneumoniae",
+    "Streptococcus pneumoniae",
+    "Legionella pneumophila",
+    "Vírus influenza",
+    "Chlamydophila pneumoniae"
+   ],
+   "correta": 1,
+   "explicacao": "A pneumonia lobar típica é causada sobretudo por pneumococo (e por Klebsiella em pessoas com alcoolismo). Passa por fases de congestão, hepatização vermelha, hepatização cinzenta e resolução. As pneumonias atípicas dão infiltrado intersticial e quadro mais arrastado."
+  },
+  {
+   "id": "c09-q02",
+   "cap": 9,
+   "tema": "Pneumonias",
+   "enunciado": "Estudante de 20 anos com tosse seca, febre baixa e mal-estar há duas semanas. A radiografia mostra infiltrado intersticial. Há anemia hemolítica com aglutininas frias. Qual é o agente?",
+   "alternativas": [
+    "Streptococcus pneumoniae",
+    "Mycoplasma pneumoniae",
+    "Klebsiella pneumoniae",
+    "Staphylococcus aureus",
+    "Pseudomonas aeruginosa"
+   ],
+   "correta": 1,
+   "explicacao": "Mycoplasma é a causa mais comum de pneumonia atípica em jovens que vivem em comunidade (residências, quartéis). Induz anticorpos IgM frios que podem causar hemólise. Não tem parede celular, por isso não responde a betalactâmicos."
+  },
+  {
+   "id": "c09-q03",
+   "cap": 9,
+   "tema": "DPOC",
+   "enunciado": "Homem de 40 anos, não fumador, com dispneia progressiva e enfisema predominante nas bases pulmonares. A biópsia hepática mostra glóbulos PAS positivos nos hepatócitos. Qual é o diagnóstico?",
+   "alternativas": [
+    "Enfisema centroacinar",
+    "Deficiência de alfa-1 antitripsina com enfisema panacinar",
+    "Fibrose quística",
+    "Bronquiectasias",
+    "Asma"
+   ],
+   "correta": 1,
+   "explicacao": "Sem alfa-1 antitripsina, a elastase dos neutrófilos destrói o ácino inteiro, sobretudo nos lobos inferiores. A proteína mal dobrada acumula-se no retículo do hepatócito e pode causar cirrose. O enfisema do fumador é centroacinar e predomina nos lobos superiores."
+  },
+  {
+   "id": "c09-q04",
+   "cap": 9,
+   "tema": "Asma",
+   "enunciado": "Criança com crises de pieira e expetoração. No exame da expetoração encontram-se espirais de muco e cristais em forma de agulha derivados de eosinófilos. Qual é o mecanismo principal?",
+   "alternativas": [
+    "Hipersensibilidade tipo I mediada por IgE e linfócitos Th2",
+    "Hipersensibilidade tipo III por imunocomplexos",
+    "Defeito do transporte de cloro",
+    "Deficiência de alfa-1 antitripsina",
+    "Defeito da dineína ciliar"
+   ],
+   "correta": 0,
+   "explicacao": "Na asma alérgica, os linfócitos Th2 produzem IL-4 (troca de classe para IgE), IL-5 (eosinófilos) e IL-13 (muco). As espirais de Curschmann são moldes de muco e os cristais de Charcot-Leyden derivam de proteínas dos eosinófilos."
+  },
+  {
+   "id": "c09-q05",
+   "cap": 9,
+   "tema": "Bronquiectasias",
+   "enunciado": "Homem de 30 anos com sinusites e infeções respiratórias recorrentes, infertilidade e coração do lado direito. Qual é o defeito?",
+   "alternativas": [
+    "Mutação do gene CFTR",
+    "Defeito da dineína dos cílios",
+    "Deficiência de IgA",
+    "Deficiência de alfa-1 antitripsina",
+    "Aspergilose broncopulmonar alérgica"
+   ],
+   "correta": 1,
+   "explicacao": "Na síndrome de Kartagener (discinesia ciliar primária), a falta de dineína impede o movimento ciliar. O muco não é limpo (bronquiectasias, sinusite), os espermatozoides não se movem e a rotação embrionária dos órgãos é aleatória (situs inversus)."
+  },
+  {
+   "id": "c09-q06",
+   "cap": 9,
+   "tema": "Doenças intersticiais",
+   "enunciado": "Homem de 68 anos com dispneia progressiva e fervores secos nas bases. A TC mostra fibrose subpleural basal em favo de mel. As provas funcionais mostram padrão restritivo e DLCO baixa. Qual é o diagnóstico mais provável?",
+   "alternativas": [
+    "Enfisema",
+    "Fibrose pulmonar idiopática",
+    "Sarcoidose",
+    "Asma crónica",
+    "Pneumonia organizativa"
+   ],
+   "correta": 1,
+   "explicacao": "A fibrose pulmonar idiopática resulta de lesão epitelial repetida com reparação anómala mediada por TGF-beta. Predomina nas bases e na periferia. Restrição com volumes baixos e difusão reduzida é o padrão típico."
+  },
+  {
+   "id": "c09-q07",
+   "cap": 9,
+   "tema": "Pneumoconioses",
+   "enunciado": "Antigo trabalhador de estaleiro naval tem placas pleurais calcificadas na radiografia. Qual é o tumor maligno mais frequente nestas pessoas?",
+   "alternativas": [
+    "Mesotelioma",
+    "Carcinoma pulmonar",
+    "Carcinoma da laringe",
+    "Linfoma pleural",
+    "Angiossarcoma"
+   ],
+   "correta": 1,
+   "explicacao": "A exposição a amianto aumenta o risco de mesotelioma (quase exclusivo desta exposição), mas o carcinoma do pulmão continua a ser mais frequente, sobretudo em fumadores. Os corpos ferruginosos são fibras de amianto revestidas de ferro."
+  },
+  {
+   "id": "c09-q08",
+   "cap": 9,
+   "tema": "Pneumoconioses",
+   "enunciado": "Trabalhador de pedreira com nódulos fibróticos nos lobos superiores. A que infeção esta pneumoconiose predispõe?",
+   "alternativas": [
+    "Aspergilose",
+    "Tuberculose",
+    "Pneumocistose",
+    "Histoplasmose",
+    "Legionelose"
+   ],
+   "correta": 1,
+   "explicacao": "Na silicose, os macrófagos fagocitam sílica e são lesados, libertando mediadores fibrogénicos. A sílica perturba a função dos fagolisossomas, o que aumenta o risco de tuberculose."
+  },
+  {
+   "id": "c09-q09",
+   "cap": 9,
+   "tema": "Doença neonatal",
+   "enunciado": "Recém-nascido prematuro de 29 semanas, filho de mãe diabética, tem dificuldade respiratória progressiva logo após o parto. A radiografia mostra padrão em vidro despolido. Qual é o mecanismo?",
+   "alternativas": [
+    "Aspiração de mecónio",
+    "Deficiência de surfactante com colapso alveolar",
+    "Hérnia diafragmática",
+    "Pneumonia por estreptococo do grupo B",
+    "Hipertensão pulmonar persistente"
+   ],
+   "correta": 1,
+   "explicacao": "O surfactante é produzido pelos pneumócitos tipo II e baixa a tensão superficial. Na prematuridade há pouca produção, e a insulina fetal alta (mãe diabética) inibe a sua síntese. A razão lecitina/esfingomielina no líquido amniótico abaixo de 2 indica imaturidade."
+  },
+  {
+   "id": "c09-q10",
+   "cap": 9,
+   "tema": "Carcinoma do pulmão",
+   "enunciado": "Mulher de 45 anos, nunca fumou, com nódulo pulmonar periférico. Qual é o tipo histológico mais provável?",
+   "alternativas": [
+    "Carcinoma de pequenas células",
+    "Carcinoma epidermoide",
+    "Adenocarcinoma",
+    "Carcinoma de grandes células",
+    "Tumor carcinoide típico"
+   ],
+   "correta": 2,
+   "explicacao": "O adenocarcinoma é o carcinoma pulmonar mais comum em não fumadores e em mulheres, geralmente periférico. Pode ter mutações tratáveis (EGFR, ALK, ROS1). O carcinoma de pequenas células e o epidermoide são centrais e fortemente ligados ao tabaco."
+  },
+  {
+   "id": "c09-q11",
+   "cap": 9,
+   "tema": "Carcinoma do pulmão",
+   "enunciado": "Fumador com massa pulmonar central, hiponatremia e fraqueza muscular proximal que melhora com o esforço repetido. Qual é o tipo histológico e a causa da fraqueza?",
+   "alternativas": [
+    "Carcinoma epidermoide; miopatia por hipercalcemia",
+    "Carcinoma de pequenas células; anticorpos contra canais de cálcio pré-sinápticos",
+    "Adenocarcinoma; miastenia gravis",
+    "Carcinoide; síndrome carcinoide",
+    "Carcinoma de grandes células; dermatomiosite"
+   ],
+   "correta": 1,
+   "explicacao": "O carcinoma de pequenas células tem origem neuroendócrina. Pode produzir ADH (hiponatremia) ou ACTH e desencadear a síndrome de Lambert-Eaton, com anticorpos contra canais de cálcio dependentes de voltagem. A fraqueza melhora com a contração repetida, ao contrário da miastenia."
+  },
+  {
+   "id": "c09-q12",
+   "cap": 9,
+   "tema": "Carcinoma do pulmão",
+   "enunciado": "Fumador com dor no ombro, ptose, miose e anidrose do mesmo lado. Qual é a localização do tumor?",
+   "alternativas": [
+    "Hilo pulmonar",
+    "Ápice pulmonar",
+    "Base pulmonar",
+    "Mediastino posterior",
+    "Pleura diafragmática"
+   ],
+   "correta": 1,
+   "explicacao": "O tumor de Pancoast cresce no ápice do pulmão e pode invadir a cadeia simpática cervical (síndrome de Horner), o plexo braquial (dor no ombro e braço) e a veia cava superior."
+  },
+  {
+   "id": "c10-q01",
+   "cap": 10,
+   "tema": "Esófago",
+   "enunciado": "Mulher de 40 anos com disfagia para sólidos e líquidos desde o início e regurgitação. O esofagograma mostra dilatação com estreitamento distal em bico de pássaro. Qual é o mecanismo?",
+   "alternativas": [
+    "Estenose péptica por refluxo",
+    "Perda dos neurónios inibitórios do plexo mioentérico, com falha de relaxamento do esfíncter inferior",
+    "Carcinoma do esófago distal",
+    "Esclerose sistémica com fibrose muscular",
+    "Anel de Schatzki"
+   ],
+   "correta": 1,
+   "explicacao": "Na acalasia, a perda de neurónios produtores de óxido nítrico impede o relaxamento do esfíncter esofágico inferior e a peristalse. A disfagia para sólidos e líquidos desde o início distingue-a da obstrução mecânica, que começa por sólidos. A doença de Chagas pode causar quadro semelhante."
+  },
+  {
+   "id": "c10-q02",
+   "cap": 10,
+   "tema": "Esófago",
+   "enunciado": "Homem com refluxo crónico e esófago de Barrett. Que tumor é mais provável e onde?",
+   "alternativas": [
+    "Carcinoma epidermoide do terço médio",
+    "Adenocarcinoma do terço distal",
+    "Leiomioma do terço proximal",
+    "Carcinoma epidermoide do terço distal",
+    "Linfoma do terço médio"
+   ],
+   "correta": 1,
+   "explicacao": "O Barrett é o precursor do adenocarcinoma do esófago distal, hoje o tipo mais comum em muitos países ocidentais. O carcinoma epidermoide associa-se a tabaco, álcool e bebidas muito quentes e predomina no terço médio."
+  },
+  {
+   "id": "c10-q03",
+   "cap": 10,
+   "tema": "Estômago",
+   "enunciado": "Homem de 40 anos com dor epigástrica que melhora ao comer. Endoscopia mostra úlcera na primeira porção do duodeno. Qual é a causa mais comum?",
+   "alternativas": [
+    "Síndrome de Zollinger-Ellison",
+    "Infeção por Helicobacter pylori",
+    "Doença de Crohn",
+    "Anti-inflamatórios não esteroides em todos os casos",
+    "Gastrite autoimune"
+   ],
+   "correta": 1,
+   "explicacao": "H. pylori está presente na grande maioria das úlceras duodenais, por aumento da secreção ácida e lesão da mucosa. A dor melhora com a comida na úlcera duodenal e piora na gástrica. Úlceras múltiplas ou em locais atípicos levantam suspeita de gastrinoma."
+  },
+  {
+   "id": "c10-q04",
+   "cap": 10,
+   "tema": "Estômago",
+   "enunciado": "Mulher de 60 anos com hipotiroidismo autoimune tem anemia macrocítica. A biópsia gástrica mostra atrofia do corpo e do fundo com metaplasia intestinal. Que anticorpos são esperados?",
+   "alternativas": [
+    "Anti-transglutaminase",
+    "Anti-células parietais e anti-fator intrínseco",
+    "Anti-mitocondriais",
+    "Anti-Saccharomyces",
+    "p-ANCA"
+   ],
+   "correta": 1,
+   "explicacao": "Na gastrite autoimune, a destruição das células parietais do corpo e fundo leva a acloridria e falta de fator intrínseco (anemia perniciosa). A gastrina sobe e estimula as células enterocromafins, com risco de tumores carcinoides e de adenocarcinoma."
+  },
+  {
+   "id": "c10-q05",
+   "cap": 10,
+   "tema": "Intestino delgado",
+   "enunciado": "Mulher de 28 anos com diarreia, perda de peso, anemia ferropénica e lesões vesiculares pruriginosas nos cotovelos. Qual exame é o primeiro passo diagnóstico?",
+   "alternativas": [
+    "Anticorpos anti-transglutaminase tecidual IgA (com IgA total)",
+    "Pesquisa de ovos e parasitas",
+    "Colonoscopia com biópsia do íleo",
+    "Teste respiratório de hidrogénio",
+    "Doseamento de elastase fecal"
+   ],
+   "correta": 0,
+   "explicacao": "Na doença celíaca, a gliadina desamidada pela transglutaminase é apresentada por HLA-DQ2/DQ8. Surge atrofia das vilosidades sobretudo no duodeno. A dermatite herpetiforme é a manifestação cutânea. O risco de linfoma T associado a enteropatia aumenta se não houver dieta sem glúten."
+  },
+  {
+   "id": "c10-q06",
+   "cap": 10,
+   "tema": "Doença inflamatória intestinal",
+   "enunciado": "Jovem com diarreia, dor no quadrante inferior direito, fístula perianal e lesões descontínuas no íleo terminal e cólon. A biópsia mostra inflamação transmural com granulomas não caseosos. Qual é o diagnóstico?",
+   "alternativas": [
+    "Colite ulcerosa",
+    "Doença de Crohn",
+    "Tuberculose intestinal",
+    "Colite isquémica",
+    "Colite pseudomembranosa"
+   ],
+   "correta": 1,
+   "explicacao": "A doença de Crohn pode atingir qualquer parte do tubo digestivo, com lesões salteadas, inflamação transmural (fístulas, estenoses) e granulomas. A colite ulcerosa começa no reto, é contínua, limita-se à mucosa e associa-se a p-ANCA e colangite esclerosante primária."
+  },
+  {
+   "id": "c10-q07",
+   "cap": 10,
+   "tema": "Intestino",
+   "enunciado": "Recém-nascido com síndrome de Down não elimina mecónio nas primeiras 48 horas e tem distensão abdominal. A biópsia retal não mostra células ganglionares. Qual é o mecanismo?",
+   "alternativas": [
+    "Fibrose quística com íleo meconial",
+    "Falha da migração das células da crista neural para o reto",
+    "Atresia duodenal",
+    "Volvo do intestino médio",
+    "Estenose hipertrófica do piloro"
+   ],
+   "correta": 1,
+   "explicacao": "Na doença de Hirschsprung, as células da crista neural não chegam ao segmento distal, que fica sem plexos e permanentemente contraído. O cólon a montante dilata. Associa-se a mutações de RET e à síndrome de Down. O tratamento é a ressecção do segmento sem gânglios."
+  },
+  {
+   "id": "c10-q08",
+   "cap": 10,
+   "tema": "Intestino",
+   "enunciado": "Criança de 2 anos com hemorragia retal indolor abundante. A cintigrafia com tecnécio mostra captação no quadrante inferior direito. Qual é a causa?",
+   "alternativas": [
+    "Invaginação intestinal",
+    "Divertículo de Meckel com mucosa gástrica ectópica",
+    "Pólipo juvenil",
+    "Fissura anal",
+    "Malformação arteriovenosa"
+   ],
+   "correta": 1,
+   "explicacao": "O divertículo de Meckel é um resto do canal onfalomesentérico, situado no íleo. Pode ter mucosa gástrica que produz ácido e ulcera a mucosa vizinha. O tecnécio é captado pelas células da mucosa gástrica."
+  },
+  {
+   "id": "c10-q09",
+   "cap": 10,
+   "tema": "Cólon",
+   "enunciado": "Rapaz de 16 anos com centenas de pólipos adenomatosos no cólon; o pai morreu de cancro colorretal aos 40 anos. Qual gene está mutado e qual é a conduta?",
+   "alternativas": [
+    "Genes de reparação de erros (MLH1, MSH2); colonoscopia anual",
+    "APC; colectomia profilática",
+    "STK11; vigilância de pólipos hamartomatosos",
+    "SMAD4; polipectomia",
+    "TP53; quimioprevenção"
+   ],
+   "correta": 1,
+   "explicacao": "Na polipose adenomatosa familiar, a mutação germinativa de APC leva a centenas de adenomas e o risco de carcinoma é praticamente certo, daí a colectomia profilática. Na síndrome de Lynch há poucos pólipos, tumores no cólon direito e risco de cancro do endométrio."
+  },
+  {
+   "id": "c10-q10",
+   "cap": 10,
+   "tema": "Cólon",
+   "enunciado": "Homem de 70 anos com endocardite por Streptococcus gallolyticus (antigo S. bovis). Que exame deve ser pedido?",
+   "alternativas": [
+    "Ecografia abdominal",
+    "Colonoscopia",
+    "Endoscopia digestiva alta",
+    "TC cerebral",
+    "Biópsia da medula óssea"
+   ],
+   "correta": 1,
+   "explicacao": "A bacteriemia ou endocardite por Streptococcus gallolyticus associa-se a carcinoma colorretal e a adenomas, que permitem a passagem da bactéria. Deve fazer-se colonoscopia mesmo sem sintomas digestivos."
+  },
+  {
+   "id": "c10-q11",
+   "cap": 10,
+   "tema": "Estômago",
+   "enunciado": "Mulher de 48 anos com saciedade precoce e perda de peso. A biópsia gástrica mostra células com mucina que empurra o núcleo para a periferia, infiltrando difusamente a parede, que está espessada e rígida. Qual é a alteração molecular típica?",
+   "alternativas": [
+    "Perda de E-caderina",
+    "Mutação de KRAS",
+    "Amplificação de MYC",
+    "Mutação de APC",
+    "Mutação de BRAF"
+   ],
+   "correta": 0,
+   "explicacao": "O adenocarcinoma gástrico difuso tem células em anel de sinete que infiltram a parede sem formar massa (linite plástica). A perda da E-caderina tira a adesão entre as células. Pode metastizar para os ovários (tumor de Krukenberg)."
+  },
+  {
+   "id": "c10-q12",
+   "cap": 10,
+   "tema": "Intestino",
+   "enunciado": "Adolescente com pigmentação escura dos lábios e da mucosa oral e pólipos hamartomatosos no intestino delgado. Qual é o diagnóstico?",
+   "alternativas": [
+    "Polipose adenomatosa familiar",
+    "Síndrome de Peutz-Jeghers",
+    "Síndrome de Lynch",
+    "Polipose juvenil",
+    "Síndrome de Gardner"
+   ],
+   "correta": 1,
+   "explicacao": "A síndrome de Peutz-Jeghers é autossómica dominante (STK11). Os pólipos hamartomatosos podem causar invaginação. Há risco aumentado de vários cancros, incluindo cólon, mama, pâncreas e ovário."
+  },
+  {
+   "id": "c11-q01",
+   "cap": 11,
+   "tema": "Pâncreas",
+   "enunciado": "Homem de 45 anos com dor epigástrica intensa irradiada para o dorso após consumo excessivo de álcool. Qual achado laboratorial confirma melhor o diagnóstico e qual alteração metabólica pode ocorrer?",
+   "alternativas": [
+    "Lipase sérica elevada; hipocalcemia",
+    "Fosfatase alcalina elevada; hipercalcemia",
+    "Bilirrubina direta elevada; hipernatremia",
+    "Troponina elevada; hipercalemia",
+    "Amilase urinária baixa; hipoglicemia"
+   ],
+   "correta": 0,
+   "explicacao": "Na pancreatite aguda, as enzimas ativadas digerem o pâncreas e a gordura vizinha. A lipase é mais específica do que a amilase. A hipocalcemia resulta em parte da saponificação. As causas mais comuns são cálculos biliares e álcool."
+  },
+  {
+   "id": "c11-q02",
+   "cap": 11,
+   "tema": "Pâncreas",
+   "enunciado": "Homem de 70 anos com icterícia indolor, perda de peso e vesícula palpável. Mais tarde surgem tromboflebites migratórias. Qual é o diagnóstico mais provável e o marcador associado?",
+   "alternativas": [
+    "Colangite esclerosante primária; p-ANCA",
+    "Adenocarcinoma da cabeça do pâncreas; CA 19-9",
+    "Coledocolitíase; fosfatase alcalina",
+    "Carcinoma hepatocelular; alfa-fetoproteína",
+    "Pancreatite crónica; elastase fecal"
+   ],
+   "correta": 1,
+   "explicacao": "O tumor da cabeça do pâncreas obstrui o colédoco e a vesícula distende sem dor (sinal de Courvoisier). A tromboflebite migratória (sinal de Trousseau) reflete hipercoagulabilidade. O CA 19-9 ajuda no seguimento."
+  },
+  {
+   "id": "c11-q03",
+   "cap": 11,
+   "tema": "Vesícula",
+   "enunciado": "Mulher de 42 anos, obesa, com 4 filhos, tem dor no hipocôndrio direito e febre. A dor faz parar a inspiração durante a palpação profunda. Qual é a causa mais provável?",
+   "alternativas": [
+    "Colecistite aguda por obstrução do canal cístico por cálculo",
+    "Colangite ascendente",
+    "Hepatite viral aguda",
+    "Pancreatite",
+    "Úlcera duodenal perfurada"
+   ],
+   "correta": 0,
+   "explicacao": "A colecistite aguda resulta quase sempre de um cálculo impactado no canal cístico. O sinal de Murphy é característico. Os cálculos de colesterol são os mais comuns, com fatores de risco como sexo feminino, obesidade, gravidez e idade."
+  },
+  {
+   "id": "c11-q04",
+   "cap": 11,
+   "tema": "Fígado",
+   "enunciado": "Homem com consumo pesado de álcool apresenta febre, icterícia e hepatomegalia dolorosa. A razão AST/ALT é superior a 2. A biópsia mostra inclusões eosinofílicas nos hepatócitos. O que são essas inclusões?",
+   "alternativas": [
+    "Corpos de Councilman, hepatócitos apoptóticos",
+    "Corpos de Mallory, agregados de filamentos intermédios de queratina",
+    "Glóbulos de alfa-1 antitripsina",
+    "Depósitos de cobre",
+    "Corpos de Russell"
+   ],
+   "correta": 1,
+   "explicacao": "Na hepatite alcoólica, os hepatócitos lesados acumulam queratina danificada (corpos de Mallory-Denk), com infiltrado de neutrófilos. A AST tende a subir mais do que a ALT. Os corpos de Councilman são típicos da hepatite viral."
+  },
+  {
+   "id": "c11-q05",
+   "cap": 11,
+   "tema": "Fígado",
+   "enunciado": "Homem de 52 anos com diabetes recente, pele bronzeada, cirrose e cardiomiopatia. A saturação da transferrina é de 85%. Qual mutação é mais provável e qual o tratamento?",
+   "alternativas": [
+    "ATP7B; quelantes de cobre",
+    "HFE C282Y; flebotomias",
+    "SERPINA1; transplante",
+    "UGT1A1; fenobarbital",
+    "JAK2; hidroxiureia"
+   ],
+   "correta": 1,
+   "explicacao": "Na hemocromatose hereditária, a mutação HFE baixa a hepcidina e o intestino absorve ferro em excesso, que se deposita no fígado, pâncreas, coração e pele. As mulheres manifestam-se mais tarde pelas perdas menstruais. As flebotomias retiram o ferro; há risco de carcinoma hepatocelular."
+  },
+  {
+   "id": "c11-q06",
+   "cap": 11,
+   "tema": "Fígado",
+   "enunciado": "Jovem de 17 anos com alterações de comportamento, tremor e hepatite. O exame oftalmológico mostra anéis acastanhados na periferia da córnea. Qual achado é esperado?",
+   "alternativas": [
+    "Ceruloplasmina sérica baixa",
+    "Ferritina muito elevada",
+    "Anticorpos antimitocondriais",
+    "Alfa-fetoproteína elevada",
+    "Alfa-1 antitripsina baixa"
+   ],
+   "correta": 0,
+   "explicacao": "Na doença de Wilson, a mutação de ATP7B impede a excreção de cobre na bílis e a sua incorporação na ceruloplasmina. O cobre acumula-se no fígado, gânglios da base e córnea (anéis de Kayser-Fleischer). Trata-se com quelantes como a penicilamina ou com zinco."
+  },
+  {
+   "id": "c11-q07",
+   "cap": 11,
+   "tema": "Fígado",
+   "enunciado": "Mulher de 50 anos com prurido e cansaço, fosfatase alcalina elevada e anticorpos antimitocondriais positivos. A biópsia mostra destruição granulomatosa de pequenos ductos biliares. Qual é o diagnóstico?",
+   "alternativas": [
+    "Colangite esclerosante primária",
+    "Colangite biliar primária",
+    "Hepatite autoimune",
+    "Coledocolitíase",
+    "Síndrome de Budd-Chiari"
+   ],
+   "correta": 1,
+   "explicacao": "A colangite biliar primária é autoimune, mais comum em mulheres de meia-idade, e destrói os ductos biliares intra-hepáticos pequenos. Os anticorpos antimitocondriais são o marcador. Associa-se a outras doenças autoimunes como Sjögren. O ácido ursodesoxicólico é o tratamento de primeira linha."
+  },
+  {
+   "id": "c11-q08",
+   "cap": 11,
+   "tema": "Fígado",
+   "enunciado": "Homem de 35 anos com colite ulcerosa apresenta colestase. A colangiorressonância mostra estenoses e dilatações alternadas das vias biliares intra e extra-hepáticas. Que neoplasia é a principal preocupação?",
+   "alternativas": [
+    "Carcinoma hepatocelular",
+    "Colangiocarcinoma",
+    "Angiossarcoma",
+    "Carcinoma da vesícula",
+    "Linfoma hepático"
+   ],
+   "correta": 1,
+   "explicacao": "Na colangite esclerosante primária, a fibrose concêntrica em casca de cebola à volta dos ductos gera o aspeto de contas de rosário. Associa-se fortemente à colite ulcerosa e a p-ANCA. O colangiocarcinoma é a complicação maligna mais temida."
+  },
+  {
+   "id": "c11-q09",
+   "cap": 11,
+   "tema": "Fígado",
+   "enunciado": "Criança de 6 anos medicada com ácido acetilsalicílico durante uma varicela tem vómitos, alteração da consciência e hepatomegalia. Qual é o achado hepático característico?",
+   "alternativas": [
+    "Esteatose microvesicular",
+    "Necrose em ponte",
+    "Granulomas",
+    "Colestase com ductos proliferados",
+    "Fibrose periportal"
+   ],
+   "correta": 0,
+   "explicacao": "Na síndrome de Reye, o ácido acetilsalicílico, em contexto de infeção viral na criança, lesa as mitocôndrias. Surge esteatose microvesicular e encefalopatia hepática. Por isso evita-se o ácido acetilsalicílico em crianças, exceto em situações como a doença de Kawasaki."
+  },
+  {
+   "id": "c11-q10",
+   "cap": 11,
+   "tema": "Fígado",
+   "enunciado": "Jovem saudável com icterícia ligeira e intermitente, por exemplo durante jejum ou exercício intenso. Bilirrubina indireta ligeiramente elevada, sem hemólise e com provas hepáticas normais. O fígado é normal. Qual é o diagnóstico?",
+   "alternativas": [
+    "Síndrome de Dubin-Johnson",
+    "Síndrome de Gilbert",
+    "Síndrome de Crigler-Najjar tipo I",
+    "Esferocitose hereditária",
+    "Hepatite viral"
+   ],
+   "correta": 1,
+   "explicacao": "Na síndrome de Gilbert há menor atividade da UDP-glucuronosiltransferase (UGT1A1). Em jejum ou stresse, a bilirrubina não conjugada sobe ligeiramente. É benigna. A Dubin-Johnson dá hiperbilirrubinemia conjugada e fígado escuro; a Crigler-Najjar tipo I é grave, com kernicterus."
+  },
+  {
+   "id": "c11-q11",
+   "cap": 11,
+   "tema": "Fígado",
+   "enunciado": "Homem de 60 anos com cirrose por hepatite B tem nódulo hepático com captação arterial intensa e lavagem na fase venosa. Qual é o diagnóstico mais provável?",
+   "alternativas": [
+    "Hemangioma",
+    "Carcinoma hepatocelular",
+    "Adenoma hepático",
+    "Hiperplasia nodular focal",
+    "Metástase de carcinoma do cólon"
+   ],
+   "correta": 1,
+   "explicacao": "O carcinoma hepatocelular surge sobretudo em fígado cirrótico (hepatites B e C, álcool, hemocromatose, esteatose metabólica). O VHB pode causá-lo mesmo sem cirrose. O padrão de captação arterial com lavagem precoce é típico e a alfa-fetoproteína costuma estar elevada."
+  },
+  {
+   "id": "c11-q12",
+   "cap": 11,
+   "tema": "Fígado",
+   "enunciado": "Mulher com policitemia vera tem dor abdominal, hepatomegalia dolorosa e ascite de instalação rápida. Qual é o diagnóstico?",
+   "alternativas": [
+    "Trombose das veias hepáticas (síndrome de Budd-Chiari)",
+    "Cirrose alcoólica",
+    "Insuficiência cardíaca direita",
+    "Trombose da veia porta isolada",
+    "Hepatite autoimune"
+   ],
+   "correta": 0,
+   "explicacao": "Na síndrome de Budd-Chiari, a obstrução da saída venosa do fígado causa congestão centrolobular, hepatomegalia dolorosa e ascite. Estados de hipercoagulabilidade como a policitemia vera, a hemoglobinúria paroxística noturna e a gravidez são causas frequentes."
+  },
+  {
+   "id": "c12-q01",
+   "cap": 12,
+   "tema": "Lesão renal aguda",
+   "enunciado": "Homem desidratado após gastroenterite tem creatinina elevada. Ureia/creatinina superior a 20 e fração de excreção de sódio inferior a 1%. Qual é a interpretação?",
+   "alternativas": [
+    "Lesão renal aguda pré-renal, com túbulos funcionais a reabsorver sódio",
+    "Necrose tubular aguda",
+    "Nefrite intersticial aguda",
+    "Obstrução pós-renal de longa duração",
+    "Glomerulonefrite rapidamente progressiva"
+   ],
+   "correta": 0,
+   "explicacao": "Com baixa perfusão, os túbulos intactos reabsorvem sódio e ureia avidamente. Por isso a fração de excreção de sódio é baixa e a ureia sobe mais do que a creatinina. Na necrose tubular aguda, os túbulos lesados perdem esta capacidade (FENa acima de 2%)."
+  },
+  {
+   "id": "c12-q02",
+   "cap": 12,
+   "tema": "Lesão renal aguda",
+   "enunciado": "Doente internado a fazer gentamicina desenvolve lesão renal aguda. O sedimento urinário mostra cilindros granulosos acastanhados. Qual é o diagnóstico?",
+   "alternativas": [
+    "Nefrite intersticial aguda",
+    "Necrose tubular aguda",
+    "Glomerulonefrite pós-infeciosa",
+    "Lesão pré-renal",
+    "Necrose papilar"
+   ],
+   "correta": 1,
+   "explicacao": "A necrose tubular aguda pode ser isquémica ou tóxica (aminoglicosídeos, contraste, mioglobina). As células tubulares necróticas descamam e formam cilindros granulosos castanho-lamacentos que obstruem os túbulos."
+  },
+  {
+   "id": "c12-q03",
+   "cap": 12,
+   "tema": "Lesão renal aguda",
+   "enunciado": "Mulher a fazer anti-inflamatório não esteroide há 2 semanas desenvolve febre, erupção cutânea e lesão renal aguda. A urina mostra eosinófilos e leucócitos sem bactérias. Qual é o diagnóstico?",
+   "alternativas": [
+    "Pielonefrite aguda",
+    "Nefrite intersticial aguda induzida por fármaco",
+    "Necrose tubular aguda",
+    "Glomerulonefrite membranosa",
+    "Necrose cortical"
+   ],
+   "correta": 1,
+   "explicacao": "A nefrite intersticial aguda é uma reação de hipersensibilidade a fármacos como AINE, penicilinas, diuréticos e inibidores da bomba de protões. Os AINE também podem causar necrose papilar. Suspender o fármaco costuma levar à recuperação."
+  },
+  {
+   "id": "c12-q04",
+   "cap": 12,
+   "tema": "Síndrome nefrótica",
+   "enunciado": "Criança de 4 anos com edema generalizado, proteinúria maciça e albumina baixa. A microscopia ótica é normal, a imunofluorescência é negativa e a microscopia eletrónica mostra apagamento dos pedicelos. Qual é o diagnóstico e a resposta esperada?",
+   "alternativas": [
+    "Glomerulosclerose segmentar e focal; resistência a corticoides",
+    "Doença de lesões mínimas; boa resposta a corticoides",
+    "Nefropatia membranosa; remissão espontânea rara",
+    "Glomerulonefrite membranoproliferativa; complemento baixo",
+    "Nefropatia por IgA; hematúria macroscópica"
+   ],
+   "correta": 1,
+   "explicacao": "A doença de lesões mínimas é a causa mais comum de síndrome nefrótica em crianças. Associa-se a citocinas que lesam os podócitos e pode seguir-se a infeções ou associar-se a linfoma de Hodgkin. A proteinúria é seletiva (sobretudo albumina) e responde bem a corticoides."
+  },
+  {
+   "id": "c12-q05",
+   "cap": 12,
+   "tema": "Síndrome nefrótica",
+   "enunciado": "Homem de 50 anos com síndrome nefrótica. A biópsia mostra espessamento difuso da membrana basal glomerular com espículas na coloração de prata e depósitos subepiteliais granulares. Que anticorpo é frequentemente positivo na forma primária?",
+   "alternativas": [
+    "Anti-membrana basal glomerular",
+    "Anti-recetor da fosfolipase A2 (PLA2R)",
+    "Anti-ADN de dupla cadeia",
+    "ANCA anti-MPO",
+    "Antiestreptolisina O"
+   ],
+   "correta": 1,
+   "explicacao": "A nefropatia membranosa é a causa mais comum de síndrome nefrótica em adultos de ascendência europeia. Na forma primária há anticorpos anti-PLA2R. As formas secundárias associam-se a LES, hepatite B, tumores sólidos e fármacos."
+  },
+  {
+   "id": "c12-q06",
+   "cap": 12,
+   "tema": "Síndrome nefrótica",
+   "enunciado": "Homem afrodescendente de 35 anos com infeção VIH apresenta síndrome nefrótica com função renal a degradar-se. Qual é a lesão glomerular mais provável?",
+   "alternativas": [
+    "Doença de lesões mínimas",
+    "Glomerulosclerose segmentar e focal (variante colapsante)",
+    "Nefropatia por IgA",
+    "Glomerulonefrite pós-estreptocócica",
+    "Amiloidose"
+   ],
+   "correta": 1,
+   "explicacao": "A glomerulosclerose segmentar e focal é uma causa frequente de síndrome nefrótica em adultos, sobretudo de ascendência africana (variantes do gene APOL1). Associa-se a VIH, heroína, obesidade e redução da massa renal. Responde mal a corticoides e evolui com frequência para doença renal crónica."
+  },
+  {
+   "id": "c12-q07",
+   "cap": 12,
+   "tema": "Síndrome nefrítica",
+   "enunciado": "Criança, 2 semanas após uma amigdalite, apresenta urina cor de Coca-Cola, edema periorbitário e hipertensão. O C3 sérico está baixo. Qual achado é esperado na microscopia eletrónica?",
+   "alternativas": [
+    "Depósitos subepiteliais em bossa",
+    "Apagamento isolado dos pedicelos",
+    "Depósitos lineares de IgG",
+    "Depósitos mesangiais de IgA",
+    "Membrana basal em tramos de linha de comboio"
+   ],
+   "correta": 0,
+   "explicacao": "Na glomerulonefrite pós-estreptocócica, imunocomplexos depositam-se sob o epitélio, ativam o complemento (C3 baixo) e causam síndrome nefrítica 1 a 3 semanas após faringite ou impetigo. Nas crianças a recuperação é a regra."
+  },
+  {
+   "id": "c12-q08",
+   "cap": 12,
+   "tema": "Síndrome nefrítica",
+   "enunciado": "Homem de 25 anos, fumador, com hemoptises e glomerulonefrite rapidamente progressiva. A imunofluorescência renal mostra depósito linear de IgG ao longo da membrana basal. Qual é o alvo dos anticorpos?",
+   "alternativas": [
+    "Fosfolipase A2",
+    "Colagénio tipo IV",
+    "Proteinase 3",
+    "Mieloperoxidase",
+    "ADN de dupla cadeia"
+   ],
+   "correta": 1,
+   "explicacao": "Na doença anti-membrana basal glomerular (síndrome de Goodpasture), os anticorpos dirigem-se ao colagénio tipo IV dos glomérulos e alvéolos. É uma hipersensibilidade tipo II. A plasmaférese remove os anticorpos. Os crescentes glomerulares indicam lesão grave."
+  },
+  {
+   "id": "c12-q09",
+   "cap": 12,
+   "tema": "Síndrome nefrítica",
+   "enunciado": "Homem de 22 anos com hematúria macroscópica 1 a 2 dias depois de uma infeção respiratória alta, repetindo-se em vários episódios. Qual é o achado na imunofluorescência?",
+   "alternativas": [
+    "Depósitos mesangiais de IgA",
+    "Depósitos lineares de IgG",
+    "Depósitos subepiteliais de IgG e C3",
+    "Ausência de depósitos",
+    "Depósitos subendoteliais de IgM"
+   ],
+   "correta": 0,
+   "explicacao": "Na nefropatia por IgA (doença de Berger), a hematúria coincide com a infeção ou surge poucos dias depois, ao contrário da pós-estreptocócica, que aparece semanas depois. É a glomerulonefrite mais comum no mundo."
+  },
+  {
+   "id": "c12-q10",
+   "cap": 12,
+   "tema": "Litíase",
+   "enunciado": "Mulher com infeções urinárias recorrentes por Proteus mirabilis forma um grande cálculo que ocupa os cálices e a pélvis renal. Qual é a composição?",
+   "alternativas": [
+    "Oxalato de cálcio",
+    "Fosfato de amónio e magnésio (estruvite)",
+    "Ácido úrico",
+    "Cistina",
+    "Fosfato de cálcio puro"
+   ],
+   "correta": 1,
+   "explicacao": "As bactérias produtoras de urease, como Proteus, alcalinizam a urina e favorecem cálculos de estruvite, que podem moldar a pélvis renal (cálculo coraliforme). Os de oxalato de cálcio são os mais comuns; os de ácido úrico são radiotransparentes; os de cistina são hexagonais."
+  },
+  {
+   "id": "c12-q11",
+   "cap": 12,
+   "tema": "Doenças quísticas",
+   "enunciado": "Homem de 40 anos com hipertensão, hematúria e rins aumentados com múltiplos quistos bilaterais. O pai morreu de hemorragia subaracnoídea. Qual é o diagnóstico?",
+   "alternativas": [
+    "Doença renal poliquística autossómica recessiva",
+    "Doença renal poliquística autossómica dominante",
+    "Doença quística medular",
+    "Rim multiquístico displásico",
+    "Quistos simples adquiridos"
+   ],
+   "correta": 1,
+   "explicacao": "A forma autossómica dominante (PKD1 ou PKD2) manifesta-se em adultos e associa-se a aneurismas saculares cerebrais, quistos hepáticos e prolapso da válvula mitral. A forma recessiva manifesta-se na infância com fibrose hepática congénita."
+  },
+  {
+   "id": "c12-q12",
+   "cap": 12,
+   "tema": "Tumores renais",
+   "enunciado": "Criança de 3 anos com massa abdominal unilateral palpável, aniridia, malformações genitourinárias e atraso do desenvolvimento. Qual tumor e qual gene?",
+   "alternativas": [
+    "Neuroblastoma; MYCN",
+    "Tumor de Wilms; WT1",
+    "Carcinoma de células renais; VHL",
+    "Hepatoblastoma; APC",
+    "Rabdomiossarcoma; PAX3"
+   ],
+   "correta": 1,
+   "explicacao": "O tumor de Wilms (nefroblastoma) é o tumor renal maligno mais comum na infância. A síndrome WAGR (tumor de Wilms, aniridia, anomalias genitourinárias e atraso) deve-se a deleção de WT1 e PAX6 no cromossoma 11."
+  },
+  {
+   "id": "c13-q01",
+   "cap": 13,
+   "tema": "Colo do útero",
+   "enunciado": "Mulher de 32 anos tem citologia com lesão de alto grau. Em que região do colo surge a maioria destas lesões e qual é o principal agente causal?",
+   "alternativas": [
+    "Endocolo profundo; Chlamydia trachomatis",
+    "Zona de transformação; HPV de alto risco (16 e 18)",
+    "Exocolo; vírus herpes simplex tipo 2",
+    "Fundo de saco vaginal; HPV 6 e 11",
+    "Istmo uterino; citomegalovírus"
+   ],
+   "correta": 1,
+   "explicacao": "A zona de transformação, onde o epitélio glandular é substituído por escamoso, é a região mais vulnerável à infeção persistente por HPV de alto risco. Os tipos 6 e 11 causam condilomas e lesões de baixo grau. O rastreio citológico e de HPV e a vacinação reduzem a incidência."
+  },
+  {
+   "id": "c13-q02",
+   "cap": 13,
+   "tema": "Útero",
+   "enunciado": "Mulher de 30 anos com dismenorreia intensa, dispareunia profunda e infertilidade. A laparoscopia mostra lesões castanhas no peritoneu e um quisto ovárico com conteúdo espesso escuro. Qual é o diagnóstico?",
+   "alternativas": [
+    "Adenomiose",
+    "Endometriose",
+    "Doença inflamatória pélvica",
+    "Teratoma quístico",
+    "Leiomioma subseroso"
+   ],
+   "correta": 1,
+   "explicacao": "Na endometriose há glândulas e estroma endometrial fora do útero, que sangram ciclicamente. No ovário formam endometriomas com sangue antigo (quistos cor de chocolate). Teorias: menstruação retrógrada, metaplasia celómica e disseminação vascular."
+  },
+  {
+   "id": "c13-q03",
+   "cap": 13,
+   "tema": "Útero",
+   "enunciado": "Mulher de 45 anos com menorragia e dismenorreia. O útero está aumentado de forma globular e uniforme e é mole à palpação. A ecografia não mostra nódulos. Qual é o diagnóstico mais provável?",
+   "alternativas": [
+    "Leiomiomas múltiplos",
+    "Adenomiose",
+    "Carcinoma do endométrio",
+    "Pólipo endometrial",
+    "Sarcoma uterino"
+   ],
+   "correta": 1,
+   "explicacao": "Na adenomiose, o endométrio penetra no miométrio, aumentando o útero de forma difusa. Os leiomiomas costumam deformar o contorno do útero com nódulos bem delimitados."
+  },
+  {
+   "id": "c13-q04",
+   "cap": 13,
+   "tema": "Útero",
+   "enunciado": "Mulher afrodescendente de 38 anos com menorragia e útero aumentado e irregular. Os nódulos são firmes, bem delimitados, com aspeto em turbilhão ao corte. Como se comportam estes tumores ao longo da vida reprodutiva?",
+   "alternativas": [
+    "Crescem com estrogénio, podem aumentar na gravidez e regridem na menopausa",
+    "Transformam-se em leiomiossarcoma com frequência",
+    "Crescem após a menopausa",
+    "Não dependem de hormonas",
+    "Metastizam para o pulmão"
+   ],
+   "correta": 0,
+   "explicacao": "Os leiomiomas são os tumores mais comuns da mulher e dependem de estrogénio. São mais frequentes em mulheres de ascendência africana. A transformação em leiomiossarcoma é muito rara; o sarcoma surge habitualmente de novo, em mulheres mais velhas."
+  },
+  {
+   "id": "c13-q05",
+   "cap": 13,
+   "tema": "Útero",
+   "enunciado": "Mulher de 58 anos, obesa, nulípara, com diabetes, tem hemorragia pós-menopáusica. A biópsia mostra adenocarcinoma endometrioide bem diferenciado. Qual é o principal fator patogénico?",
+   "alternativas": [
+    "Mutação de TP53 em endométrio atrófico",
+    "Exposição prolongada a estrogénios sem oposição de progesterona",
+    "Infeção por HPV",
+    "Mutação germinativa de BRCA1",
+    "Radioterapia pélvica prévia"
+   ],
+   "correta": 1,
+   "explicacao": "O carcinoma endometrioide (tipo 1) surge a partir de hiperplasia endometrial por excesso de estrogénio (obesidade, nuliparidade, menopausa tardia, síndrome dos ovários poliquísticos, tamoxifeno). O carcinoma seroso (tipo 2) é mais agressivo, surge em endométrio atrófico de mulheres mais idosas e associa-se a mutação de TP53."
+  },
+  {
+   "id": "c13-q06",
+   "cap": 13,
+   "tema": "Ovário",
+   "enunciado": "Mulher de 24 anos com ciclos irregulares, hirsutismo, acne e obesidade. A ecografia mostra ovários aumentados com muitos folículos periféricos. Qual alteração hormonal é típica?",
+   "alternativas": [
+    "FSH elevada e estrogénio baixo",
+    "Relação LH/FSH aumentada e excesso de androgénios",
+    "Prolactina muito elevada",
+    "Cortisol elevado",
+    "TSH elevada"
+   ],
+   "correta": 1,
+   "explicacao": "Na síndrome dos ovários poliquísticos, o LH elevado estimula as células da teca a produzir androgénios. A resistência à insulina agrava a produção. A anovulação crónica, com estrogénio sem progesterona, aumenta o risco de carcinoma do endométrio."
+  },
+  {
+   "id": "c13-q07",
+   "cap": 13,
+   "tema": "Ovário",
+   "enunciado": "Mulher de 25 anos com massa ovárica quística. No interior há cabelo, sebo e dentes. Que complicação endócrina rara pode este tumor causar?",
+   "alternativas": [
+    "Síndrome de Cushing",
+    "Hipertiroidismo por tecido tiroideu predominante",
+    "Hipercalcemia",
+    "Hiperaldosteronismo",
+    "Hipoglicemia"
+   ],
+   "correta": 1,
+   "explicacao": "O teratoma quístico maduro (quisto dermoide) é o tumor de células germinativas mais comum do ovário e contém tecidos das três camadas embrionárias. Quando é predominantemente tecido tiroideu (struma ovarii) pode causar hipertiroidismo. Também pode torcer o ovário."
+  },
+  {
+   "id": "c13-q08",
+   "cap": 13,
+   "tema": "Ovário",
+   "enunciado": "Mulher de 60 anos com hemorragia pós-menopáusica e hiperplasia endometrial. Tem massa ovárica sólida com estruturas semelhantes a folículos primitivos. A inibina sérica está elevada. Qual é o diagnóstico?",
+   "alternativas": [
+    "Tumor de células da granulosa",
+    "Disgerminoma",
+    "Fibroma",
+    "Cistadenocarcinoma seroso",
+    "Tumor de Brenner"
+   ],
+   "correta": 0,
+   "explicacao": "O tumor de células da granulosa produz estrogénio: em adultas causa hiperplasia ou carcinoma do endométrio; em crianças, puberdade precoce. Os corpos de Call-Exner e a inibina elevada são característicos."
+  },
+  {
+   "id": "c13-q09",
+   "cap": 13,
+   "tema": "Ovário",
+   "enunciado": "Mulher de 55 anos com massa ovárica sólida, ascite e derrame pleural direito. Após remoção do tumor, a ascite e o derrame desaparecem. Qual é o tumor?",
+   "alternativas": [
+    "Cistadenocarcinoma seroso",
+    "Fibroma",
+    "Teratoma imaturo",
+    "Tumor de Krukenberg",
+    "Tumor de células de Sertoli-Leydig"
+   ],
+   "correta": 1,
+   "explicacao": "A síndrome de Meigs associa um fibroma do ovário (tumor benigno do estroma) a ascite e derrame pleural, que resolvem com a cirurgia. Simula carcinoma avançado, por isso é importante reconhecê-la."
+  },
+  {
+   "id": "c13-q10",
+   "cap": 13,
+   "tema": "Gestação",
+   "enunciado": "Mulher de 28 anos com antecedentes de doença inflamatória pélvica por Chlamydia tem dor pélvica súbita, hemorragia vaginal e beta-hCG positiva sem saco gestacional intrauterino. Qual é o local mais provável da gravidez?",
+   "alternativas": [
+    "Ovário",
+    "Ampola da trompa",
+    "Cavidade abdominal",
+    "Colo do útero",
+    "Cicatriz de cesariana"
+   ],
+   "correta": 1,
+   "explicacao": "A gravidez ectópica ocorre quase sempre na trompa, sobretudo na ampola. A cicatrização após salpingite atrasa a passagem do embrião. A rotura causa hemorragia intra-abdominal e é uma emergência."
+  },
+  {
+   "id": "c13-q11",
+   "cap": 13,
+   "tema": "Gestação",
+   "enunciado": "Mulher de 20 anos com hemorragia no 1.º trimestre, útero maior que o esperado e beta-hCG muito elevada. A ecografia mostra aspeto em cacho de uvas sem embrião. O cariótipo é 46,XX de origem paterna. Qual é o diagnóstico e o risco principal?",
+   "alternativas": [
+    "Mola parcial; risco baixo de coriocarcinoma",
+    "Mola completa; risco aumentado de coriocarcinoma",
+    "Gravidez gemelar; pré-eclâmpsia",
+    "Aborto retido; CID",
+    "Coriocarcinoma; metástases cerebrais imediatas"
+   ],
+   "correta": 1,
+   "explicacao": "A mola completa resulta da fecundação de um óvulo sem material genético, com 46 cromossomas todos paternos. Não há tecido fetal e o trofoblasto prolifera muito. Tem maior risco de doença trofoblástica persistente e coriocarcinoma do que a mola parcial (triploide, com partes fetais)."
+  },
+  {
+   "id": "c13-q12",
+   "cap": 13,
+   "tema": "Gestação",
+   "enunciado": "Grávida de 34 semanas com pressão arterial de 165/110 mmHg, proteinúria, plaquetas de 80.000/µL e transaminases elevadas. Qual é a base fisiopatológica?",
+   "alternativas": [
+    "Infeção placentar ascendente",
+    "Remodelação deficiente das artérias espiraladas com isquemia placentar e disfunção endotelial materna",
+    "Hipertensão essencial preexistente",
+    "Défice de vitamina K",
+    "Embolia de líquido amniótico"
+   ],
+   "correta": 1,
+   "explicacao": "Na pré-eclâmpsia, o trofoblasto não remodela as artérias espiraladas. A placenta isquémica liberta fatores antiangiogénicos que lesam o endotélio materno. A síndrome HELLP (hemólise, enzimas hepáticas elevadas, plaquetas baixas) é uma forma grave. O sulfato de magnésio previne convulsões e o tratamento definitivo é o parto."
+  },
+  {
+   "id": "c14-q01",
+   "cap": 14,
+   "tema": "Testículo",
+   "enunciado": "Rapaz com testículo direito não descido operado aos 3 anos. Quais são os riscos que se mantêm na vida adulta?",
+   "alternativas": [
+    "Nenhum após orquidopexia",
+    "Risco aumentado de tumor de células germinativas e de infertilidade",
+    "Apenas risco de torção",
+    "Risco de carcinoma da próstata",
+    "Risco de hidrocelo bilateral"
+   ],
+   "correta": 1,
+   "explicacao": "A criptorquidia aumenta o risco de tumores de células germinativas, sobretudo seminoma, e reduz a fertilidade. A orquidopexia precoce melhora a fertilidade e facilita a vigilância, mas não elimina o risco tumoral, que também atinge o testículo contralateral."
+  },
+  {
+   "id": "c14-q02",
+   "cap": 14,
+   "tema": "Testículo",
+   "enunciado": "Adolescente de 14 anos acordou com dor súbita intensa no testículo esquerdo, náuseas e testículo elevado. O reflexo cremastérico está ausente. Qual é a conduta?",
+   "alternativas": [
+    "Antibiótico e reavaliação em 48 horas",
+    "Exploração cirúrgica urgente, idealmente nas primeiras 6 horas",
+    "Ecografia programada para a semana seguinte",
+    "Analgesia e suspensório escrotal",
+    "Punção aspirativa"
+   ],
+   "correta": 1,
+   "explicacao": "Na torção testicular, a rotação do cordão espermático interrompe primeiro o retorno venoso e depois o fluxo arterial, com enfarte hemorrágico. Associa-se a fixação deficiente do testículo (deformidade em badalo). A viabilidade cai muito após 6 horas."
+  },
+  {
+   "id": "c14-q03",
+   "cap": 14,
+   "tema": "Testículo",
+   "enunciado": "Homem de 30 anos com massa testicular indolor e homogénea. A histologia mostra células grandes com citoplasma claro e núcleo central, em lóbulos separados por septos com linfócitos. AFP normal. Qual é o diagnóstico e o prognóstico?",
+   "alternativas": [
+    "Seminoma; muito sensível à radioterapia e bom prognóstico",
+    "Carcinoma embrionário; mau prognóstico",
+    "Coriocarcinoma; metástases precoces",
+    "Tumor do saco vitelino; AFP muito elevada",
+    "Linfoma; doença sistémica"
+   ],
+   "correta": 0,
+   "explicacao": "O seminoma é o tumor de células germinativas mais comum do testículo. Não produz AFP (uma AFP elevada indica componente não seminomatoso). Pode haver hCG ligeiramente elevada por células sinciciotrofoblásticas. Responde muito bem à radioterapia e à quimioterapia."
+  },
+  {
+   "id": "c14-q04",
+   "cap": 14,
+   "tema": "Testículo",
+   "enunciado": "Rapaz de 2 anos com massa testicular. A AFP sérica está muito elevada e a histologia mostra estruturas semelhantes a glomérulos primitivos. Qual é o diagnóstico?",
+   "alternativas": [
+    "Seminoma",
+    "Tumor do saco vitelino",
+    "Teratoma maduro",
+    "Tumor de células de Leydig",
+    "Rabdomiossarcoma paratesticular"
+   ],
+   "correta": 1,
+   "explicacao": "O tumor do saco vitelino é o tumor testicular mais comum em crianças pequenas. Produz AFP e mostra corpos de Schiller-Duval, estruturas semelhantes a glomérulos."
+  },
+  {
+   "id": "c14-q05",
+   "cap": 14,
+   "tema": "Testículo",
+   "enunciado": "Homem de 25 anos com massa testicular pequena, ginecomastia e sintomas de hipertiroidismo. A hCG sérica está muito elevada e há nódulos pulmonares hemorrágicos. Qual é o diagnóstico?",
+   "alternativas": [
+    "Seminoma",
+    "Coriocarcinoma",
+    "Tumor do saco vitelino",
+    "Tumor de células de Sertoli",
+    "Teratoma maduro"
+   ],
+   "correta": 1,
+   "explicacao": "O coriocarcinoma é formado por citotrofoblasto e sinciciotrofoblasto, produz grandes quantidades de hCG e dissemina-se cedo por via hematogénica. A hCG partilha uma subunidade com LH, FSH e TSH, o que explica ginecomastia e hipertiroidismo."
+  },
+  {
+   "id": "c14-q06",
+   "cap": 14,
+   "tema": "Testículo",
+   "enunciado": "Rapaz de 8 anos com puberdade precoce e massa testicular. A histologia mostra células com citoplasma eosinofílico e cristais em forma de bastonete. Qual é o diagnóstico?",
+   "alternativas": [
+    "Tumor de células de Leydig",
+    "Seminoma espermatocítico",
+    "Coriocarcinoma",
+    "Linfoma",
+    "Tumor adenomatoide"
+   ],
+   "correta": 0,
+   "explicacao": "O tumor de células de Leydig produz androgénios (puberdade precoce em crianças) ou estrogénios (ginecomastia em adultos). Os cristais de Reinke são característicos. A maioria é benigna."
+  },
+  {
+   "id": "c14-q07",
+   "cap": 14,
+   "tema": "Próstata",
+   "enunciado": "Homem de 68 anos com jato urinário fraco, noctúria e hesitação. O toque retal mostra próstata aumentada, lisa e elástica. Em que zona surge a lesão e que hormona a promove?",
+   "alternativas": [
+    "Zona periférica; testosterona",
+    "Zona de transição (periuretral); di-hidrotestosterona",
+    "Zona central; estrogénio",
+    "Estroma fibromuscular anterior; prolactina",
+    "Zona periférica; di-hidrotestosterona"
+   ],
+   "correta": 1,
+   "explicacao": "A hiperplasia benigna da próstata surge na zona de transição, à volta da uretra, por isso causa sintomas obstrutivos cedo. A di-hidrotestosterona (produzida pela 5-alfa-redutase) estimula o crescimento. Trata-se com bloqueadores alfa-1 (relaxam o músculo liso) e inibidores da 5-alfa-redutase (reduzem o volume)."
+  },
+  {
+   "id": "c14-q08",
+   "cap": 14,
+   "tema": "Próstata",
+   "enunciado": "Homem de 72 anos com dor lombar e PSA de 85 ng/mL. A cintigrafia óssea mostra múltiplas lesões nas vértebras. Que tipo de lesão óssea é característico desta neoplasia?",
+   "alternativas": [
+    "Lesões líticas puras",
+    "Lesões blásticas (osteoblásticas)",
+    "Lesões em saca-bocados sem reação",
+    "Fraturas patológicas sem lesão visível",
+    "Osteoporose difusa"
+   ],
+   "correta": 1,
+   "explicacao": "O adenocarcinoma da próstata surge sobretudo na zona periférica posterior (palpável no toque retal) e metastiza para o osso, especialmente a coluna lombar, com lesões osteoblásticas e fosfatase alcalina elevada. O grau é dado pela classificação de Gleason."
+  },
+  {
+   "id": "c14-q09",
+   "cap": 14,
+   "tema": "Pénis",
+   "enunciado": "Homem de 65 anos, não circuncidado, com lesão ulcerada da glande. Qual é o tipo histológico mais provável e o principal agente associado?",
+   "alternativas": [
+    "Adenocarcinoma; Chlamydia",
+    "Carcinoma espinocelular; HPV de alto risco",
+    "Melanoma; radiação ultravioleta",
+    "Sarcoma de Kaposi; HHV-8",
+    "Carcinoma basocelular; arsénio"
+   ],
+   "correta": 1,
+   "explicacao": "O carcinoma do pénis é geralmente espinocelular. Fatores de risco: HPV de alto risco, falta de circuncisão, fimose, má higiene e tabaco. A circuncisão neonatal reduz o risco."
+  },
+  {
+   "id": "c14-q10",
+   "cap": 14,
+   "tema": "Testículo e epidídimo",
+   "enunciado": "Homem de 24 anos com dor testicular progressiva, febre e disúria. A dor alivia ao elevar o testículo. Quais são os agentes mais prováveis?",
+   "alternativas": [
+    "E. coli e Pseudomonas",
+    "Chlamydia trachomatis e Neisseria gonorrhoeae",
+    "Vírus da parotidite",
+    "Mycobacterium tuberculosis",
+    "Treponema pallidum"
+   ],
+   "correta": 1,
+   "explicacao": "Na epididimite em homens jovens sexualmente ativos predominam Chlamydia e gonococo. Acima dos 35 anos, ou com patologia urinária, predominam bactérias entéricas como E. coli. A parotidite causa orquite, não epididimite isolada."
+  },
+  {
+   "id": "c14-q11",
+   "cap": 14,
+   "tema": "Testículo",
+   "enunciado": "Homem de 70 anos com massa testicular bilateral. Qual é o tumor testicular mais comum nesta idade?",
+   "alternativas": [
+    "Seminoma clássico",
+    "Linfoma difuso de grandes células B",
+    "Tumor do saco vitelino",
+    "Coriocarcinoma",
+    "Teratoma maduro"
+   ],
+   "correta": 1,
+   "explicacao": "Os tumores de células germinativas predominam entre os 15 e os 40 anos. Depois dos 60, o tumor testicular mais comum é o linfoma, geralmente difuso de grandes células B, que pode ser bilateral."
+  },
+  {
+   "id": "c15-q01",
+   "cap": 15,
+   "tema": "Hipófise",
+   "enunciado": "Mulher de 28 anos com amenorreia, galactorreia e cefaleias. A RM mostra adenoma hipofisário de 8 mm. Qual é o tratamento de primeira linha?",
+   "alternativas": [
+    "Cirurgia transesfenoidal imediata",
+    "Agonista da dopamina, como a cabergolina",
+    "Radioterapia",
+    "Octreótido",
+    "Corticoides"
+   ],
+   "correta": 1,
+   "explicacao": "O prolactinoma é o adenoma hipofisário funcionante mais comum. A dopamina inibe a prolactina, por isso os agonistas dopaminérgicos reduzem a secreção e o tamanho do tumor. A prolactina alta inibe a GnRH e causa amenorreia e infertilidade. Um tumor grande pode comprimir o quiasma (hemianopsia bitemporal)."
+  },
+  {
+   "id": "c15-q02",
+   "cap": 15,
+   "tema": "Hipófise",
+   "enunciado": "Mulher teve hemorragia grave no parto. Nas semanas seguintes não consegue amamentar, sente cansaço e intolerância ao frio e não retoma a menstruação. Qual é o mecanismo?",
+   "alternativas": [
+    "Tiroidite pós-parto",
+    "Necrose isquémica da hipófise anterior aumentada na gravidez",
+    "Hipofisite autoimune",
+    "Adenoma hipofisário",
+    "Lesão do hipotálamo por eclâmpsia"
+   ],
+   "correta": 1,
+   "explicacao": "Na síndrome de Sheehan, a hipófise anterior, que aumenta na gravidez sem aumento proporcional do aporte sanguíneo, enfarta perante hipotensão grave. Surge hipopituitarismo; a falha da lactação é muitas vezes o primeiro sinal."
+  },
+  {
+   "id": "c15-q03",
+   "cap": 15,
+   "tema": "Hipófise",
+   "enunciado": "Doente com perturbação bipolar tratado com lítio tem poliúria com urina diluída. A osmolalidade urinária não aumenta após desmopressina. Qual é o diagnóstico?",
+   "alternativas": [
+    "Diabetes insípida central",
+    "Diabetes insípida nefrogénica",
+    "Polidipsia primária",
+    "Síndrome de secreção inapropriada de ADH",
+    "Diabetes mellitus"
+   ],
+   "correta": 1,
+   "explicacao": "Na diabetes insípida nefrogénica, o rim não responde à ADH; o lítio é uma causa adquirida frequente. Na forma central falta ADH e a urina concentra após desmopressina. A polidipsia primária concentra a urina na prova de restrição hídrica."
+  },
+  {
+   "id": "c15-q04",
+   "cap": 15,
+   "tema": "Tiroide",
+   "enunciado": "Mulher de 30 anos com palpitações, perda de peso, bócio difuso, exoftalmia e espessamento da pele na face anterior das pernas. Qual é o mecanismo?",
+   "alternativas": [
+    "Anticorpos que estimulam o recetor da TSH",
+    "Destruição linfocitária da tiroide",
+    "Nódulo autónomo hiperfuncionante",
+    "Tiroidite granulomatosa pós-viral",
+    "Adenoma hipofisário produtor de TSH"
+   ],
+   "correta": 0,
+   "explicacao": "Na doença de Graves, imunoglobulinas estimulam o recetor da TSH, aumentando a produção hormonal. A ativação de fibroblastos retro-orbitários e da pele explica a oftalmopatia e o mixedema pré-tibial. A TSH sérica está suprimida."
+  },
+  {
+   "id": "c15-q05",
+   "cap": 15,
+   "tema": "Tiroide",
+   "enunciado": "Mulher de 45 anos com cansaço, aumento de peso e bócio indolor. Anticorpos anti-peroxidase muito elevados. A histologia mostra infiltrado linfocitário com centros germinativos e células epiteliais eosinofílicas. Que neoplasia tem risco aumentado?",
+   "alternativas": [
+    "Carcinoma medular",
+    "Linfoma B da zona marginal (tipo MALT) da tiroide",
+    "Carcinoma anaplásico",
+    "Paraganglioma",
+    "Carcinoma folicular"
+   ],
+   "correta": 1,
+   "explicacao": "Na tiroidite de Hashimoto, a destruição autoimune leva a hipotiroidismo. As células de Hürthle são células foliculares com muitas mitocôndrias. O infiltrado linfoide crónico aumenta o risco de linfoma da tiroide, que se manifesta por crescimento rápido da glândula."
+  },
+  {
+   "id": "c15-q06",
+   "cap": 15,
+   "tema": "Tiroide",
+   "enunciado": "Mulher de 35 anos com dor cervical anterior, febre e sintomas de hipertiroidismo, 2 semanas após infeção respiratória. VS elevada e captação de iodo radioativo baixa. Qual é o diagnóstico?",
+   "alternativas": [
+    "Doença de Graves",
+    "Tiroidite subaguda granulomatosa (de De Quervain)",
+    "Tiroidite de Hashimoto",
+    "Bócio multinodular tóxico",
+    "Carcinoma anaplásico"
+   ],
+   "correta": 1,
+   "explicacao": "Na tiroidite subaguda, a inflamação granulomatosa pós-viral destrói folículos e liberta hormona pré-formada (hipertiroidismo transitório com captação baixa). A dor na tiroide e a VS elevada distinguem-na das outras tiroidites. É autolimitada."
+  },
+  {
+   "id": "c15-q07",
+   "cap": 15,
+   "tema": "Tiroide",
+   "enunciado": "Mulher de 35 anos com nódulo tiroideu e adenopatia cervical. A citologia mostra núcleos claros, com sulcos e pseudo-inclusões, e calcificações concêntricas. Qual é o diagnóstico?",
+   "alternativas": [
+    "Carcinoma folicular",
+    "Carcinoma papilar",
+    "Carcinoma medular",
+    "Carcinoma anaplásico",
+    "Adenoma folicular"
+   ],
+   "correta": 1,
+   "explicacao": "O carcinoma papilar é o cancro da tiroide mais comum e tem excelente prognóstico. O diagnóstico baseia-se nas características nucleares. A exposição a radiação na infância é fator de risco. Dissemina-se por via linfática, ao contrário do folicular, que é hematogénico."
+  },
+  {
+   "id": "c15-q08",
+   "cap": 15,
+   "tema": "Tiroide",
+   "enunciado": "Homem de 30 anos com nódulo tiroideu, calcitonina sérica elevada e hipertensão paroxística. O pai teve o mesmo tumor. Qual gene deve ser estudado?",
+   "alternativas": [
+    "RET",
+    "BRAF",
+    "RAS",
+    "PAX8-PPARG",
+    "TP53"
+   ],
+   "correta": 0,
+   "explicacao": "O carcinoma medular nasce das células C, produz calcitonina e o estroma tem depósitos de amiloide. Nas síndromes MEN 2A e 2B, mutações germinativas de RET associam-se a feocromocitoma. Faz-se tiroidectomia profilática em portadores."
+  },
+  {
+   "id": "c15-q09",
+   "cap": 15,
+   "tema": "Paratiroides",
+   "enunciado": "Mulher de 55 anos com cálculos renais, dor óssea e obstipação. Cálcio sérico elevado, fosfato baixo e PTH elevada. Qual é a causa mais provável?",
+   "alternativas": [
+    "Adenoma de uma paratiroide",
+    "Hiperplasia das quatro glândulas por doença renal crónica",
+    "Hipercalcemia humoral maligna",
+    "Intoxicação por vitamina D",
+    "Sarcoidose"
+   ],
+   "correta": 0,
+   "explicacao": "O hiperparatiroidismo primário deve-se sobretudo a adenoma solitário. A PTH aumenta a reabsorção óssea e renal de cálcio e a perda de fosfato. Na doença óssea grave surgem quistos com hemorragia (osteíte fibrosa quística). Na doença renal crónica o hiperparatiroidismo é secundário, com cálcio baixo ou normal."
+  },
+  {
+   "id": "c15-q10",
+   "cap": 15,
+   "tema": "Suprarrenal",
+   "enunciado": "Mulher com obesidade central, estrias violáceas e hipertensão. Cortisol elevado e ACTH elevada. Com dexametasona em dose alta, o cortisol desce. Qual é a causa?",
+   "alternativas": [
+    "Adenoma da suprarrenal",
+    "Adenoma hipofisário produtor de ACTH (doença de Cushing)",
+    "Carcinoma de pequenas células do pulmão com ACTH ectópica",
+    "Uso exógeno de corticoides",
+    "Hiperplasia macronodular da suprarrenal"
+   ],
+   "correta": 1,
+   "explicacao": "O adenoma hipofisário mantém alguma resposta ao retrocontrolo e é suprimido por doses altas de dexametasona. A produção ectópica de ACTH não suprime. Num tumor da suprarrenal ou com corticoides exógenos, a ACTH está baixa."
+  },
+  {
+   "id": "c15-q11",
+   "cap": 15,
+   "tema": "Suprarrenal",
+   "enunciado": "Homem com cansaço, perda de peso, hipotensão, pele escurecida, hiponatremia e hipercalemia. Qual é a causa mais comum em países desenvolvidos?",
+   "alternativas": [
+    "Tuberculose da suprarrenal",
+    "Adrenalite autoimune",
+    "Metástases bilaterais",
+    "Hemorragia suprarrenal por meningococo",
+    "Adenoma hipofisário"
+   ],
+   "correta": 1,
+   "explicacao": "Na insuficiência suprarrenal primária (doença de Addison), faltam cortisol e aldosterona. A ACTH elevada, que partilha origem com a hormona estimulante dos melanócitos, escurece a pele. A falta de aldosterona causa hiponatremia e hipercalemia. Na forma aguda por meningococo (Waterhouse-Friderichsen) há hemorragia bilateral."
+  },
+  {
+   "id": "c15-q12",
+   "cap": 15,
+   "tema": "Suprarrenal",
+   "enunciado": "Homem com crises de cefaleia, sudorese e palpitações e hipertensão grave. As metanefrinas plasmáticas estão elevadas e há massa na suprarrenal. Qual deve ser o primeiro fármaco antes da cirurgia?",
+   "alternativas": [
+    "Bloqueador beta",
+    "Bloqueador alfa, como a fenoxibenzamina",
+    "Diurético tiazídico",
+    "Inibidor da ECA",
+    "Espironolactona"
+   ],
+   "correta": 1,
+   "explicacao": "O feocromocitoma produz catecolaminas. Iniciar bloqueio beta isolado deixa a estimulação alfa sem oposição e pode causar crise hipertensiva grave. Faz-se primeiro bloqueio alfa e só depois beta, se necessário."
+  },
+  {
+   "id": "c16-q01",
+   "cap": 16,
+   "tema": "Lesões benignas",
+   "enunciado": "Mulher de 22 anos com nódulo mamário de 2 cm, firme, bem delimitado e muito móvel, que aumenta de tamanho antes da menstruação. Qual é o diagnóstico mais provável?",
+   "alternativas": [
+    "Fibroadenoma",
+    "Tumor filoide",
+    "Carcinoma ductal invasivo",
+    "Papiloma intraductal",
+    "Necrose gorda"
+   ],
+   "correta": 0,
+   "explicacao": "O fibroadenoma é o tumor benigno mais comum da mama em mulheres jovens. Tem componente epitelial e estromal sensíveis ao estrogénio, por isso pode aumentar na gravidez e regredir na menopausa. Não aumenta de forma significativa o risco de carcinoma."
+  },
+  {
+   "id": "c16-q02",
+   "cap": 16,
+   "tema": "Lesões fibroepiteliais",
+   "enunciado": "Mulher de 55 anos com massa mamária grande de crescimento rápido. A histologia mostra estroma muito celular que forma projeções em forma de folha. Qual é o diagnóstico?",
+   "alternativas": [
+    "Fibroadenoma",
+    "Tumor filoide",
+    "Carcinoma lobular",
+    "Doença fibroquística",
+    "Mastite"
+   ],
+   "correta": 1,
+   "explicacao": "O tumor filoide também tem componente epitelial e estromal, mas com estroma mais celular e padrão em folha. Surge em mulheres mais velhas do que o fibroadenoma e pode ser benigno, intermédio ou maligno. Pode recidivar se a excisão for incompleta."
+  },
+  {
+   "id": "c16-q03",
+   "cap": 16,
+   "tema": "Lesões benignas",
+   "enunciado": "Mulher de 40 anos com secreção mamilar sanguinolenta unilateral, sem massa palpável. A ecografia mostra lesão pequena num ducto retroareolar. Qual é o diagnóstico mais provável?",
+   "alternativas": [
+    "Carcinoma ductal in situ",
+    "Papiloma intraductal",
+    "Ectasia ductal",
+    "Galactocelo",
+    "Abcesso subareolar"
+   ],
+   "correta": 1,
+   "explicacao": "O papiloma intraductal é uma proliferação papilar benigna num ducto grande perto do mamilo e é a causa mais comum de secreção sanguinolenta. O carcinoma papilar deve ser excluído, sobretudo em mulheres mais idosas."
+  },
+  {
+   "id": "c16-q04",
+   "cap": 16,
+   "tema": "Lesões benignas",
+   "enunciado": "Numa biópsia de alterações fibroquísticas, qual achado aumenta de forma mais importante o risco de carcinoma futuro?",
+   "alternativas": [
+    "Quistos",
+    "Fibrose",
+    "Metaplasia apócrina",
+    "Hiperplasia atípica ductal ou lobular",
+    "Adenose esclerosante"
+   ],
+   "correta": 3,
+   "explicacao": "Quistos, fibrose e metaplasia apócrina não aumentam o risco. A hiperplasia ductal sem atipia e a adenose esclerosante aumentam-no ligeiramente. A hiperplasia atípica aumenta-o de forma moderada, em ambas as mamas."
+  },
+  {
+   "id": "c16-q05",
+   "cap": 16,
+   "tema": "Carcinoma",
+   "enunciado": "Mulher de 52 anos com microcalcificações agrupadas na mamografia de rastreio, sem massa palpável. A biópsia mostra células malignas a encher os ductos, com necrose central, sem invasão da membrana basal. Qual é o diagnóstico?",
+   "alternativas": [
+    "Carcinoma ductal invasivo",
+    "Carcinoma ductal in situ do tipo comedo",
+    "Carcinoma lobular in situ",
+    "Hiperplasia ductal típica",
+    "Necrose gorda"
+   ],
+   "correta": 1,
+   "explicacao": "O carcinoma ductal in situ não ultrapassa a membrana basal e muitas vezes é detetado por calcificações da necrose central. O subtipo comedo tem alto grau. Quando se estende à pele do mamilo, chama-se doença de Paget do mamilo."
+  },
+  {
+   "id": "c16-q06",
+   "cap": 16,
+   "tema": "Carcinoma",
+   "enunciado": "Carcinoma invasivo da mama com células pequenas que infiltram o estroma em filas únicas e são negativas para E-caderina. Qual é o tipo histológico e uma característica clínica?",
+   "alternativas": [
+    "Carcinoma ductal; geralmente unifocal",
+    "Carcinoma lobular; tende a ser multicêntrico e bilateral",
+    "Carcinoma medular; associado a BRCA1",
+    "Carcinoma mucinoso; bom prognóstico em idosas",
+    "Carcinoma tubular; prognóstico excelente"
+   ],
+   "correta": 1,
+   "explicacao": "A perda da E-caderina faz com que as células do carcinoma lobular não se agreguem e infiltrem em filas. Muitas vezes é multicêntrico e bilateral e pode metastizar para locais pouco habituais, como peritoneu e tubo digestivo."
+  },
+  {
+   "id": "c16-q07",
+   "cap": 16,
+   "tema": "Carcinoma",
+   "enunciado": "Mulher de 48 anos com mama vermelha, quente, edemaciada, com pele em casca de laranja, sem febre e sem resposta a antibiótico. Qual é o mecanismo?",
+   "alternativas": [
+    "Mastite aguda por S. aureus",
+    "Invasão dos linfáticos da derme por carcinoma",
+    "Abcesso subareolar",
+    "Necrose gorda",
+    "Ectasia ductal"
+   ],
+   "correta": 1,
+   "explicacao": "No carcinoma inflamatório, êmbolos tumorais bloqueiam os linfáticos da derme e causam edema e eritema. É uma forma agressiva com mau prognóstico. Deve ser suspeitado em qualquer mastite que não responde a antibiótico, sobretudo fora da amamentação."
+  },
+  {
+   "id": "c16-q08",
+   "cap": 16,
+   "tema": "Carcinoma",
+   "enunciado": "Mulher de 35 anos com carcinoma da mama negativo para recetores de estrogénio, progesterona e HER2. A mãe teve carcinoma do ovário. Qual mutação germinativa é mais provável?",
+   "alternativas": [
+    "BRCA1",
+    "BRCA2",
+    "TP53",
+    "PTEN",
+    "CDH1"
+   ],
+   "correta": 0,
+   "explicacao": "Os carcinomas associados a BRCA1 são frequentemente triplo-negativos e de alto grau, em mulheres jovens, e o risco de carcinoma do ovário é alto. BRCA2 associa-se também a carcinoma da mama no homem. Ambos codificam proteínas de reparação do ADN."
+  },
+  {
+   "id": "c16-q09",
+   "cap": 16,
+   "tema": "Carcinoma",
+   "enunciado": "Carcinoma da mama com amplificação de HER2 (ERBB2). Qual é o significado clínico?",
+   "alternativas": [
+    "Bom prognóstico e resposta a tamoxifeno",
+    "Pior prognóstico sem tratamento, mas resposta a terapêutica anti-HER2 como o trastuzumab",
+    "Indica origem lobular",
+    "Sem impacto no tratamento",
+    "Contraindica a quimioterapia"
+   ],
+   "correta": 1,
+   "explicacao": "HER2 é um recetor de fator de crescimento com atividade de tirosina cinase. A amplificação associa-se a tumor mais agressivo, mas a terapêutica dirigida mudou muito o prognóstico. Os recetores hormonais positivos permitem tratamento endócrino."
+  },
+  {
+   "id": "c16-q10",
+   "cap": 16,
+   "tema": "Lesões benignas",
+   "enunciado": "Mulher de 50 anos com massa mamária endurecida e calcificações, semanas após traumatismo da mama num acidente de carro. Qual é o diagnóstico mais provável?",
+   "alternativas": [
+    "Necrose gorda",
+    "Carcinoma ductal invasivo",
+    "Fibroadenoma",
+    "Tumor filoide",
+    "Papiloma"
+   ],
+   "correta": 0,
+   "explicacao": "A necrose gorda segue-se muitas vezes a traumatismo ou cirurgia. Gera massa, retração e calcificações que podem simular carcinoma. A biópsia mostra adipócitos necróticos, macrófagos com lípidos e células gigantes."
+  },
+  {
+   "id": "c16-q11",
+   "cap": 16,
+   "tema": "Mama masculina",
+   "enunciado": "Homem de 55 anos com cirrose alcoólica apresenta aumento bilateral e doloroso do tecido mamário. Qual é o mecanismo?",
+   "alternativas": [
+    "Carcinoma da mama masculina",
+    "Excesso de estrogénio por menor degradação hepática",
+    "Adenoma hipofisário produtor de prolactina",
+    "Infeção",
+    "Deficiência de vitamina A"
+   ],
+   "correta": 1,
+   "explicacao": "A ginecomastia resulta de desequilíbrio entre estrogénio e androgénio. Na cirrose, o fígado metaboliza menos estrogénio. Outras causas: puberdade, síndrome de Klinefelter, fármacos (espironolactona, cimetidina) e tumores testiculares produtores de hormonas."
+  },
+  {
+   "id": "c17-q01",
+   "cap": 17,
+   "tema": "Hemorragias intracranianas",
+   "enunciado": "Jovem leva uma pancada na têmpora, perde a consciência brevemente, recupera e fala normalmente. Duas horas depois fica sonolento, com midríase do mesmo lado. A TC mostra coleção hiperdensa biconvexa que não atravessa as suturas. Qual vaso sangrou?",
+   "alternativas": [
+    "Veias ponte",
+    "Artéria meníngea média",
+    "Artéria comunicante anterior",
+    "Artérias lenticuloestriadas",
+    "Seio sagital superior"
+   ],
+   "correta": 1,
+   "explicacao": "O hematoma epidural resulta geralmente de fratura do osso temporal com lesão da artéria meníngea média. O sangue arterial descola a dura do crânio e não passa as suturas (forma biconvexa). O intervalo lúcido é típico. Exige cirurgia urgente pelo risco de herniação."
+  },
+  {
+   "id": "c17-q02",
+   "cap": 17,
+   "tema": "Hemorragias intracranianas",
+   "enunciado": "Homem de 80 anos com consumo excessivo de álcool tem confusão progressiva ao longo de semanas após uma queda menor. A TC mostra coleção em crescente que atravessa as suturas. Qual é a origem?",
+   "alternativas": [
+    "Artéria meníngea média",
+    "Veias ponte entre o córtex e os seios durais",
+    "Aneurisma sacular",
+    "Malformação arteriovenosa",
+    "Microaneurismas de Charcot-Bouchard"
+   ],
+   "correta": 1,
+   "explicacao": "No hematoma subdural, as veias ponte rompem-se, sobretudo quando o cérebro atrofiado se afasta da dura (idosos, alcoolismo). O sangramento venoso é lento e a coleção espalha-se sob a dura, atravessando as suturas."
+  },
+  {
+   "id": "c17-q03",
+   "cap": 17,
+   "tema": "Hemorragias intracranianas",
+   "enunciado": "Mulher de 45 anos com cefaleia súbita descrita como a pior da vida e rigidez da nuca. TC inicial normal e punção lombar com xantocromia. Qual é a causa mais provável?",
+   "alternativas": [
+    "Rotura de aneurisma sacular do polígono de Willis",
+    "Hematoma epidural",
+    "Enfarte lacunar",
+    "Meningite bacteriana",
+    "Trombose venosa cerebral"
+   ],
+   "correta": 0,
+   "explicacao": "A hemorragia subaracnoídea não traumática deve-se sobretudo à rotura de aneurisma sacular, muitas vezes na artéria comunicante anterior. A xantocromia (cor amarelada pela bilirrubina) distingue-a de punção traumática. Fatores de risco: hipertensão, tabaco e doença renal poliquística autossómica dominante."
+  },
+  {
+   "id": "c17-q04",
+   "cap": 17,
+   "tema": "Hemorragias intracranianas",
+   "enunciado": "Homem de 65 anos com hipertensão mal controlada tem hemiparesia súbita. A TC mostra hemorragia nos gânglios da base. Qual é o mecanismo?",
+   "alternativas": [
+    "Rotura de aneurisma sacular",
+    "Rotura de microaneurismas de Charcot-Bouchard em pequenas artérias penetrantes",
+    "Angiopatia amiloide",
+    "Embolia de origem cardíaca",
+    "Trombose venosa"
+   ],
+   "correta": 1,
+   "explicacao": "A hipertensão crónica lesa as pequenas artérias penetrantes (lenticuloestriadas), que formam microaneurismas. A hemorragia surge nos gânglios da base, tálamo, ponte e cerebelo. A angiopatia amiloide causa hemorragias lobares em idosos."
+  },
+  {
+   "id": "c17-q05",
+   "cap": 17,
+   "tema": "Doenças desmielinizantes",
+   "enunciado": "Mulher de 28 anos com perda de visão dolorosa num olho, que recuperou, e, meses depois, parestesias numa perna. A RM mostra lesões periventriculares e o LCR tem bandas oligoclonais. Qual é o diagnóstico?",
+   "alternativas": [
+    "Esclerose múltipla",
+    "Esclerose lateral amiotrófica",
+    "Leucoencefalopatia multifocal progressiva",
+    "Neuromielite ótica isolada",
+    "Encefalomielite aguda disseminada"
+   ],
+   "correta": 0,
+   "explicacao": "Na esclerose múltipla, uma resposta autoimune contra a mielina do sistema nervoso central causa lesões em locais e tempos diferentes. Afeta sobretudo mulheres jovens. As bandas oligoclonais refletem produção intratecal de IgG."
+  },
+  {
+   "id": "c17-q06",
+   "cap": 17,
+   "tema": "Doenças degenerativas",
+   "enunciado": "Homem de 55 anos com fraqueza progressiva, atrofia e fasciculações nas mãos, reflexos vivos e sinal de Babinski. A sensibilidade é normal. Qual é o diagnóstico?",
+   "alternativas": [
+    "Esclerose múltipla",
+    "Esclerose lateral amiotrófica",
+    "Siringomielia",
+    "Degenerescência combinada subaguda",
+    "Miastenia gravis"
+   ],
+   "correta": 1,
+   "explicacao": "Na esclerose lateral amiotrófica há degeneração dos neurónios motores superiores (espasticidade, hiperreflexia) e inferiores (atrofia, fasciculações), sem alterações sensitivas. Algumas formas familiares envolvem SOD1. O riluzol prolonga modestamente a sobrevida."
+  },
+  {
+   "id": "c17-q07",
+   "cap": 17,
+   "tema": "Demências",
+   "enunciado": "Na doença de Alzheimer, que alteração genética aumenta o risco nas pessoas com síndrome de Down e qual é a lesão extracelular característica?",
+   "alternativas": [
+    "Trissomia 21 com cópia extra do gene da proteína precursora do amiloide; placas de beta-amiloide",
+    "Mutação de tau; tranças neurofibrilhares extracelulares",
+    "Expansão CAG; corpos de inclusão",
+    "Mutação da alfa-sinucleína; corpos de Lewy",
+    "Mutação de presenilina; placas de proteína priónica"
+   ],
+   "correta": 0,
+   "explicacao": "O gene da proteína precursora do amiloide está no cromossoma 21; a trissomia aumenta a produção de beta-amiloide, que forma placas extracelulares. As tranças neurofibrilhares, de tau hiperfosforilada, são intracelulares. O alelo ApoE4 aumenta o risco da forma tardia."
+  },
+  {
+   "id": "c17-q08",
+   "cap": 17,
+   "tema": "Doenças degenerativas",
+   "enunciado": "Homem de 68 anos com tremor de repouso, rigidez em roda dentada e lentidão de movimentos. Que achado histológico é esperado?",
+   "alternativas": [
+    "Placas de beta-amiloide no hipocampo",
+    "Perda de neurónios dopaminérgicos da substância negra com inclusões de alfa-sinucleína",
+    "Atrofia do núcleo caudado",
+    "Inclusões de tau nos lobos frontais",
+    "Desmielinização periventricular"
+   ],
+   "correta": 1,
+   "explicacao": "Na doença de Parkinson degeneram os neurónios dopaminérgicos da substância negra que projetam para o estriado. Os corpos de Lewy são inclusões de alfa-sinucleína. A substância negra fica pálida na macroscopia."
+  },
+  {
+   "id": "c17-q09",
+   "cap": 17,
+   "tema": "Doenças degenerativas",
+   "enunciado": "Homem de 40 anos com movimentos involuntários coreicos, alterações de personalidade e declínio cognitivo. O pai teve doença semelhante aos 50 anos. A RM mostra atrofia do caudado. Qual é a alteração genética?",
+   "alternativas": [
+    "Expansão de repetições CAG no gene da huntingtina, com antecipação",
+    "Mutação do gene da APP",
+    "Mutação de SOD1",
+    "Expansão GAA no gene da frataxina",
+    "Trissomia 21"
+   ],
+   "correta": 0,
+   "explicacao": "A doença de Huntington é autossómica dominante, causada por expansão CAG no cromossoma 4. A expansão tende a aumentar quando transmitida pelo pai, antecipando a idade de início. A perda de neurónios GABAérgicos do caudado causa coreia."
+  },
+  {
+   "id": "c17-q10",
+   "cap": 17,
+   "tema": "Tumores do SNC",
+   "enunciado": "Homem de 60 anos com cefaleias e alterações de comportamento. A RM mostra tumor que atravessa o corpo caloso, com necrose central e captação em anel. A histologia mostra necrose rodeada de células em paliçada e proliferação vascular. Qual é o diagnóstico?",
+   "alternativas": [
+    "Meningioma",
+    "Glioblastoma",
+    "Oligodendroglioma",
+    "Metástase de carcinoma",
+    "Linfoma primário do SNC"
+   ],
+   "correta": 1,
+   "explicacao": "O glioblastoma é o tumor primário maligno do cérebro mais comum em adultos. A necrose com pseudopaliçada e a proliferação microvascular definem o alto grau. Quando atravessa o corpo caloso, assume o aspeto em asa de borboleta. Prognóstico muito reservado."
+  },
+  {
+   "id": "c17-q11",
+   "cap": 17,
+   "tema": "Tumores do SNC",
+   "enunciado": "Mulher de 50 anos com convulsão. A RM mostra massa extra-axial ligada à dura, com captação homogénea e cauda dural. A histologia mostra células em espiral e calcificações concêntricas. Qual é o diagnóstico?",
+   "alternativas": [
+    "Meningioma",
+    "Schwannoma",
+    "Glioblastoma",
+    "Ependimoma",
+    "Hemangioblastoma"
+   ],
+   "correta": 0,
+   "explicacao": "O meningioma nasce das células aracnoideias, é mais comum em mulheres e geralmente benigno. Comprime o cérebro em vez de o infiltrar. As espirais celulares e os corpos psamoma são característicos."
+  },
+  {
+   "id": "c17-q12",
+   "cap": 17,
+   "tema": "Tumores do SNC",
+   "enunciado": "Criança de 8 anos com ataxia e cefaleias. A RM mostra lesão quística no cerebelo com nódulo mural que capta contraste. A histologia mostra fibras de Rosenthal. Qual é o diagnóstico e o prognóstico?",
+   "alternativas": [
+    "Meduloblastoma; prognóstico reservado",
+    "Astrocitoma pilocítico; bom prognóstico após ressecção",
+    "Ependimoma; recidiva frequente",
+    "Craniofaringioma; calcificações supraselares",
+    "Glioblastoma pediátrico; mau prognóstico"
+   ],
+   "correta": 1,
+   "explicacao": "O astrocitoma pilocítico é o tumor cerebral primário mais comum em crianças, benigno e típico do cerebelo. O meduloblastoma, maligno, surge no vermis cerebeloso, é sólido e pode disseminar-se pelo LCR."
+  },
+  {
+   "id": "c17-q13",
+   "cap": 17,
+   "tema": "Infeções do SNC",
+   "enunciado": "Homem de 30 anos com febre, rigidez da nuca e confusão. LCR com 2.000 leucócitos/µL (sobretudo neutrófilos), glicose baixa e proteínas elevadas. Qual é o agente mais provável nesta idade?",
+   "alternativas": [
+    "Enterovírus",
+    "Streptococcus pneumoniae",
+    "Listeria monocytogenes",
+    "Estreptococo do grupo B",
+    "Cryptococcus neoformans"
+   ],
+   "correta": 1,
+   "explicacao": "O LCR com neutrófilos e glicose baixa indica meningite bacteriana. Nos adultos, pneumococo e meningococo são os mais comuns. Nos recém-nascidos predominam estreptococo do grupo B, E. coli e Listeria; Listeria também em idosos e imunodeprimidos. As meningites virais têm linfócitos e glicose normal."
+  },
+  {
+   "id": "c18-q01",
+   "cap": 18,
+   "tema": "Doenças ósseas",
+   "enunciado": "Criança com fraturas múltiplas após traumatismos mínimos, escleróticas azuladas e perda auditiva. Qual é o defeito?",
+   "alternativas": [
+    "Síntese defeituosa de colagénio tipo I",
+    "Ativação de FGFR3",
+    "Défice de vitamina D",
+    "Défice de anidrase carbónica II nos osteoclastos",
+    "Mutação da fibrilina"
+   ],
+   "correta": 0,
+   "explicacao": "Na osteogénese imperfeita, a falta ou defeito de colagénio tipo I torna o osso frágil. As escleróticas são finas e deixam ver a coroide (cor azul). Pode haver dentes anómalos e surdez. É importante distingui-la de maus-tratos."
+  },
+  {
+   "id": "c18-q02",
+   "cap": 18,
+   "tema": "Doenças ósseas",
+   "enunciado": "Recém-nascido com membros curtos, tronco normal e cabeça grande; os pais têm estatura normal. Qual é o mecanismo?",
+   "alternativas": [
+    "Mutação com ganho de função de FGFR3 que inibe a proliferação da cartilagem de crescimento",
+    "Défice de hormona de crescimento",
+    "Defeito de colagénio tipo II",
+    "Défice de vitamina D",
+    "Mutação de GNAS"
+   ],
+   "correta": 0,
+   "explicacao": "Na acondroplasia, FGFR3 ativado trava a ossificação endocondral, encurtando os ossos longos; a ossificação membranosa (crânio, face) é normal. É autossómica dominante, mas a maioria dos casos são mutações novas, associadas a idade paterna avançada."
+  },
+  {
+   "id": "c18-q03",
+   "cap": 18,
+   "tema": "Doenças ósseas",
+   "enunciado": "Mulher de 70 anos com fratura vertebral por compressão após levantar um saco. Cálcio, fosfato, PTH e fosfatase alcalina normais. Qual é o diagnóstico?",
+   "alternativas": [
+    "Osteomalácia",
+    "Osteoporose",
+    "Doença de Paget",
+    "Mieloma múltiplo",
+    "Hiperparatiroidismo primário"
+   ],
+   "correta": 1,
+   "explicacao": "Na osteoporose há perda de massa óssea, sobretudo trabecular, com mineralização normal, por isso as análises são normais. A queda do estrogénio na menopausa aumenta a atividade dos osteoclastos. As fraturas vertebrais e do colo do fémur são típicas."
+  },
+  {
+   "id": "c18-q04",
+   "cap": 18,
+   "tema": "Doenças ósseas",
+   "enunciado": "Homem de 65 anos refere que o chapéu deixou de lhe servir e tem perda auditiva. A fosfatase alcalina está muito elevada com cálcio e fosfato normais. A biópsia óssea mostra padrão em mosaico. Qual é o risco a longo prazo?",
+   "alternativas": [
+    "Osteossarcoma",
+    "Mieloma múltiplo",
+    "Carcinoma da próstata",
+    "Hipercalcemia grave",
+    "Sarcoma de Ewing"
+   ],
+   "correta": 0,
+   "explicacao": "Na doença de Paget há remodelação óssea desorganizada: primeiro osteoclástica, depois osteoblástica, gerando osso espesso mas frágil, com linhas de cimento em mosaico. Complicações: fraturas, compressão de nervos cranianos, insuficiência cardíaca de débito alto e, raramente, osteossarcoma."
+  },
+  {
+   "id": "c18-q05",
+   "cap": 18,
+   "tema": "Doenças ósseas",
+   "enunciado": "Criança com arqueamento das pernas, alargamento dos punhos e nódulos nas junções costocondrais. Cálcio baixo, fosfato baixo, PTH e fosfatase alcalina elevadas. Qual é a causa?",
+   "alternativas": [
+    "Osteogénese imperfeita",
+    "Raquitismo por défice de vitamina D",
+    "Hipofosfatasia",
+    "Acondroplasia",
+    "Escorbuto"
+   ],
+   "correta": 1,
+   "explicacao": "Sem vitamina D, o osso novo não mineraliza. Na criança atinge a cartilagem de crescimento (raquitismo, com rosário costal); no adulto chama-se osteomalácia. A PTH sobe para manter o cálcio e aumenta a perda renal de fosfato."
+  },
+  {
+   "id": "c18-q06",
+   "cap": 18,
+   "tema": "Tumores ósseos",
+   "enunciado": "Rapaz de 15 anos com dor e massa no fémur distal. A radiografia mostra lesão destrutiva na metáfise com elevação do periósteo em triângulo e padrão em raios de sol. Qual é o diagnóstico?",
+   "alternativas": [
+    "Osteossarcoma",
+    "Sarcoma de Ewing",
+    "Tumor de células gigantes",
+    "Osteoma osteoide",
+    "Condrossarcoma"
+   ],
+   "correta": 0,
+   "explicacao": "O osteossarcoma é o tumor ósseo maligno primário mais comum (excluindo o mieloma), com pico na adolescência, nas metáfises à volta do joelho. As células malignas produzem osteoide. Fatores de risco: retinoblastoma hereditário, Li-Fraumeni, doença de Paget e radiação."
+  },
+  {
+   "id": "c18-q07",
+   "cap": 18,
+   "tema": "Tumores ósseos",
+   "enunciado": "Rapaz de 11 anos com dor, febre e massa na diáfise do fémur. A radiografia mostra reação periosteal em camadas de cebola. A histologia mostra células pequenas, redondas e azuis. Qual é a alteração genética?",
+   "alternativas": [
+    "t(11;22) com fusão EWSR1-FLI1",
+    "t(X;18)",
+    "Mutação de RB1",
+    "Amplificação de MYCN",
+    "t(2;13)"
+   ],
+   "correta": 0,
+   "explicacao": "O sarcoma de Ewing afeta crianças e adolescentes e surge na diáfise. A translocação t(11;22) é característica. Pode simular osteomielite pela febre e inflamação. É sensível à quimioterapia."
+  },
+  {
+   "id": "c18-q08",
+   "cap": 18,
+   "tema": "Tumores ósseos",
+   "enunciado": "Mulher de 30 anos com dor no joelho. A radiografia mostra lesão lítica excêntrica na epífise do fémur distal, com aspeto em bolhas de sabão. Qual é o diagnóstico?",
+   "alternativas": [
+    "Osteossarcoma",
+    "Tumor de células gigantes",
+    "Osteocondroma",
+    "Sarcoma de Ewing",
+    "Quisto ósseo simples"
+   ],
+   "correta": 1,
+   "explicacao": "O tumor de células gigantes surge em adultos jovens, na epífise dos ossos longos, sobretudo à volta do joelho. As células gigantes semelhantes a osteoclastos são estimuladas por RANKL produzido pelas células do estroma. É localmente agressivo e recidiva com frequência."
+  },
+  {
+   "id": "c18-q09",
+   "cap": 18,
+   "tema": "Artropatias",
+   "enunciado": "Homem de 50 anos com dor, calor e rubor súbitos na primeira articulação metatarsofalângica após uma refeição abundante com álcool. O líquido sinovial mostra cristais em agulha com birrefringência negativa. Qual é o diagnóstico?",
+   "alternativas": [
+    "Pseudogota",
+    "Gota",
+    "Artrite séptica",
+    "Artrite reumatoide",
+    "Artrite psoriática"
+   ],
+   "correta": 1,
+   "explicacao": "Na gota, os cristais de urato monossódico precipitam na articulação e ativam o inflamassoma. Álcool, carne vermelha, marisco, diuréticos tiazídicos e lise tumoral podem desencadear crises. Os cristais são em agulha com birrefringência negativa."
+  },
+  {
+   "id": "c18-q10",
+   "cap": 18,
+   "tema": "Artropatias",
+   "enunciado": "Mulher de 75 anos com joelho quente e inchado. A radiografia mostra calcificação da cartilagem e o líquido sinovial tem cristais romboides com birrefringência positiva fraca. Qual é a composição dos cristais?",
+   "alternativas": [
+    "Urato monossódico",
+    "Pirofosfato de cálcio",
+    "Oxalato de cálcio",
+    "Colesterol",
+    "Hidroxiapatite"
+   ],
+   "correta": 1,
+   "explicacao": "Na doença por deposição de pirofosfato de cálcio (pseudogota), a articulação mais afetada é o joelho. A calcificação da cartilagem (condrocalcinose) é típica. Associa-se a hemocromatose, hiperparatiroidismo e hipomagnesemia, sobretudo em pessoas mais jovens."
+  },
+  {
+   "id": "c18-q11",
+   "cap": 18,
+   "tema": "Artropatias",
+   "enunciado": "Mulher de 45 anos com dor e tumefação simétrica das metacarpofalângicas e interfalângicas proximais, rigidez matinal de mais de uma hora e anticorpos anti-péptido citrulinado positivos. Qual é o diagnóstico?",
+   "alternativas": [
+    "Osteoartrose",
+    "Artrite reumatoide",
+    "Gota poliarticular",
+    "Lúpus eritematoso sistémico",
+    "Artrite psoriática"
+   ],
+   "correta": 1,
+   "explicacao": "Na artrite reumatoide, a inflamação sinovial (pannus) destrói cartilagem e osso. Afeta as pequenas articulações das mãos de forma simétrica e poupa as interfalângicas distais. A osteoartrose afeta as interfalângicas distais (nódulos de Heberden), com rigidez matinal breve."
+  },
+  {
+   "id": "c18-q12",
+   "cap": 18,
+   "tema": "Artropatias",
+   "enunciado": "Homem de 25 anos com lombalgia que melhora com o exercício, rigidez matinal e limitação da expansão torácica. Teve um episódio de uveíte anterior. Que alelo está fortemente associado?",
+   "alternativas": [
+    "HLA-DR4",
+    "HLA-B27",
+    "HLA-DQ2",
+    "HLA-DR3",
+    "HLA-B51"
+   ],
+   "correta": 1,
+   "explicacao": "A espondilite anquilosante pertence às espondiloartrites associadas a HLA-B27, com sacroileíte e fusão progressiva da coluna (coluna em cana de bambu). Pode haver uveíte e aortite. A dor inflamatória melhora com o movimento, ao contrário da mecânica."
+  },
+  {
+   "id": "c18-q13",
+   "cap": 18,
+   "tema": "Músculo",
+   "enunciado": "Rapaz de 5 anos usa as mãos para subir pelas pernas ao levantar-se do chão e tem gémeos aumentados. CK muito elevada. Qual é o defeito?",
+   "alternativas": [
+    "Deleção no gene da distrofina com ausência da proteína",
+    "Anticorpos contra o recetor de acetilcolina",
+    "Expansão CTG no gene DMPK",
+    "Défice de mioadenilato desaminase",
+    "Mutação de SMN1"
+   ],
+   "correta": 0,
+   "explicacao": "Na distrofia muscular de Duchenne, ligada ao X, deleções que alteram o quadro de leitura eliminam a distrofina, que liga o citoesqueleto à matriz. As fibras degeneram e são substituídas por gordura (pseudo-hipertrofia). Na distrofia de Becker a proteína existe mas está alterada, com quadro mais ligeiro."
+  },
+  {
+   "id": "c18-q14",
+   "cap": 18,
+   "tema": "Junção neuromuscular",
+   "enunciado": "Mulher de 30 anos com ptose e visão dupla que pioram ao fim do dia e com o esforço. A TC mostra massa no mediastino anterior. Qual é o mecanismo?",
+   "alternativas": [
+    "Anticorpos contra canais de cálcio pré-sinápticos",
+    "Anticorpos contra o recetor pós-sináptico de acetilcolina",
+    "Défice de acetilcolinesterase",
+    "Desmielinização dos nervos periféricos",
+    "Degeneração do neurónio motor"
+   ],
+   "correta": 1,
+   "explicacao": "Na miastenia gravis, anticorpos bloqueiam e destroem os recetores de acetilcolina, e a fraqueza piora com o uso. Associa-se a hiperplasia do timo ou timoma. Os inibidores da acetilcolinesterase melhoram os sintomas."
+  },
+  {
+   "id": "c19-q01",
+   "cap": 19,
+   "tema": "Dermatoses inflamatórias",
+   "enunciado": "Homem de 35 anos com placas eritematosas bem delimitadas cobertas por escamas prateadas nos cotovelos e joelhos. Ao raspar as escamas surgem pequenos pontos hemorrágicos. Qual achado histológico é esperado?",
+   "alternativas": [
+    "Acantose com paraqueratose e microabcessos de neutrófilos na camada córnea",
+    "Bolha subepidérmica com eosinófilos",
+    "Espongiose com eosinófilos",
+    "Degeneração vacuolar da camada basal com corpos coloides",
+    "Depósitos de IgA nas papilas dérmicas"
+   ],
+   "correta": 0,
+   "explicacao": "Na psoríase há proliferação acelerada da epiderme com retenção de núcleos na camada córnea (paraqueratose). As papilas dérmicas têm capilares dilatados junto à superfície, que sangram ao raspar (sinal de Auspitz). O eixo IL-23/Th17 é central e alvo de terapêutica biológica."
+  },
+  {
+   "id": "c19-q02",
+   "cap": 19,
+   "tema": "Doenças bolhosas",
+   "enunciado": "Mulher de 50 anos com erosões dolorosas na boca e bolhas flácidas na pele que se rompem facilmente. A pressão lateral sobre a pele descola a epiderme. Qual é o alvo dos autoanticorpos?",
+   "alternativas": [
+    "Desmogleína 3 dos desmossomas",
+    "Antigénio do penfigoide bolhoso (BP180) dos hemidesmossomas",
+    "Transglutaminase epidérmica",
+    "Colagénio tipo VII",
+    "Recetor de acetilcolina"
+   ],
+   "correta": 0,
+   "explicacao": "No pênfigo vulgar, anticorpos IgG contra desmogleínas separam os queratinócitos entre si, formando bolha intraepidérmica acima da camada basal. O sinal de Nikolsky é positivo e a imunofluorescência mostra padrão em rede à volta das células. A mucosa oral está quase sempre envolvida."
+  },
+  {
+   "id": "c19-q03",
+   "cap": 19,
+   "tema": "Doenças bolhosas",
+   "enunciado": "Homem de 78 anos com bolhas tensas e pruriginosas nas coxas e abdómen, sem lesões na boca. Sinal de Nikolsky negativo. Qual é o padrão da imunofluorescência direta?",
+   "alternativas": [
+    "Depósito em rede entre os queratinócitos",
+    "Depósito linear de IgG e C3 ao longo da membrana basal",
+    "Depósitos granulares de IgA nas papilas",
+    "Ausência de depósitos",
+    "Depósitos de IgM nos vasos"
+   ],
+   "correta": 1,
+   "explicacao": "No penfigoide bolhoso, os anticorpos atingem os hemidesmossomas, separando a epiderme da derme (bolha subepidérmica). A bolha é tensa porque o teto é a epiderme inteira. É mais comum em idosos e a mucosa oral costuma ser poupada."
+  },
+  {
+   "id": "c19-q04",
+   "cap": 19,
+   "tema": "Doenças bolhosas",
+   "enunciado": "Homem de 30 anos com vesículas muito pruriginosas agrupadas nos cotovelos e joelhos. A imunofluorescência mostra IgA granular nas papilas dérmicas. Que doença associada deve ser investigada?",
+   "alternativas": [
+    "Doença de Crohn",
+    "Doença celíaca",
+    "Diabetes tipo 1",
+    "Lúpus eritematoso sistémico",
+    "Hepatite C"
+   ],
+   "correta": 1,
+   "explicacao": "A dermatite herpetiforme associa-se quase sempre à doença celíaca. Os anticorpos IgA contra a transglutaminase epidérmica depositam-se nas papilas. Melhora com dieta sem glúten e com dapsona."
+  },
+  {
+   "id": "c19-q05",
+   "cap": 19,
+   "tema": "Dermatoses inflamatórias",
+   "enunciado": "Mulher de 25 anos com herpes labial recente apresenta lesões em alvo nas palmas e nas costas das mãos, sem atingimento importante das mucosas. Qual é o diagnóstico?",
+   "alternativas": [
+    "Urticária",
+    "Eritema multiforme",
+    "Síndrome de Stevens-Johnson",
+    "Penfigoide bolhoso",
+    "Psoríase"
+   ],
+   "correta": 1,
+   "explicacao": "O eritema multiforme é uma reação de hipersensibilidade, sobretudo ao vírus herpes simples e ao Mycoplasma. As lesões em alvo típicas são o sinal-chave. Formas graves com atingimento das mucosas e descolamento da pele (Stevens-Johnson, necrólise epidérmica tóxica) associam-se mais a fármacos."
+  },
+  {
+   "id": "c19-q06",
+   "cap": 19,
+   "tema": "Lesões epidérmicas",
+   "enunciado": "Homem de 75 anos com várias lesões castanhas bem delimitadas, de superfície verrugosa e aspeto colado à pele, no tronco. Qual é o diagnóstico e o significado de um aparecimento súbito e numeroso?",
+   "alternativas": [
+    "Melanoma; doença metastática",
+    "Queratose seborreica; o aparecimento súbito de muitas lesões pode indicar carcinoma visceral",
+    "Queratose actínica; risco de carcinoma basocelular",
+    "Nevo displásico; síndrome familiar",
+    "Acantose nigricans; diabetes"
+   ],
+   "correta": 1,
+   "explicacao": "A queratose seborreica é uma proliferação benigna de queratinócitos, muito comum em idosos, com quistos de queratina. O sinal de Leser-Trélat, com muitas lesões a surgir de repente, associa-se a carcinoma gástrico ou de outros órgãos."
+  },
+  {
+   "id": "c19-q07",
+   "cap": 19,
+   "tema": "Tumores cutâneos",
+   "enunciado": "Homem de 65 anos, agricultor, com pápula perolada de bordos elevados e telangiectasias no nariz, que ulcerou no centro. Qual é o comportamento típico deste tumor?",
+   "alternativas": [
+    "Metastiza cedo para gânglios",
+    "Cresce localmente e raramente metastiza",
+    "Regride espontaneamente",
+    "Transforma-se em melanoma",
+    "Dissemina-se por via hematogénica"
+   ],
+   "correta": 1,
+   "explicacao": "O carcinoma basocelular é o cancro de pele mais comum. Surge em pele exposta ao sol, sobretudo na face superior. Invade localmente e pode destruir tecidos, mas metastiza muito raramente. A histologia mostra ninhos de células basaloides com paliçada periférica."
+  },
+  {
+   "id": "c19-q08",
+   "cap": 19,
+   "tema": "Tumores cutâneos",
+   "enunciado": "Homem de 70 anos, transplantado renal, com nódulo hiperqueratósico ulcerado no lábio inferior. Qual é a lesão precursora habitual deste tumor?",
+   "alternativas": [
+    "Nevo melanocítico",
+    "Queratose actínica",
+    "Queratose seborreica",
+    "Lentigo solar",
+    "Dermatofibroma"
+   ],
+   "correta": 1,
+   "explicacao": "O carcinoma espinocelular cutâneo surge em pele exposta ao sol, muitas vezes a partir de queratoses actínicas, e é especialmente frequente em imunodeprimidos. Atinge com frequência o lábio inferior. Tem maior capacidade de metastizar do que o basocelular."
+  },
+  {
+   "id": "c19-q09",
+   "cap": 19,
+   "tema": "Tumores cutâneos",
+   "enunciado": "Melanoma excisado numa mulher de 45 anos. Qual é o fator mais importante no prognóstico do tumor primário sem metástases conhecidas?",
+   "alternativas": [
+    "Diâmetro da lesão",
+    "Cor da lesão",
+    "Espessura do tumor medida em profundidade (Breslow)",
+    "Idade da doente",
+    "Presença de inflamação"
+   ],
+   "correta": 2,
+   "explicacao": "O melanoma cresce primeiro na horizontal e depois na vertical. A espessura de Breslow mede a profundidade de invasão e é o principal fator prognóstico do tumor primário. Muitos melanomas têm mutação BRAF V600E, alvo de terapêutica dirigida."
+  },
+  {
+   "id": "c19-q10",
+   "cap": 19,
+   "tema": "Pigmentação",
+   "enunciado": "Qual é a diferença essencial entre vitiligo e albinismo?",
+   "alternativas": [
+    "No vitiligo há destruição dos melanócitos; no albinismo os melanócitos existem mas não produzem melanina normalmente",
+    "No vitiligo falta tirosinase; no albinismo há destruição autoimune",
+    "Ambos têm ausência de melanócitos",
+    "O albinismo é adquirido e o vitiligo é congénito",
+    "No vitiligo há excesso de melanina"
+   ],
+   "correta": 0,
+   "explicacao": "O vitiligo é uma destruição autoimune dos melanócitos, com manchas brancas bem delimitadas. No albinismo os melanócitos estão presentes, mas há defeito na síntese de melanina (por exemplo, falta de tirosinase), com risco aumentado de cancro de pele."
+  },
+  {
+   "id": "c19-q11",
+   "cap": 19,
+   "tema": "Dermatoses inflamatórias",
+   "enunciado": "Doente com lesões pruriginosas elevadas e transitórias por todo o corpo, cada uma durando menos de 24 horas, após comer marisco. Qual é o mecanismo?",
+   "alternativas": [
+    "Hipersensibilidade tipo I, com desgranulação de mastócitos mediada por IgE",
+    "Hipersensibilidade tipo II",
+    "Imunocomplexos",
+    "Hipersensibilidade tipo IV",
+    "Vasculite leucocitoclástica"
+   ],
+   "correta": 0,
+   "explicacao": "Na urticária, a histamina libertada pelos mastócitos causa edema da derme superficial. As lesões são transitórias e deixam pele normal. Uma lesão urticariforme que dura mais de 24 horas ou deixa pigmento sugere vasculite urticariana."
+  }
+ ]
+}

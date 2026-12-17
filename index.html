@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patologia em questões</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff6f8,#170d22);
+--panel:light-dark(#ffffff,#22142f);
+--ink:light-dark(#1f1230,#f4e9f7);
+--muted:light-dark(#6b5a78,#b8a6c6);
+--line:light-dark(#ecd8e2,#3a2650);
+--hema:light-dark(#3b1f63,#c9b3f2);
+--hema-bg:light-dark(#3b1f63,#2b1846);
+--eosin:light-dark(#d9406f,#ff7aa2);
+--eosin-soft:light-dark(#fde3ec,#3d1a2e);
+--ok:light-dark(#137a4a,#5fd39a);
+--ok-soft:light-dark(#e2f6ec,#143424);
+--bad:light-dark(#b4232f,#ff8a8f);
+--bad-soft:light-dark(#fde5e7,#3e1a1f);
+--r:16px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;margin:0}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--eosin);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+[hidden]{display:none!important}
+
+/* topo */
+.top{background:var(--hema-bg);color:#fbeef5}
+.bar{display:flex;align-items:center;gap:12px;padding:14px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-family:Sora,sans-serif;font-weight:700;font-size:19px;color:#fff;text-decoration:none;margin-right:auto}
+.nav{display:flex;gap:6px;flex-wrap:wrap}
+.nav a{color:#f3dcea;text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:500;min-height:44px;display:inline-flex;align-items:center;gap:6px}
+.nav a[aria-current=page]{background:#fff;color:#3b1f63}
+.nav .pill{background:var(--eosin);color:#fff;border-radius:999px;font-size:12px;padding:1px 7px;font-weight:600}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0 34px}
+.hero h1{font-size:clamp(32px,5vw,50px);color:#fff}
+.hero p{color:#e9d6ef;max-width:56ch;margin:12px 0 0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.stat{background:rgba(255,255,255,.08);border-radius:14px;padding:12px 14px}
+.stat b{display:block;font:700 26px/1.1 Sora,sans-serif;color:#fff}
+.stat span{font-size:13px;color:#e2cbe9}
+.cells{width:100%;height:auto;max-height:260px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.cells{max-height:150px}}
+
+main{padding:26px 0 60px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.search{flex:1 1 260px;display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:48px}
+.search input{border:0;background:transparent;outline:0;width:100%;font-size:16px;padding:10px 0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:8px 14px;min-height:44px;font-size:15px}
+.chip[aria-pressed=true]{background:var(--hema);border-color:var(--hema);color:var(--bg)}
+.btn{border:0;border-radius:12px;padding:12px 18px;min-height:46px;font-weight:600;background:var(--eosin);color:#fff}
+.btn.sec{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+.btn.ghost{background:transparent;color:var(--hema);padding:10px 12px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px}
+.card .hd{display:flex;align-items:flex-start;gap:12px}
+.num{flex:none;width:42px;height:42px;border-radius:12px;background:var(--eosin-soft);color:var(--eosin);display:grid;place-items:center;font:700 17px Sora,sans-serif}
+.card h3{font-size:17px}
+.card .sis{font-size:13px;color:var(--muted)}
+.card p{margin:0;font-size:14px;color:var(--muted)}
+.prog{height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+.prog i{display:block;height:100%;background:var(--eosin);border-radius:9px}
+.meta{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);gap:8px;flex-wrap:wrap}
+.card .act{display:flex;gap:8px;align-items:center;margin-top:auto;flex-wrap:wrap}
+.card .act .btn{flex:1 1 auto;padding:10px 14px}
+.tick{display:flex;align-items:center;gap:8px;font-size:14px;min-height:44px;cursor:pointer;color:var(--muted)}
+.tick input{width:20px;height:20px;accent-color:var(--eosin)}
+.empty{padding:30px;text-align:center;color:var(--muted)}
+.sel-bar{position:sticky;bottom:12px;margin-top:18px;background:var(--hema-bg);color:#fff;border-radius:14px;padding:10px 12px 10px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;box-shadow:0 8px 24px rgba(40,10,60,.25)}
+.sel-bar span{margin-right:auto}
+
+/* painéis */
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:820px){.cols{grid-template-columns:1fr}}
+.panel h2{font-size:24px;margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 16px}
+fieldset{border:0;padding:0;margin:0 0 20px}
+legend{font-weight:600;margin-bottom:10px;padding:0}
+.caplist{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:4px 14px}
+.caplist label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
+.caplist input,.opt input{width:20px;height:20px;accent-color:var(--eosin);flex:none}
+.caplist small{color:var(--muted);margin-left:auto}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:12px;cursor:pointer}
+.seg input:checked+span{background:var(--hema);color:var(--bg);border-color:var(--hema)}
+.seg input:focus-visible+span{outline:3px solid var(--eosin);outline-offset:2px}
+.mini{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.summary{font-size:15px;color:var(--muted)}
+.summary b{color:var(--ink)}
+.modo{display:grid;gap:10px}
+.modo label{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:12px;cursor:pointer}
+.modo input{margin-top:4px;width:20px;height:20px;accent-color:var(--eosin);flex:none}
+.modo small{display:block;color:var(--muted)}
+
+/* quiz */
+.qtop{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.qtop .where{margin-right:auto;color:var(--muted);font-size:14px}
+.timer{font:700 20px Sora,sans-serif;font-variant-numeric:tabular-nums;background:var(--eosin-soft);color:var(--eosin);padding:6px 14px;border-radius:10px}
+.timer.low{background:var(--bad);color:#fff}
+.qcard{max-width:820px}
+.qtag{display:inline-block;font-size:13px;background:var(--eosin-soft);color:var(--eosin);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.stem{font-size:18px;margin:0 0 18px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:14px;min-height:52px}
+.opt .l{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--eosin-soft);color:var(--eosin);font-weight:700}
+.opt:hover:not(:disabled){border-color:var(--eosin)}
+.opt.sel{border-color:var(--hema);background:light-dark(#f1ebfb,#2e1d45)}
+.opt.sel .l{background:var(--hema);color:var(--bg)}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft)}
+.opt.ok .l{background:var(--ok);color:#fff}
+.opt.no{border-color:var(--bad);background:var(--bad-soft)}
+.opt.no .l{background:var(--bad);color:#fff}
+.opt:disabled{cursor:default;color:inherit}
+.expl{margin-top:16px;border-radius:14px;padding:16px;background:light-dark(#f6f0fb,#251838);border-left:5px solid var(--hema)}
+.expl h3{font-size:16px;margin-bottom:6px}
+.expl.ok{border-color:var(--ok)}.expl.no{border-color:var(--bad)}
+.expl p{margin:0}
+.qnav{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.qnav .sp{flex:1}
+.palette{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.palette button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--panel);font-size:14px}
+.palette button.done{background:var(--hema);color:var(--bg);border-color:var(--hema)}
+.palette button.cur{outline:3px solid var(--eosin);outline-offset:1px}
+.hint{font-size:13px;color:var(--muted);margin-top:12px}
+
+/* resultado */
+.score{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.ring{--p:0;width:120px;height:120px;border-radius:50%;background:conic-gradient(var(--eosin) calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center;flex:none}
+.ring b{width:92px;height:92px;border-radius:50%;background:var(--panel);display:grid;place-items:center;font:700 26px Sora,sans-serif}
+.rows{display:grid;gap:8px;margin-top:14px}
+.row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) 56px;gap:10px;align-items:center;font-size:14px}
+.row .prog{height:10px}
+.review{margin-top:22px;display:grid;gap:12px}
+.ritem{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--panel)}
+.ritem summary{cursor:pointer;display:flex;gap:10px;align-items:flex-start;list-style:none}
+.ritem summary::-webkit-details-marker{display:none}
+.badge{flex:none;font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px}
+.badge.ok{background:var(--ok-soft);color:var(--ok)}.badge.no{background:var(--bad-soft);color:var(--bad)}.badge.nr{background:var(--line);color:var(--muted)}
+.ritem .ans{margin:10px 0 0;font-size:15px}
+.ritem .ans p{margin:6px 0}
+
+/* caderno */
+.boxes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}
+.box{border-radius:14px;padding:12px;background:var(--eosin-soft)}
+.box b{display:block;font:700 26px Sora,sans-serif;color:var(--eosin)}
+.box span{font-size:13px;color:var(--muted)}
+@media(max-width:560px){.boxes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.wlist{display:grid;gap:8px;margin-top:10px}
+.witem{display:flex;gap:10px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:10px 0;font-size:14px}
+.witem .t{flex:1}
+.witem small{color:var(--muted);white-space:nowrap}
+.dots{display:flex;gap:4px;flex:none}
+.dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--ok)}
+
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+dialog{border:0;border-radius:18px;padding:22px;max-width:560px;width:calc(100% - 32px);background:var(--panel);color:var(--ink)}
+dialog::backdrop{background:rgba(20,5,30,.55)}
+dialog textarea{width:100%;min-height:140px;font:14px/1.4 ui-monospace,monospace;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);color:var(--ink)}
+
+/* aula */
+.lback{display:inline-flex;align-items:center;gap:6px;color:var(--hema);text-decoration:none;font-weight:600;min-height:44px;margin-bottom:6px}
+.lhead{background:var(--hema-bg);color:#fbeef5;border-radius:var(--r);padding:22px;display:grid;gap:10px}
+.lhead .eyebrow{font-size:14px;color:#e2cbe9}
+.lhead h2{font-size:clamp(26px,4vw,38px);color:#fff}
+.lhead p{margin:0;color:#ecdcf2;max-width:70ch}
+.lobj{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:6px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.lobj li{background:rgba(255,255,255,.08);border-radius:10px;padding:8px 12px;font-size:14px}
+.lprog{display:flex;align-items:center;gap:12px;font-size:14px;color:#e2cbe9}
+.lprog .prog{flex:1;background:rgba(255,255,255,.15)}
+.lgrid{display:grid;grid-template-columns:250px minmax(0,1fr);gap:22px;margin-top:20px;align-items:start}
+.toc{position:sticky;top:12px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:10px}
+.toc b{display:block;font-size:13px;color:var(--muted);padding:6px 8px;font-weight:600}
+.toc a{display:flex;gap:8px;align-items:center;padding:8px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:14px;min-height:40px}
+.toc a:hover{background:var(--eosin-soft)}
+.toc .d{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--muted)}
+.toc a.lida .d{background:var(--ok);border-color:var(--ok);color:#fff}
+@media(max-width:960px){.lgrid{grid-template-columns:1fr}.toc{position:static;display:flex;overflow-x:auto;gap:6px;padding:8px}.toc b{display:none}.toc a{flex:none;white-space:nowrap;border:1px solid var(--line)}}
+.lsecs{display:grid;gap:12px}
+.ls{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);scroll-margin-top:12px}
+.ls>summary{display:flex;gap:12px;align-items:center;padding:16px 18px;cursor:pointer;list-style:none;min-height:56px}
+.ls>summary::-webkit-details-marker{display:none}
+.ls>summary h3{font-size:18px;flex:1}
+.ls .sn{flex:none;width:32px;height:32px;border-radius:10px;background:var(--eosin-soft);color:var(--eosin);display:grid;place-items:center;font:700 15px Sora,sans-serif}
+.ls.lida .sn{background:var(--ok);color:#fff}
+.ls .chev{flex:none;transition:transform .2s;color:var(--muted)}
+.ls[open] .chev{transform:rotate(180deg)}
+.lb{padding:0 18px 18px;font-size:16.5px;line-height:1.65}
+.lb>p{margin:0 0 12px;max-width:72ch}
+.lst{margin:0 0 14px;padding-left:20px;max-width:74ch}
+.lst li{margin:6px 0}
+.lst li::marker{color:var(--eosin)}
+.callout{display:flex;gap:12px;border-radius:14px;padding:14px 16px;margin:0 0 14px}
+.callout svg{flex:none;margin-top:2px}
+.callout .lab{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:2px}
+.callout p{margin:0}
+.callout.chave{background:var(--eosin-soft)}.callout.chave .lab,.callout.chave svg{color:var(--eosin)}
+.callout.dica{background:light-dark(#efe9fb,#2a1c40)}.callout.dica .lab,.callout.dica svg{color:var(--hema)}
+.check{border:2px dashed var(--line);border-radius:14px;padding:14px 16px;margin:0 0 14px}
+.check .lab{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--hema);margin-bottom:4px}
+.check .cq{margin:0 0 10px;font-weight:500}
+.check .ca{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:var(--ok-soft);border-left:4px solid var(--ok)}
+.tw{overflow-x:auto;margin:0 0 16px;border:1px solid var(--line);border-radius:12px}
+table.cmp{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
+.cmp th,.cmp td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.cmp thead th{background:var(--hema-bg);color:#fff;font-weight:600;white-space:nowrap}
+.cmp tbody th{font-weight:600;background:light-dark(#fbf3f7,#281a38);min-width:130px}
+.cmp tbody tr:last-child>*{border-bottom:0}
+.lf{display:flex;justify-content:flex-end;margin-top:6px}
+.fcbox{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.fcbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.fcbar h3{margin-right:auto;font-size:20px}
+.fcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.fc{position:relative;min-height:120px;border:0;padding:0;background:none;perspective:900px;text-align:left}
+.fc .in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .45s}
+.fc[aria-pressed=true] .in{transform:rotateY(180deg)}
+.fc .f,.fc .v{position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;padding:14px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.fc .f{background:var(--hema-bg);color:#fff;font:600 16px/1.3 Sora,sans-serif}
+.fc .v{background:var(--eosin-soft);color:var(--ink);transform:rotateY(180deg);font-size:15px;border:1px solid var(--line)}
+.fc small{font:500 11px Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;opacity:.75}
+@media(prefers-reduced-motion:reduce){.fc .in{transition:none}}
+.lend{margin-top:16px;display:grid;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.lend h3{font-size:20px}
+.lend .acts{display:flex;gap:10px;flex-wrap:wrap}
+.lpn{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:6px}
+.lpn a{color:var(--hema);font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.card h3 a{color:inherit;text-decoration:none}
+.card h3 a:hover{color:var(--eosin)}
+.loading{padding:60px 0;text-align:center;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){.opt,.chip,.btn{transition:background .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <div class="bar">
+   <a class="brand" href="#inicio"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="#ff7aa2"/><circle cx="11" cy="12" r="5" fill="#3b1f63"/><circle cx="19" cy="18" r="2.5" fill="#3b1f63" opacity=".7"/></svg>Patologia em questões</a>
+   <nav class="nav" aria-label="Secções">
+    <a href="#inicio" data-v="inicio">Capítulos</a>
+    <a href="#simulado" data-v="simulado">Simulado</a>
+    <a href="#revisao" data-v="revisao">Caderno de erros <span class="pill" id="navDue" hidden></span></a>
+   </nav>
+  </div>
+  <div class="hero" id="hero">
+   <div>
+    <h1>Treino de patologia, capítulo a capítulo</h1>
+    <p>Uma aula interativa por capítulo, questões de caso clínico com explicação, simulados com cronómetro e um caderno que traz de volta o que errou até ficar firme.</p>
+    <div class="stats">
+     <div class="stat"><b id="sResp">0</b><span>questões respondidas</span></div>
+     <div class="stat"><b id="sAcc">–</b><span>de acerto</span></div>
+     <div class="stat"><b id="sDue">0</b><span>para rever hoje</span></div>
+    </div>
+   </div>
+   <svg class="cells" viewBox="0 0 420 260" role="img" aria-label="Ilustração de células coradas em rosa e roxo, como numa lâmina de histologia">
+    <rect width="420" height="260" rx="22" fill="#2b1846"/>
+    <g fill="#f6a8c2" opacity=".9">
+     <path d="M30 40c30-22 80-14 92 14s-8 64-46 66-70-52-46-80z"/>
+     <path d="M150 20c40-6 76 18 74 52s-40 52-76 44-46-90 2-96z"/>
+     <path d="M262 32c34-14 86 2 96 34s-22 62-62 58-66-74-34-92z"/>
+     <path d="M40 150c24-26 82-28 98 4s-6 74-48 78-74-54-50-82z"/>
+     <path d="M168 132c36-18 86-6 98 30s-14 70-54 70-80-78-44-100z"/>
+     <path d="M296 140c32-20 82-8 92 26s-14 66-52 66-74-70-40-92z"/>
+    </g>
+    <g fill="#ff7aa2" opacity=".55">
+     <circle cx="120" cy="120" r="16"/><circle cx="250" cy="108" r="12"/><circle cx="380" cy="120" r="10"/><circle cx="150" cy="236" r="9"/>
+    </g>
+    <g fill="#4a2a7a">
+     <ellipse cx="74" cy="66" rx="20" ry="16"/><ellipse cx="186" cy="62" rx="18" ry="20"/><ellipse cx="306" cy="74" rx="22" ry="17"/>
+     <ellipse cx="88" cy="186" rx="19" ry="17"/><ellipse cx="212" cy="176" rx="22" ry="18"/><ellipse cx="338" cy="184" rx="18" ry="16"/>
+    </g>
+    <g fill="#c9b3f2" opacity=".6">
+     <circle cx="70" cy="62" r="4"/><circle cx="190" cy="58" r="4"/><circle cx="302" cy="70" r="4"/><circle cx="92" cy="182" r="4"/><circle cx="216" cy="172" r="4"/><circle cx="334" cy="180" r="4"/>
+    </g>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<main class="wrap">
+ <div class="loading" id="loading">A carregar questões…</div>
+
+ <!-- Capítulos -->
+ <section id="v-inicio" hidden>
+  <div class="tools">
+   <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2"/></svg><input id="q" type="search" placeholder="Procurar capítulo ou tema (ex.: anemia, tiroide, linfoma)" aria-label="Procurar capítulo ou tema"></label>
+  </div>
+  <div class="chips" id="sisChips" role="group" aria-label="Filtrar por sistema"></div>
+  <div class="grid" id="grid"></div>
+  <div class="sel-bar" id="selBar" hidden>
+   <span id="selTxt"></span>
+   <button class="btn ghost" id="selClear" style="color:#fff">Limpar</button>
+   <button class="btn" id="selGo">Montar simulado</button>
+  </div>
+ </section>
+
+ <!-- Simulado -->
+ <section id="v-simulado" hidden>
+  <div class="cols">
+   <div class="panel">
+    <h2>Montar simulado</h2>
+    <p class="sub">Escolha os capítulos, quantas questões e o modo.</p>
+    <fieldset>
+     <legend>Capítulos</legend>
+     <div class="mini">
+      <button class="chip" type="button" id="allCaps">Todos</button>
+      <button class="chip" type="button" id="noCaps">Nenhum</button>
+      <span id="sisQuick" class="mini" style="margin:0"></span>
+     </div>
+     <div class="caplist" id="capList"></div>
+    </fieldset>
+   </div>
+   <div class="panel">
+    <fieldset>
+     <legend>Questões</legend>
+     <div class="seg" id="nSeg"></div>
+    </fieldset>
+    <fieldset>
+     <legend>Quais questões</legend>
+     <div class="seg">
+      <label><input type="radio" name="pool" value="todas" checked><span>Todas</span></label>
+      <label><input type="radio" name="pool" value="novas"><span>Ainda não feitas</span></label>
+      <label><input type="radio" name="pool" value="erradas"><span>Que já errei</span></label>
+     </div>
+    </fieldset>
+    <fieldset>
+     <legend>Modo</legend>
+     <div class="modo">
+      <label><input type="radio" name="modo" value="estudo" checked><span><b>Estudo</b><small>Vê se acertou e a explicação logo após cada resposta.</small></span></label>
+      <label><input type="radio" name="modo" value="prova"><span><b>Prova</b><small>Cronómetro de 90 segundos por questão. Resultado e gabarito comentado só no fim.</small></span></label>
+     </div>
+    </fieldset>
+    <p class="summary" id="simSum"></p>
+    <button class="btn" id="startSim" style="width:100%">Começar</button>
+   </div>
+  </div>
+ </section>
+
+ <!-- Quiz -->
+ <section id="v-quiz" hidden>
+  <div class="qtop">
+   <span class="where" id="qWhere"></span>
+   <span class="timer" id="timer" hidden></span>
+   <button class="btn sec" id="qQuit">Sair</button>
+  </div>
+  <div class="panel qcard" id="qCard"></div>
+ </section>
+
+ <!-- Resultado -->
+ <section id="v-resultado" hidden>
+  <div class="panel" id="resBox"></div>
+ </section>
+
+ <!-- Aula -->
+ <section id="v-aula" hidden><div id="aulaBox"></div></section>
+
+ <!-- Caderno de erros -->
+ <section id="v-revisao" hidden>
+  <div class="panel" id="revBox"></div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>Aulas, questões e explicações originais, escritas para estudo. Próximas etapas: mapas mentais e painel de desempenho.</span>
+  <span><button class="btn ghost" id="expBtn">Copiar progresso</button><button class="btn ghost" id="impBtn">Colar progresso</button></span>
+ </div>
+</footer>
+
+<dialog id="dlg">
+ <h2 id="dlgT" style="font-size:20px;margin-bottom:8px"></h2>
+ <p id="dlgP" class="sub"></p>
+ <textarea id="dlgTx" aria-label="Progresso em texto"></textarea>
+ <p id="dlgMsg" class="hint"></p>
+ <div class="qnav"><span class="sp"></span><button class="btn sec" id="dlgClose">Fechar</button><button class="btn" id="dlgOk"></button></div>
+</dialog>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const DAY=864e5;
+const LETRAS='ABCDE';
+// Intervalos do caderno de erros: caixa 0 = rever já; caixa 1 = 1 dia; caixa 2 = 3 dias; após 3 acertos seguidos fica dominada.
+const INTERVALOS=[0,DAY,3*DAY];
+const META=3;
+
+let CAPS=[],QS=[],QBY={},AULAS=null;
+const KEY='patoquiz.v1';
+let S={resp:{},srs:{},hist:[],aula:{}};
+let memOnly=false;
+function load(){try{const r=localStorage.getItem(KEY);if(r){const d=JSON.parse(r);S={resp:d.resp||{},srs:d.srs||{},hist:d.hist||[],aula:d.aula||{}}}}catch(e){memOnly=true}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){memOnly=true}}
+
+// ---------- registo de respostas e revisão espaçada ----------
+function registar(id,ok){
+ const now=Date.now();
+ const r=S.resp[id]||{n:0,ok:0,okAlguma:false};
+ r.n++; if(ok){r.ok++;r.okAlguma=true} r.ult=ok; r.t=now; S.resp[id]=r;
+ const s=S.srs[id];
+ if(!ok){S.srs[id]={box:0,due:now,seq:0,add:s?s.add:now}}
+ else if(s && !s.dom && s.due<=now){
+  s.seq++; 
+  if(s.seq>=META){s.dom=true;s.domT=now}
+  else{s.box=Math.min(s.seq,2);s.due=now+INTERVALOS[s.box]}
+ }
+ save();
+}
+const ativos=()=>Object.entries(S.srs).filter(([id,s])=>!s.dom&&QBY[id]);
+const devidos=()=>ativos().filter(([,s])=>s.due<=Date.now()).map(([id])=>id);
+
+function capStats(c){
+ const qs=QS.filter(q=>q.cap===c);
+ let feitas=0,certas=0,n=0,ok=0;
+ qs.forEach(q=>{const r=S.resp[q.id];if(r){feitas++;n+=r.n;ok+=r.ok;if(r.okAlguma)certas++}});
+ return{total:qs.length,feitas,certas,acc:n?Math.round(ok/n*100):null};
+}
+
+// ---------- topo ----------
+function topo(){
+ let n=0,ok=0;Object.values(S.resp).forEach(r=>{n+=r.n;ok+=r.ok});
+ $('sResp').textContent=Object.keys(S.resp).length;
+ $('sAcc').textContent=n?Math.round(ok/n*100)+'%':'–';
+ const d=devidos().length;$('sDue').textContent=d;
+ $('navDue').hidden=!d;$('navDue').textContent=d;
+}
+
+// ---------- grade de capítulos ----------
+let filtroSis='Todos',sel=new Set();
+function sistemas(){return['Todos',...new Set(CAPS.map(c=>c.sistema))]}
+function renderChips(){
+ $('sisChips').innerHTML=sistemas().map(s=>`<button class="chip" type="button" data-s="${esc(s)}" aria-pressed="${s===filtroSis}">${esc(s)}</button>`).join('');
+}
+function renderGrid(){
+ const q=norm($('q').value.trim());
+ const lista=CAPS.filter(c=>{
+  if(filtroSis!=='Todos'&&c.sistema!==filtroSis)return false;
+  if(!q)return true;
+  const temas=QS.filter(x=>x.cap===c.id).map(x=>x.tema+' '+x.enunciado).join(' ');
+  const au=AULAS&&AULAS[c.id]?AULAS[c.id].secoes.map(s=>s.t).join(' ')+' '+AULAS[c.id].cartoes.map(x=>x[0]).join(' '):'';
+  return norm(c.nome+' '+c.resumo+' '+c.sistema+' '+temas+' '+au).includes(q);
+ });
+ $('grid').innerHTML=lista.length?lista.map(c=>{
+  const st=capStats(c.id),pc=Math.round(st.certas/st.total*100);
+  return `<article class="card">
+   <div class="hd"><span class="num">${c.id}</span><div><h3><a href="#aula-${c.id}">${esc(c.nome)}</a></h3><span class="sis">${esc(c.sistema)}</span></div></div>
+   <p>${esc(c.resumo)}</p>
+   <div class="prog" title="${pc}% das questões já acertadas"><i style="width:${pc}%"></i></div>
+   <div class="meta"><span>${st.certas} de ${st.total} acertadas</span><span>${st.acc===null?'sem respostas':st.acc+'% de acerto'}</span></div>
+   ${AULAS&&AULAS[c.id]?`<div class="meta"><span>Aula: ${lidas(c.id).size} de ${AULAS[c.id].secoes.length} secções lidas</span></div>`:''}
+   <div class="act"><a class="btn" href="#aula-${c.id}" style="text-decoration:none;text-align:center">Aula</a><button class="btn sec" data-estudar="${c.id}">Questões</button>
+   <label class="tick"><input type="checkbox" data-sel="${c.id}" ${sel.has(c.id)?'checked':''}> Simulado</label></div>
+  </article>`}).join(''):'<p class="empty">Nenhum capítulo corresponde à procura.</p>';
+ renderSelBar();
+}
+function renderSelBar(){
+ $('selBar').hidden=!sel.size;
+ $('selTxt').textContent=sel.size===1?'1 capítulo escolhido':sel.size+' capítulos escolhidos';
+}
+$('q').addEventListener('input',renderGrid);
+$('sisChips').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;filtroSis=b.dataset.s;renderChips();renderGrid()});
+$('grid').addEventListener('click',e=>{
+ const b=e.target.closest('[data-estudar]');
+ if(b){const c=+b.dataset.estudar;iniciar(QS.filter(q=>q.cap===c).map(q=>q.id),'estudo','Capítulo '+c+': '+CAPS[c-1].nome);}
+});
+$('grid').addEventListener('change',e=>{const t=e.target.closest('[data-sel]');if(!t)return;const c=+t.dataset.sel;t.checked?sel.add(c):sel.delete(c);renderSelBar()});
+$('selClear').onclick=()=>{sel.clear();renderGrid()};
+$('selGo').onclick=()=>{simCaps=new Set(sel);location.hash='simulado'};
+
+// ---------- montar simulado ----------
+let simCaps=new Set(),simN=20;
+const NS=[5,10,20,40,0];
+function renderSim(){
+ if(!simCaps.size)CAPS.forEach(c=>simCaps.add(c.id));
+ $('capList').innerHTML=CAPS.map(c=>`<label><input type="checkbox" data-c="${c.id}" ${simCaps.has(c.id)?'checked':''}> ${c.id}. ${esc(c.nome)} <small>${capStats(c.id).total}</small></label>`).join('');
+ $('sisQuick').innerHTML=sistemas().slice(1).map(s=>`<button class="chip" type="button" data-qs="${esc(s)}">${esc(s)}</button>`).join('');
+ $('nSeg').innerHTML=NS.map(n=>`<label><input type="radio" name="n" value="${n}" ${n===simN?'checked':''}><span>${n||'Todas'}</span></label>`).join('');
+ simResumo();
+}
+function poolSim(){
+ const pool=document.querySelector('[name=pool]:checked').value;
+ return QS.filter(q=>simCaps.has(q.cap)).filter(q=>{
+  const r=S.resp[q.id];
+  if(pool==='novas')return!r;
+  if(pool==='erradas')return r&&r.ok<r.n;
+  return true});
+}
+function simResumo(){
+ const p=poolSim().length,n=simN?Math.min(simN,p):p;
+ const modo=document.querySelector('[name=modo]:checked').value;
+ $('simSum').innerHTML=p?`<b>${n}</b> questões de <b>${simCaps.size}</b> ${simCaps.size===1?'capítulo':'capítulos'}${modo==='prova'?`, com <b>${Math.ceil(n*1.5)} min</b> de prova`:''}.`:'Não há questões com estes critérios.';
+ $('startSim').disabled=!p;
+}
+$('v-simulado').addEventListener('change',e=>{
+ const t=e.target;
+ if(t.dataset.c){const c=+t.dataset.c;t.checked?simCaps.add(c):simCaps.delete(c)}
+ if(t.name==='n')simN=+t.value;
+ simResumo();
+});
+$('allCaps').onclick=()=>{CAPS.forEach(c=>simCaps.add(c.id));renderSim()};
+$('noCaps').onclick=()=>{simCaps.clear();document.querySelectorAll('[data-c]').forEach(i=>i.checked=false);simResumo()};
+$('sisQuick').addEventListener('click',e=>{const b=e.target.closest('[data-qs]');if(!b)return;simCaps=new Set(CAPS.filter(c=>c.sistema===b.dataset.qs).map(c=>c.id));renderSim()});
+$('startSim').onclick=()=>{
+ let ids=shuffle(poolSim().map(q=>q.id));
+ if(simN)ids=ids.slice(0,simN);
+ const modo=document.querySelector('[name=modo]:checked').value;
+ iniciar(ids,modo,modo==='prova'?'Simulado em modo prova':'Simulado em modo estudo');
+};
+
+// ---------- motor do quiz ----------
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let Z=null,tick=null;
+function iniciar(ids,modo,titulo,origem){
+ if(!ids.length)return;
+ Z={ids,modo,titulo,origem:origem||'',i:0,
+  ordem:ids.map(id=>shuffle([0,1,2,3,4])),
+  esc:ids.map(()=>null),fim:modo==='prova'?Date.now()+ids.length*90e3:null,feito:false};
+ snap();const era=location.hash;location.hash='quiz';if(era==='#quiz')mostrar();
+}
+function q(){return QBY[Z.ids[Z.i]]}
+function renderQ(){
+ if(!Z){location.hash='inicio';return}
+ const Q=q(),ord=Z.ordem[Z.i],escolha=Z.esc[Z.i],cap=CAPS[Q.cap-1];
+ const estudo=Z.modo==='estudo',resp=estudo&&escolha!==null;
+ $('qWhere').textContent=`${Z.titulo} · questão ${Z.i+1} de ${Z.ids.length}`;
+ const opts=ord.map((o,k)=>{
+  let cl='';
+  if(resp){if(o===Q.correta)cl='ok';else if(o===escolha)cl='no'}
+  else if(escolha===o)cl='sel';
+  return `<button class="opt ${cl}" data-o="${o}" ${resp?'disabled':''}><span class="l">${LETRAS[k]}</span><span>${esc(Q.alternativas[o])}</span></button>`}).join('');
+ let ex='';
+ if(resp){const ok=escolha===Q.correta;
+  ex=`<div class="expl ${ok?'ok':'no'}" role="status"><h3>${ok?'Certo':'Errado. A resposta é '+LETRAS[ord.indexOf(Q.correta)]}</h3><p>${esc(Q.explicacao)}</p></div>`}
+ const ult=Z.i===Z.ids.length-1;
+ let nav='';
+ if(estudo){nav=`<span class="sp"></span>${resp?`<button class="btn" id="nx">${ult?'Ver resultado':'Seguinte'}</button>`:''}`}
+ else{nav=`<button class="btn sec" id="pv" ${Z.i?'':'disabled'}>Anterior</button><span class="sp"></span>${ult?'':'<button class="btn sec" id="nx">Seguinte</button>'}<button class="btn" id="entregar">Entregar</button>`}
+ const pal=estudo?'':`<div class="palette" aria-label="Ir para questão">${Z.ids.map((id,k)=>`<button data-go="${k}" class="${Z.esc[k]!==null?'done':''} ${k===Z.i?'cur':''}" aria-label="Questão ${k+1}">${k+1}</button>`).join('')}</div>`;
+ $('qCard').innerHTML=`<span class="qtag">Cap. ${cap.id} · ${esc(Q.tema)}</span><p class="stem">${esc(Q.enunciado)}</p><div class="opts">${opts}</div>${ex}<div class="qnav">${nav}</div>${pal}<p class="hint">Atalhos: teclas A a E para responder, Enter para avançar.</p>`;
+}
+$('qCard').addEventListener('click',e=>{
+ const o=e.target.closest('[data-o]');
+ if(o&&!o.disabled){responder(+o.dataset.o);return}
+ const g=e.target.closest('[data-go]');if(g){Z.i=+g.dataset.go;snap();renderQ();return}
+ const id=e.target.id;
+ if(id==='nx')avancar();
+ if(id==='pv'){Z.i--;snap();renderQ()}
+ if(id==='entregar')confirmarEntrega();
+});
+function responder(o){
+ if(Z.modo==='estudo'){
+  if(Z.esc[Z.i]!==null)return;
+  Z.esc[Z.i]=o;registar(Z.ids[Z.i],o===q().correta);topo();
+ }else Z.esc[Z.i]=o;
+ snap();renderQ();
+ if(Z.modo==='estudo'){const n=$('nx');n&&n.focus()}
+}
+function avancar(){if(Z.i<Z.ids.length-1){Z.i++;snap();renderQ();window.scrollTo({top:$('v-quiz').offsetTop-10})}else terminar()}
+function confirmarEntrega(){
+ const falta=Z.esc.filter(x=>x===null).length;
+ if(falta&&!$('entregar').dataset.conf){$('entregar').dataset.conf=1;$('entregar').textContent=`Entregar com ${falta} em branco?`;return}
+ terminar();
+}
+function terminar(){
+ if(!Z||Z.feito)return;
+ clearInterval(tick);
+ if(Z.modo==='prova')Z.ids.forEach((id,k)=>{if(Z.esc[k]!==null)registar(id,Z.esc[k]===QBY[id].correta)});
+ const ok=Z.ids.filter((id,k)=>Z.esc[k]===QBY[id].correta).length;
+ S.hist.push({t:Date.now(),modo:Z.modo,n:Z.ids.length,ok,caps:[...new Set(Z.ids.map(id=>QBY[id].cap))]});
+ if(S.hist.length>200)S.hist=S.hist.slice(-200);
+ save();Z.feito=true;snap();topo();location.hash='resultado';
+}
+$('qQuit').onclick=()=>{
+ if(Z&&!Z.feito&&Z.modo==='prova'&&!$('qQuit').dataset.conf){$('qQuit').dataset.conf=1;$('qQuit').textContent='Sair sem entregar?';return}
+ clearInterval(tick);Z=null;snap();location.hash=resVolta();
+};
+function resVolta(){return'inicio'}
+function relogio(){
+ clearInterval(tick);
+ if(!Z||Z.modo!=='prova'||Z.feito){$('timer').hidden=true;return}
+ $('timer').hidden=false;
+ const f=()=>{const s=Math.max(0,Math.round((Z.fim-Date.now())/1000));
+  $('timer').textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+  $('timer').classList.toggle('low',s<60);
+  if(!s)terminar()};
+ f();tick=setInterval(f,1000);
+}
+document.addEventListener('keydown',e=>{
+ if(location.hash!=='#quiz'||!Z||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(/input|textarea/i.test(e.target.tagName))return;
+ const k=e.key.toUpperCase(),idx=LETRAS.indexOf(k);
+ if(idx>=0&&k.length===1){const o=Z.ordem[Z.i][idx];if(!(Z.modo==='estudo'&&Z.esc[Z.i]!==null))responder(o)}
+ else if(e.key==='Enter'&&e.target.tagName!=='BUTTON'){const n=$('nx');if(n){e.preventDefault();n.click()}}
+});
+
+// ---------- resultado ----------
+function renderRes(){
+ if(!Z||!Z.feito){location.hash='inicio';return}
+ const tot=Z.ids.length,ok=Z.ids.filter((id,k)=>Z.esc[k]===QBY[id].correta).length,pc=Math.round(ok/tot*100);
+ const porCap={};Z.ids.forEach((id,k)=>{const c=QBY[id].cap;porCap[c]=porCap[c]||{n:0,ok:0};porCap[c].n++;if(Z.esc[k]===QBY[id].correta)porCap[c].ok++});
+ const erradas=Z.ids.filter((id,k)=>Z.esc[k]!==null&&Z.esc[k]!==QBY[id].correta).length;
+ const rows=Object.entries(porCap).sort((a,b)=>a[1].ok/a[1].n-b[1].ok/b[1].n).map(([c,v])=>`<div class="row"><span>${c}. ${esc(CAPS[c-1].nome)}</span><div class="prog"><i style="width:${Math.round(v.ok/v.n*100)}%"></i></div><span>${v.ok}/${v.n}</span></div>`).join('');
+ const lista=Z.ids.map((id,k)=>{
+  const Q=QBY[id],e=Z.esc[k],ord=Z.ordem[k],st=e===null?'nr':e===Q.correta?'ok':'no';
+  const lab={ok:'Certa',no:'Errada',nr:'Em branco'}[st];
+  return `<details class="ritem" ${st==='no'?'open':''}><summary><span class="badge ${st}">${lab}</span><span><b>${k+1}.</b> ${esc(Q.enunciado)}</span></summary>
+  <div class="ans">${e!==null&&e!==Q.correta?`<p>A sua resposta: <b>${LETRAS[ord.indexOf(e)]}</b>. ${esc(Q.alternativas[e])}</p>`:''}<p>Resposta certa: <b>${LETRAS[ord.indexOf(Q.correta)]}</b>. ${esc(Q.alternativas[Q.correta])}</p><p>${esc(Q.explicacao)}</p></div></details>`}).join('');
+ $('resBox').innerHTML=`<div class="score"><div class="ring" style="--p:${pc}"><b>${pc}%</b></div><div><h2>${ok} de ${tot} certas</h2><p class="sub" style="margin:6px 0 0">${esc(Z.titulo)}${erradas?` · ${erradas} ${erradas===1?'questão foi':'questões foram'} para o caderno de erros`:''}</p></div></div>
+ ${Object.keys(porCap).length>1?`<h3 style="margin-top:22px">Por capítulo, do mais fraco ao mais forte</h3><div class="rows">${rows}</div>`:''}
+ <div class="qnav"><button class="btn" id="again">Repetir com novas posições</button><button class="btn sec" id="toRev">Ir ao caderno de erros</button><button class="btn sec" id="toHome">Capítulos</button></div>
+ <h3 style="margin-top:26px">${Z.modo==='prova'?'Gabarito comentado':'Revisão das respostas'}</h3><div class="review">${lista}</div>`;
+}
+$('resBox').addEventListener('click',e=>{
+ if(e.target.id==='again')iniciar(shuffle(Z.ids),Z.modo,Z.titulo);
+ if(e.target.id==='toRev')location.hash='revisao';
+ if(e.target.id==='toHome')location.hash='inicio';
+});
+
+// ---------- caderno de erros ----------
+function quando(t){const d=Math.ceil((t-Date.now())/DAY);return d<=0?'hoje':d===1?'amanhã':'daqui a '+d+' dias'}
+function renderRev(){
+ const at=ativos(),dev=devidos(),dom=Object.values(S.srs).filter(s=>s.dom).length;
+ const prox=at.filter(([,s])=>s.due>Date.now()).length;
+ const lista=at.sort((a,b)=>a[1].due-b[1].due).map(([id,s])=>{const Q=QBY[id];
+  return `<div class="witem"><span class="dots" title="${s.seq} de ${META} acertos seguidos">${[0,1,2].map(k=>`<i class="${k<s.seq?'on':''}"></i>`).join('')}</span><span class="t">${esc(Q.tema)} <small>· cap. ${Q.cap}</small></span><small>${quando(s.due)}</small></div>`}).join('');
+ $('revBox').innerHTML=`<h2>Caderno de erros</h2>
+ <p class="sub">Cada questão que errar entra aqui. Ao acertar, volta 1 dia e depois 3 dias mais tarde. Com 3 acertos seguidos sai do caderno; se errar de novo, recomeça.</p>
+ <div class="boxes"><div class="box"><b>${dev.length}</b><span>para rever hoje</span></div><div class="box"><b>${prox}</b><span>marcadas para depois</span></div><div class="box"><b>${at.length}</b><span>no caderno</span></div><div class="box"><b>${dom}</b><span>já dominadas</span></div></div>
+ <button class="btn" id="revGo" ${dev.length?'':'disabled'}>${dev.length?`Rever ${dev.length} ${dev.length===1?'questão':'questões'} agora`:'Nada para rever hoje'}</button>
+ ${at.length?`<h3 style="margin-top:22px">No caderno</h3><div class="wlist">${lista}</div>`:'<p class="empty">O caderno está vazio. As questões erradas aparecem aqui.</p>'}`;
+}
+$('revBox').addEventListener('click',e=>{if(e.target.id==='revGo')iniciar(shuffle(devidos()),'estudo','Revisão do caderno de erros')});
+
+// ---------- exportar e importar progresso ----------
+let dlgModo='';
+function abrirDlg(modo){
+ dlgModo=modo;$('dlgMsg').textContent='';
+ if(modo==='exp'){$('dlgT').textContent='Copiar progresso';$('dlgP').textContent='Guarde este texto ou cole-o noutro aparelho para continuar de onde parou.';$('dlgTx').value=JSON.stringify(S);$('dlgOk').textContent='Copiar'}
+ else{$('dlgT').textContent='Colar progresso';$('dlgP').textContent='Cole aqui o texto copiado noutro aparelho. Substitui o progresso atual.';$('dlgTx').value='';$('dlgOk').textContent='Importar'}
+ $('dlg').showModal();
+}
+$('expBtn').onclick=()=>abrirDlg('exp');
+$('impBtn').onclick=()=>abrirDlg('imp');
+$('dlgClose').onclick=()=>$('dlg').close();
+$('dlgOk').onclick=()=>{
+ if(dlgModo==='exp'){
+  const tx=$('dlgTx');tx.select();
+  navigator.clipboard.writeText(tx.value).then(()=>$('dlgMsg').textContent='Copiado.').catch(()=>$('dlgMsg').textContent='Não foi possível copiar automaticamente. Selecione o texto e copie.');
+ }else{
+  try{const d=JSON.parse($('dlgTx').value);if(!d||typeof d.resp!=='object')throw 0;S={resp:d.resp||{},srs:d.srs||{},hist:d.hist||[],aula:d.aula||{}};save();topo();route();$('dlgMsg').textContent='Progresso importado.'}
+  catch(e){$('dlgMsg').textContent='O texto não parece ser um progresso válido.'}
+ }
+};
+
+
+// ---------- aulas ----------
+const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const IC_CHAVE='<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z"/></svg>';
+const IC_DICA='<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-4 12.7V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3A7 7 0 0 0 12 2zm-3 18h6v1a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1z"/></svg>';
+const CHEV='<svg class="chev" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>';
+function lidas(c){return new Set((S.aula[c]&&S.aula[c].lidas)||[])}
+function marcar(c,k,on){const l=lidas(c);on?l.add(k):l.delete(k);S.aula[c]={lidas:[...l].sort((a,b)=>a-b)};save()}
+function bloco(b){
+ if(b.k==='p')return`<p>${inl(b.x)}</p>`;
+ if(b.k==='ul')return`<ul class="lst">${b.i.map(x=>`<li>${inl(x)}</li>`).join('')}</ul>`;
+ if(b.k==='chave')return`<div class="callout chave">${IC_CHAVE}<div><b class="lab">Ponto-chave</b><p>${inl(b.x)}</p></div></div>`;
+ if(b.k==='dica')return`<div class="callout dica">${IC_DICA}<div><b class="lab">Dica de prova</b><p>${inl(b.x)}</p></div></div>`;
+ if(b.k==='check')return`<div class="check"><b class="lab">Pare e pense</b><p class="cq">${inl(b.q)}</p><button class="btn sec" data-rev aria-expanded="false">Ver resposta</button><p class="ca" hidden>${inl(b.r)}</p></div>`;
+ if(b.k==='tab')return`<div class="tw" tabindex="0" role="region" aria-label="Tabela comparativa"><table class="cmp"><thead><tr>${b.h.map(x=>`<th scope="col">${inl(x)}</th>`).join('')}</tr></thead><tbody>${b.r.map(r=>`<tr>${r.map((x,i)=>i?`<td>${inl(x)}</td>`:`<th scope="row">${inl(x)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+ return'';
+}
+let aulaAtual=0;
+function renderAula(c){
+ aulaAtual=c;
+ const cap=CAPS[c-1];
+ if(!AULAS){$('aulaBox').innerHTML=AULAS===false?'<p class="empty">Não foi possível carregar as aulas.</p>':'<p class="loading">A carregar a aula…</p>';return}
+ const A=AULAS[c],L=lidas(c),n=A.secoes.length,nq=QS.filter(q=>q.cap===c).length;
+ const toc=A.secoes.map((s,k)=>`<a href="#aula-${c}" data-ir="${k}" class="${L.has(k)?'lida':''}"><span class="d">${L.has(k)?'✓':k+1}</span>${esc(s.t)}</a>`).join('');
+ const primeira=A.secoes.findIndex((s,k)=>!L.has(k));
+ const secs=A.secoes.map((s,k)=>`<details class="ls ${L.has(k)?'lida':''}" id="sec-${k}" ${k===(primeira<0?-1:primeira)?'open':''}><summary><span class="sn">${L.has(k)?'✓':k+1}</span><h3>${esc(s.t)}</h3>${CHEV}</summary><div class="lb">${s.b.map(bloco).join('')}<div class="lf"><button class="btn ${L.has(k)?'sec':''}" data-lida="${k}">${L.has(k)?'Marcar como não lida':k<n-1?'Lida, seguir para a próxima':'Lida, ir aos cartões'}</button></div></div></details>`).join('');
+ const cards=A.cartoes.map(([f,v])=>`<button class="fc" aria-pressed="false"><span class="in"><span class="f"><small>Pergunta</small>${esc(f)}</span><span class="v"><small>Resposta</small>${esc(v)}</span></span></button>`).join('');
+ const prev=c>1?`<a href="#aula-${c-1}">← ${c-1}. ${esc(CAPS[c-2].nome)}</a>`:'<span></span>';
+ const next=c<CAPS.length?`<a href="#aula-${c+1}">${c+1}. ${esc(CAPS[c].nome)} →</a>`:'<span></span>';
+ $('aulaBox').innerHTML=`<a class="lback" href="#inicio">← Todos os capítulos</a>
+ <header class="lhead"><span class="eyebrow">Capítulo ${c} · ${esc(cap.sistema)} · cerca de ${A.tempo} min</span><h2>${esc(cap.nome)}</h2><p>${inl(A.intro)}</p>
+ <ul class="lobj">${A.obj.map(o=>`<li>${inl(o)}</li>`).join('')}</ul>
+ <div class="lprog"><span id="lpTxt">${L.size} de ${n} secções lidas</span><div class="prog"><i id="lpBar" style="width:${Math.round(L.size/n*100)}%"></i></div></div></header>
+ <div class="lgrid"><nav class="toc" aria-label="Secções da aula"><b>Nesta aula</b>${toc}<a href="#aula-${c}" data-ir="fc"><span class="d">★</span>Cartões rápidos</a></nav>
+ <div><div class="lsecs">${secs}</div>
+ <section class="fcbox" id="sec-fc" style="margin-top:16px"><div class="fcbar"><h3>Cartões rápidos</h3><span class="summary" id="fcN">0 de ${A.cartoes.length} virados</span><button class="btn sec" id="fcMix">Baralhar</button><button class="btn sec" id="fcAll">Virar todos</button></div><p class="sub">Tente responder antes de tocar no cartão.</p><div class="fcgrid" id="fcGrid">${cards}</div></section>
+ <section class="lend"><h3>Pronto para testar?</h3><p class="sub" style="margin:0">As questões deste capítulo usam casos clínicos sobre os mesmos temas. As que errar vão para o caderno de erros.</p>
+ <div class="acts"><button class="btn" data-aq="${c}">Responder às ${nq} questões</button><button class="btn sec" data-as="${c}">Montar simulado com este capítulo</button></div>
+ <div class="lpn">${prev}${next}</div></section></div></div>`;
+}
+function atualizaProgAula(c){
+ const L=lidas(c),n=AULAS[c].secoes.length;
+ $('lpTxt').textContent=`${L.size} de ${n} secções lidas`;$('lpBar').style.width=Math.round(L.size/n*100)+'%';
+ document.querySelectorAll('.toc [data-ir]').forEach(a=>{const k=a.dataset.ir;if(k==='fc')return;const on=L.has(+k);a.classList.toggle('lida',on);a.querySelector('.d').textContent=on?'✓':(+k+1)});
+}
+function irPara(el){if(!el)return;if(el.tagName==='DETAILS')el.open=true;el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}
+$('aulaBox').addEventListener('click',e=>{
+ const c=aulaAtual;
+ const ir=e.target.closest('[data-ir]');
+ if(ir){e.preventDefault();irPara($(ir.dataset.ir==='fc'?'sec-fc':'sec-'+ir.dataset.ir));return}
+ const rv=e.target.closest('[data-rev]');
+ if(rv){const a=rv.nextElementSibling,on=a.hidden;a.hidden=!on;rv.setAttribute('aria-expanded',on);rv.textContent=on?'Esconder resposta':'Ver resposta';return}
+ const ld=e.target.closest('[data-lida]');
+ if(ld){const k=+ld.dataset.lida,d=$('sec-'+k),on=!lidas(c).has(k);marcar(c,k,on);
+  d.classList.toggle('lida',on);d.querySelector('.sn').textContent=on?'✓':k+1;
+  const n=AULAS[c].secoes.length;
+  ld.className='btn'+(on?' sec':'');ld.textContent=on?'Marcar como não lida':k<n-1?'Lida, seguir para a próxima':'Lida, ir aos cartões';
+  atualizaProgAula(c);
+  if(on){d.open=false;irPara(k<n-1?$('sec-'+(k+1)):$('sec-fc'))}
+  return}
+ const fc=e.target.closest('.fc');
+ if(fc){fc.setAttribute('aria-pressed',fc.getAttribute('aria-pressed')!=='true');contaFc();return}
+ if(e.target.id==='fcAll'){const all=[...document.querySelectorAll('#fcGrid .fc')],vir=all.every(x=>x.getAttribute('aria-pressed')==='true');all.forEach(x=>x.setAttribute('aria-pressed',!vir));contaFc();return}
+ if(e.target.id==='fcMix'){const g=$('fcGrid');shuffle([...g.children]).forEach(x=>{x.setAttribute('aria-pressed','false');g.appendChild(x)});contaFc();return}
+ const aq=e.target.closest('[data-aq]');
+ if(aq){iniciar(QS.filter(q=>q.cap===c).map(q=>q.id),'estudo','Capítulo '+c+': '+CAPS[c-1].nome);return}
+ const as=e.target.closest('[data-as]');
+ if(as){simCaps=new Set([c]);location.hash='simulado'}
+});
+function contaFc(){const all=document.querySelectorAll('#fcGrid .fc');$('fcN').textContent=`${[...all].filter(x=>x.getAttribute('aria-pressed')==='true').length} de ${all.length} virados`}
+async function carregarAulas(){
+ try{const r=await fetch('aulas.json');if(!r.ok)throw new Error(r.status);const d=await r.json();AULAS={};d.aulas.forEach(a=>AULAS[a.id]=a)}
+ catch(e){AULAS=false}
+ const h=location.hash;if(!h||h==='#inicio'||/^#aula-/.test(h))route();
+}
+
+// ---------- rotas ----------
+const VIEWS=['inicio','simulado','quiz','resultado','revisao','aula'];
+function mostrar(){
+ const h=location.hash.slice(1),ma=/^aula-(\d+)$/.exec(h);
+ const v=ma&&+ma[1]>=1&&+ma[1]<=CAPS.length?'aula':VIEWS.includes(h)&&h!=='aula'?h:'inicio';
+ VIEWS.forEach(x=>$('v-'+x).hidden=x!==v);
+const vn=v==='aula'?'inicio':v;
+ document.querySelectorAll('.nav a').forEach(a=>{if(a.dataset.v===vn)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ $('hero').hidden=v!=='inicio';
+ $('qQuit').removeAttribute('data-conf');$('qQuit').textContent='Sair';
+ if(v==='inicio')renderGrid();
+ if(v==='simulado')renderSim();
+ if(v==='quiz'){renderQ();relogio()}else{clearInterval(tick)}
+ if(v==='resultado')renderRes();
+ if(v==='revisao')renderRev();
+ if(v==='aula')renderAula(+ma[1]);
+ topo();
+}
+function route(){if(QS.length)mostrar()}
+addEventListener('hashchange',()=>{route();window.scrollTo({top:0})});
+
+// Mantém o simulado em curso quando a página é atualizada.
+function snap(){window.claude?.hot?.snapshot?.(()=>({Z}))}
+
+async function carregar(){
+ try{
+  const r=await fetch('questoes.json');if(!r.ok)throw new Error(r.status);
+  const d=await r.json();
+  CAPS=d.capitulos;QS=d.questoes;QS.forEach(x=>QBY[x.id]=x);
+ }catch(e){$('loading').textContent='Não foi possível carregar as questões. Abra o site a partir de um endereço web (não como ficheiro local).';return}
+ $('loading').hidden=true;
+ load();renderChips();carregarAulas();
+ const h=window.claude?.hot;
+ const start=d=>{if(d&&d.Z&&d.Z.ids&&d.Z.ids.every(id=>QBY[id]))Z=d.Z;if(!location.hash)history.replaceState(null,'','#inicio');route()};
+ h&&h.ready?h.ready(start):start(h?.data);
+}
+carregar();
+}
+</script>
+</body>
+</html>
