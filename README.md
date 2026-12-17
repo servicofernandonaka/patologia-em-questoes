@@ -5,6 +5,7 @@ Site de estudo de patologia para quem se prepara para a prova de acesso à forma
 - 19 capítulos, de lesão celular a pele
 - Uma aula interativa por capítulo, com secções, perguntas de verificação, tabelas comparativas e cartões rápidos
 - Um mapa mental interativo por capítulo, ligado às secções da aula e às questões
+- Painel de desempenho: acertos por capítulo e por sistema, evolução dos últimos 14 dias, pontos a reforçar e situação do caderno de erros (tudo guardado só no navegador)
 - 221 questões de escolha múltipla com explicação
 - Simulado em modo estudo ou modo prova, com cronómetro
 - Caderno de erros com revisão espaçada
